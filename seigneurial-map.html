@@ -34,6 +34,7 @@ h1{font-weight:800;font-size:clamp(30px,4.4vw,48px);line-height:1.05;letter-spac
 .tract.cut{stroke-opacity:.09}
 .grand{fill:none;stroke:light-dark(#2b6d86,#7fc4dc);stroke-width:1.6}
 .lbl.hl{fill:var(--hald);font-weight:800}
+.jb{fill:none;stroke:var(--hald);stroke-width:2.5;stroke-dasharray:7 4}
 .lbl{font-family:Overpass,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-linejoin:round;pointer-events:none}
 .lbl.river{fill:light-dark(#2b6d86,#7fc4dc);stroke:var(--sea);font-style:italic}
 .lbl.country{fill:var(--mute);letter-spacing:.08em}
@@ -84,7 +85,7 @@ h1{font-weight:800;font-size:clamp(30px,4.4vw,48px);line-height:1.05;letter-spac
 <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button class="txt" id="zm" aria-label="Zoom to Montreal">MTL</button><button class="txt" id="zq" aria-label="Zoom to Quebec City">QC</button><button class="txt" id="zg" aria-label="Zoom to the Grand River">GR</button><button class="txt" id="zr" aria-label="Show whole map">All</button></div>
 <div class="card" id="card" aria-live="polite"></div>
 </div></div>
-<p class="note">Drag to pan, scroll or pinch to zoom, tap a marker for details. Sites marked "town-level" are placed at their town, not their exact spot. The tract's outline is drawn from an approximate river course, and the 1793 cut-off point is approximate.</p>
+<p class="note">Drag to pan, scroll or pinch to zoom, tap a marker for details. Sites marked "town-level" are placed at their town, not their exact spot. The tract's outline is drawn from an approximate river course. The dashed Jones Baseline follows today's Wellington Road 43 as mapped in OpenStreetMap.</p>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
 <div class="cols" id="cols"></div>
@@ -126,19 +127,21 @@ const S=[
 ['hald','Douglas Creek Estates','Caledonia',43.068,-79.945,0,'Occupied by Six Nations people in 2006 as land never lawfully surrendered. Ontario bought the site from the developer; it remains unbuilt.','https://en.wikipedia.org/wiki/Grand_River_land_dispute'],
 ['hald','1492 Land Back Lane','Caledonia',43.078,-79.968,0,'Occupation of the McKenzie Meadows development site from 2020. The developer withdrew in 2021.','https://en.wikipedia.org/wiki/1492_Land_Back_Lane'],
 ['hald','Block 2: Waterloo Township','Kitchener-Waterloo',43.46,-80.52,0,'One of the blocks Brant sold in the 1790s; bought in 1805 by Mennonite families from Pennsylvania. Now Kitchener-Waterloo.','https://en.wikipedia.org/wiki/Haldimand_Tract'],
-['hald','Head of the Grand River','Near Dundalk',44.16,-80.39,0,'The Proclamation ran "to the head of the said river." The 1793 Simcoe Deed cut the tract off well south of here.','https://en.wikipedia.org/wiki/Haldimand_Tract'],
+['hald','Head of the Grand River','Near Dundalk',44.16,-80.39,0,'The Proclamation ran "to the head of the said river." The 1793 Simcoe Deed cut the tract off well south of here, at the Jones Baseline.','https://en.wikipedia.org/wiki/Haldimand_Tract'],
+['hald','Jones Baseline','Wellington Road 43, Fergus',43.7002,-80.3591,1,'Surveyed by Augustus Jones in 1791, with Joseph Brant present. It became the northern limit of the Six Nations tract; land beyond it was left out and is still disputed. Today it is Wellington County Road 43, called Gartshore and Scotland Streets in Fergus. His notes are Field Book No. 828 in Ontario’s survey records.','https://wellington.ogs.on.ca/historical-wellington/lands-and-boundaries/'],
 ['moulin','Île-des-Moulins','Terrebonne',45.69259,-73.63813,1,'Seigneurial office (about 1845) and bakery (1803) survive on the mill island.',R+'105691']
 ].map((a,i)=>({i,t:a[0],n:a[1],w:a[2],lat:a[3],lon:a[4],ex:a[5],d:a[6],u:a[7]}));
 const G=GEO,{W,H,B,k,sx}=G;
 const X=lon=>(lon-B.w)*k*sx,Y=lat=>(B.n-lat)*sx;
 const GR=[[42.857,-79.579],[42.904,-79.617],[42.946,-79.850],[43.020,-79.890],[43.073,-79.953],[43.120,-80.100],[43.139,-80.264],[43.193,-80.383],[43.270,-80.350],[43.360,-80.314],[43.418,-80.413],[43.480,-80.480],[43.540,-80.500],[43.586,-80.481],[43.684,-80.430],[43.705,-80.377],[43.750,-80.355],[43.790,-80.340],[43.896,-80.315],[44.000,-80.330],[44.160,-80.390]];
-const CUT=16;
+const CUT=15;
+const JB=[[43.8255,-80.5282],[43.7002,-80.3591],[43.5635,-80.1641]];
 const gp=a=>'M'+a.map(([la,lo])=>X(lo).toFixed(1)+' '+Y(la).toFixed(1)).join('L');
 const TW=2*(9.66/111.2)*sx;
 const svg=document.getElementById('map');
 svg.innerHTML=`<rect x="-2000" y="-2000" width="${W+4000}" height="${H+4000}" fill="var(--sea)"/><path class="land" vector-effect="non-scaling-stroke" d="${G.land}"/><path class="us" d="${G.us}"/><path class="water" d="${G.water}"/><g id="tract"><path class="tract" d="${''}" stroke-width="${0}"/></g><g id="top"></g>`;
 const tract=svg.querySelector('#tract'),top=svg.querySelector('#top');
-tract.innerHTML=`<path class="tract cut" d="${gp(GR.slice(CUT))}" stroke-width="${TW}"/><path class="tract" d="${gp(GR.slice(0,CUT+1))}" stroke-width="${TW}"/><path class="grand" vector-effect="non-scaling-stroke" d="${gp(GR)}"/>`;
+tract.innerHTML=`<path class="tract cut" d="${gp(GR.slice(CUT))}" stroke-width="${TW}"/><path class="tract" d="${gp(GR.slice(0,CUT+1))}" stroke-width="${TW}"/><path class="grand" vector-effect="non-scaling-stroke" d="${gp(GR)}"/><path class="jb" vector-effect="non-scaling-stroke" d="${gp(JB)}"/>`;
 const box=document.getElementById('box'),card=document.getElementById('card');
 const on={borne:true,manoir:true,moulin:true,hald:true};
 let v={x:0,y:0,w:W},sel=-1;
@@ -153,7 +156,7 @@ function draw(){
   let s='';
   s+=`<text class="lbl country" x="${X(-77.2)}" y="${Y(42.8)}" font-size="${fs}" style="stroke-width:${sw*2}">UNITED STATES</text><text class="lbl country" x="${X(-72.2)}" y="${Y(45.08)}" font-size="${fs}" style="stroke-width:${sw*2}">UNITED STATES</text>`;
   s+=`<text class="lbl river" x="${X(-71.6)}" y="${Y(46.62)}" font-size="${fs}" transform="rotate(-28 ${X(-71.6)} ${Y(46.62)})" style="stroke-width:${sw*2}">Fleuve Saint-Laurent</text>`;
-  if(on.hald){s+=`<text class="lbl hl" x="${X(-80.62)}" y="${Y(43.38)}" font-size="${fs}" text-anchor="end" style="stroke-width:${sw*2}">Haldimand Tract</text><text class="lbl hl" x="${X(-80.22)}" y="${Y(43.93)}" font-size="${fs*.85}" style="stroke-width:${sw*2}">cut off in 1793</text>`}
+  if(on.hald){s+=`<text class="lbl hl" x="${X(-80.62)}" y="${Y(43.38)}" font-size="${fs}" text-anchor="end" style="stroke-width:${sw*2}">Haldimand Tract</text><text class="lbl hl" x="${X(-80.22)}" y="${Y(43.93)}" font-size="${fs*.85}" style="stroke-width:${sw*2}">cut off by the Simcoe Deed, 1793</text><text class="lbl hl" x="${X(-80.53)}" y="${Y(43.84)}" text-anchor="end" font-size="${fs*.85}" style="stroke-width:${sw*2}">Jones Baseline, 1791</text>`}
   s+=`<text class="lbl river" x="${X(-80.6)}" y="${Y(42.62)}" font-size="${fs}" style="stroke-width:${sw*2}">Lake Erie</text><text class="lbl river" x="${X(-78.2)}" y="${Y(43.55)}" font-size="${fs}" style="stroke-width:${sw*2}">Lake Ontario</text>`;
   for(const [n,la,lo,dx,dy] of cities)s+=`<circle class="city" cx="${X(lo)}" cy="${Y(la)}" r="${r*.45}"/><text class="lbl" text-anchor="${dx<0?'end':'start'}" x="${X(lo)+dx*r*1.6}" y="${Y(la)+(dy>0?r*2.6+fs*.6:-r*1.4)}" font-size="${fs*1.05}" font-weight="800" style="stroke-width:${sw*2}">${n}</text>`;
   for(const p of S){if(!on[p.t])continue;const cx=X(p.lon),cy=Y(p.lat),c=`var(--${p.t})`,a=`tabindex="0" role="button" aria-label="${esc(p.n)}, ${esc(p.w)}" data-i="${p.i}" class="pin${p.i===sel?' sel':''}" fill="${c}" stroke-width="${sw*(p.i===sel?1.4:1)}"`;
