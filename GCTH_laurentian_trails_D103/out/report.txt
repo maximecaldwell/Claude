@@ -1,0 +1,262 @@
+M1 ground lengths (km), checksum against the 7 Oct file:
+  Mount Ramsey Trail                       2.49 km  parts 7
+  NASA Trail                               0.09 km  parts 1
+  Perch Lake Trail                         1.69 km  parts 1
+  Thibault Trail                           1.33 km  parts 1
+  Red-Winged Blackbird Trail               0.36 km  parts 2
+  Point Trails                             3.14 km  parts 8
+  Moonlight Beach/Trans Canada Trail       3.31 km  parts 6
+  Beaver Pond Loop                         2.52 km  parts 8
+  Duck Trail                               0.60 km  parts 1
+  Chickadee Loop                           1.13 km  parts 1
+  Lake Laurentian Loop                     10.02 km  parts 4
+  Ida Street Access                        0.38 km  parts 1
+  Link Trail                               2.73 km  parts 3
+  City link LLCA-Moonlight (261)           0.95 km  parts 1
+Network: 63 nodes, 79 edges, 31 junctions (degree>=3), 8 dead ends, 1 components  (7 Oct file: 33 junctions, 11 dead ends)
+  access P1 main lot          snapped 13 m
+  access P2 2420 South Bay    snapped 75 m
+  access A3 Avery centre      snapped 461 m
+  access A4 Ida St            snapped 20 m
+  access A5 Camp Sudaca       snapped 216 m
+  access Moonlight lot        snapped 11 m
+Trail pieces and number of legs between junctions:
+  Mount Ramsey Trail [chain 1]                     2178 m  6 legs: 433 297 31 653 627 137
+  Mount Ramsey Trail [chain 2]                     229 m  1 legs: 229
+  Mount Ramsey Trail [chain 3]                     63 m  1 legs: 63
+  NASA Trail                                       90 m  1 legs: 90
+  Perch Lake Trail                                 1692 m  2 legs: 1597 95
+  Thibault Trail (closed ring)                     1330 m  1 legs: 1330
+  Red-Winged Blackbird Trail [chain 1]             319 m  2 legs: 96 223
+  Red-Winged Blackbird Trail [chain 2]             40 m  1 legs: 40
+  Point Trails [chain 1]                           1897 m  5 legs: 948 134 36 632 147
+  Point Trails [chain 2] (closed ring)             859 m  2 legs: 224 634
+  Point Trails [chain 3]                           254 m  1 legs: 254
+  Point Trails [chain 4]                           130 m  1 legs: 130
+  Moonlight Beach/Trans Canada Trail [chain 1]     3091 m  6 legs: 477 715 768 93 374 663
+  Moonlight Beach/Trans Canada Trail [chain 2]     220 m  1 legs: 220
+  Beaver Pond Loop [chain 1]                       2329 m  5 legs: 251 171 215 743 948
+  Beaver Pond Loop [chain 2]                       167 m  1 legs: 167
+  Beaver Pond Loop [chain 3] (closed ring)         33 m  1 legs: 33
+  Duck Trail                                       600 m  1 legs: 600
+  Chickadee Loop (closed ring)                     1125 m  3 legs: 157 335 633
+  Lake Laurentian Loop [chain 1] (closed ring)     10019 m  8 legs: 4636 721 160 546 189 1913 1281 574
+  Ida Street Access                                383 m  1 legs: 383
+  Link Trail [chain 1]                             2676 m  6 legs: 753 156 161 34 680 893
+  Link Trail [chain 2]                             55 m  1 legs: 55
+  City link LLCA-Moonlight (261)                   946 m  1 legs: 946
+City trail features within 60 m of the 13 LLCA trails: 34
+OSM: 129 trail-type ways in box, 47 within 150 m of LLCA trails; 25 tagged nodes within 150 m; numbers in their tags: [1, 1, 1, 2, 5, 10, 10, 10, 10, 10, 10, 10, 360]
+  tags on those ways: [(('highway', 'path'), 31), (('highway', 'footway'), 15), (('surface', 'ground'), 11), (('name', 'Lake Laurentain Loop (10km)'), 6), (('surface', 'paving_stones'), 3), (('surface', 'gravel'), 3), (('layer', '1'), 3), (('bridge', 'yes'), 2), (('highway', 'track'), 1), (('snowmobile', 'designated'), 1), (('tracktype', 'grade5'), 1), (('name', 'Ida Street Access'), 1), (('bridge', 'boardwalk'), 1), (('surface', 'wood'), 1), (('name', 'Lake Laurentian Loop (10km)'), 1), (('name', 'Thibault Trail'), 1)]
+  tags on those nodes: [{'highway': 'turning_circle'}, {'highway': 'turning_circle'}, {'addr:city': 'Greater Sudbury', 'addr:housenumber': '2471', 'addr:street': 'Ida Street', 'source': 'NRCan-CanVec-10.0'}, {'addr:city': 'Greater Sudbury', 'addr:housenumber': '2558', 'addr:street': 'Ida Street', 'source': 'NRCan-CanVec-10.0'}, {'natural': 'land', 'place': 'islet', 'source': 'NRCan-CanVec-10.0'}, {'natural': 'land', 'place': 'islet', 'source': 'NRCan-CanVec-10.0'}, {'natural': 'land', 'place': 'islet', 'source': 'NRCan-CanVec-10.0'}, {'natural': 'land', 'place': 'islet', 'source': 'NRCan-CanVec-10.0'}, {'natural': 'land', 'place': 'islet', 'source': 'NRCan-CanVec-10.0'}, {'source': 'NRCan-CanVec-10.0', 'tourism': 'picnic_site'}, {'natural': 'land', 'place': 'islet', 'source': 'NRCan-CanVec-10.0'}, {'direction': 'forward', 'highway': 'stop'}, {'barrier': 'gate'}, {'highway': 'bus_stop', 'operator': 'Sudbury Transit', 'public_transport': 'platform'}, {'amenity': 'waste_basket'}, {'amenity': 'waste_basket'}, {'tourism': 'viewpoint'}, {'amenity': 'bench'}, {'amenity': 'parking', 'parking': 'surface'}, {'tourism': 'viewpoint'}, {'amenity': 'bench', 'armrest': 'yes', 'backrest': 'yes', 'material': 'plastic'}, {'description': '360 degree view', 'tourism': 'viewpoint'}, {'amenity': 'bench', 'armrest': 'yes', 'backrest': 'yes', 'material': 'plastic', 'seats': '2'}, {'tourism': 'viewpoint', 'viewpoint': 'platform'}, {'tourism': 'viewpoint', 'viewpoint': 'platform'}]
+Objects with exactly nine parts: 5
+  NINE: nine key points along Lake Laurentian Loop [chain 1] (closed ring)
+     points: 46.44301,-80.97081 46.45246,-80.94139 46.45473,-80.94688 46.45576,-80.94825 46.45496,-80.95413 46.45609,-80.95505 46.45591,-80.96287 46.44724,-80.96744 46.44291,-80.97085
+  NINE: City layer: nine segments named "Lake Laurentian Loop", OBJECTID order [291, 373, 374, 376, 378, 383, 384, 397, 399]
+     lengths m: 5215 735 518 255 131 247 49 2323 543   km: 5.215 0.735 0.518 0.255 0.131 0.247 0.049 2.323 0.543
+     points: 46.44380,-80.94581 46.45608,-80.95505 46.46151,-80.95622 46.45966,-80.95458 46.45576,-80.94825 46.45759,-80.95545 46.45493,-80.94714 46.45459,-80.94695 46.44384,-80.93935
+  NINE: City layer: nine segments named "Lake Laurentian Loop", ground chain order [291, 374, 376, 383, 373, 378, 384, 397, 399]
+     lengths m: 5215 518 255 247 735 131 49 2323 543   km: 5.215 0.518 0.255 0.247 0.735 0.131 0.049 2.323 0.543
+  NINE: OSM way 353644308 (track), nine nodes
+     points: 46.43022,-80.96022 46.42996,-80.96025 46.42972,-80.96023 46.42963,-80.96024 46.42954,-80.96027 46.42946,-80.96034 46.42938,-80.96039 46.42931,-80.96043 46.42925,-80.96044
+  NINE: OSM way 1177709953 (path), nine nodes
+     points: 46.46169,-80.93311 46.46163,-80.93340 46.46149,-80.93396 46.46077,-80.93802 46.46062,-80.93842 46.46003,-80.93980 46.45982,-80.94070 46.45972,-80.94084 46.45965,-80.94096
+  junction coverage from P1 main lot         : 31% of the distance axis is within 25 m of a junction or end (max 4.7 km)
+  junction coverage from P2 2420 South Bay   : 29% of the distance axis is within 25 m of a junction or end (max 4.9 km)
+  junction coverage from A3 Avery centre     : 26% of the distance axis is within 25 m of a junction or end (max 6.8 km)
+  junction coverage from A4 Ida St           : 20% of the distance axis is within 25 m of a junction or end (max 8.7 km)
+  junction coverage from A5 Camp Sudaca      : 22% of the distance axis is within 25 m of a junction or end (max 7.8 km)
+  junction coverage from Moonlight lot       : 19% of the distance axis is within 25 m of a junction or end (max 8.7 km)
+F: mapped trails (LLCA layer + City trails + OSM paths) buffered 30 m cover 8.5% of the box
+F1 on-trail reads (real strings):
+   DIFF[9:12]/SUM[0:3] -> 46.45200, -80.94100  nearest LLCA trail: Lake Laurentian Loop (15 m)
+   DIFF[9:12]/SUM[0:4] -> 46.45200, -80.94130  nearest LLCA trail: Lake Laurentian Loop (2 m)
+   DIFF[9:12]/SUM[0:5] -> 46.45200, -80.94134  nearest LLCA trail: Lake Laurentian Loop (1 m)
+   DIFF[9:13]/SUM[0:3] -> 46.45210, -80.94100  nearest LLCA trail: Lake Laurentian Loop (25 m)
+   DIFF[9:13]/SUM[0:4] -> 46.45210, -80.94130  nearest LLCA trail: Lake Laurentian Loop (11 m)
+   DIFF[9:13]/SUM[0:5] -> 46.45210, -80.94134  nearest LLCA trail: Lake Laurentian Loop (8 m)
+   DIFF[9:14]/SUM[0:3] -> 46.45211, -80.94100  nearest LLCA trail: Lake Laurentian Loop (25 m)
+   DIFF[9:14]/SUM[0:4] -> 46.45211, -80.94130  nearest LLCA trail: Lake Laurentian Loop (11 m)
+   DIFF[9:14]/SUM[0:5] -> 46.45211, -80.94134  nearest LLCA trail: Lake Laurentian Loop (9 m)
+G name reads (real):
+   M1 EN names, layer order | D1 EN digit=item, FR digit=letter -> ialapianwokhti  (longest word 0 letters)
+   M1 EN names, layer order | D2 FR digit=item, EN digit=letter -> lagrurooartaet  (longest word 0 letters)
+   M1 EN names, layer order | value = nth letter of the whole list, EN -> ropaulrna  (longest word 0)
+   M1 EN names, layer order | value = nth name initial, EN -> pn__p__t_
+   M1 EN names, layer order | value = nth letter of the whole list, FR -> uonlaailu  (longest word 0)
+   M1 EN names, layer order | value = nth name initial, FR -> pn__m___p
+   M1 EN names, layer order | value = nth letter of the whole list, SUM -> snkrelgca  (longest word 0)
+   M1 EN names, layer order | value = nth name initial, SUM -> dt__c____
+   M1 EN names, layer order | value = nth letter of the whole list, DIFF -> u_atnyutn  (longest word 0)
+   M1 EN names, layer order | value = nth name initial, DIFF -> p___tl___
+   M1 FR names, layer order | D1 EN digit=item, FR digit=letter -> neissersteteir  (longest word 0 letters)
+   M1 FR names, layer order | D2 FR digit=item, EN digit=letter -> eerinrneieitel  (longest word 0 letters)
+   M1 FR names, layer order | value = nth letter of the whole list, EN -> eegrnedts  (longest word 0)
+   M1 FR names, layer order | value = nth name initial, EN -> ss__s__s_
+   M1 FR names, layer order | value = nth letter of the whole list, FR -> neamrrien  (longest word 0)
+   M1 FR names, layer order | value = nth name initial, FR -> ss__s___s
+   M1 FR names, layer order | value = nth letter of the whole list, SUM -> utiemuist  (longest word 0)
+   M1 FR names, layer order | value = nth name initial, SUM -> ss__c____
+   M1 FR names, layer order | value = nth letter of the whole list, DIFF -> n_eetores  (longest word 0)
+   M1 FR names, layer order | value = nth name initial, DIFF -> s___sc___
+   M4 guide names, guide order | D1 EN digit=item, FR digit=letter -> detetrlpceaehc  (longest word 0 letters)
+   M4 guide names, guide order | D2 FR digit=item, EN digit=letter -> uedrognoelnch_  (longest word 0 letters)
+   M4 guide names, guide order | value = nth letter of the whole list, EN -> iocbolnnp  (longest word 0)
+   M4 guide names, guide order | value = nth name initial, EN -> rp__t__b_
+   M4 guide names, guide order | value = nth letter of the whole list, FR -> ooerghhlo  (longest word 0)
+   M4 guide names, guide order | value = nth name initial, FR -> tp__l___t
+   M4 guide names, guide order | value = nth letter of the whole list, SUM -> tndibautc  (longest word 0)
+   M4 guide names, guide order | value = nth name initial, SUM -> nb__d____
+   M4 guide names, guide order | value = nth letter of the whole list, DIFF -> o_ienenea  (longest word 0)
+   M4 guide names, guide order | value = nth name initial, DIFF -> t___bt___
+Controls:
+  A/B planted from nine neighbouring pool numbers: A=9 B=9 (need 9, 9)
+  C planted from the nine real legs of [City layer: nine segments named "Lake Laurentian L]: length score 9, decimal score 9 (need 9, 9)
+  E planted from the first 8 real legs of Lake Laurentian Loop [chain 1] (closed ring): 8 stops on junctions (need 8)
+  F planted position (a real junction (46.46297, -80.94154)): on trail = True
+  ALL CONTROLS PASSED
+
+DETAILS
+1. Value hits of each string on the City LLCA trail segments (10 m units; 100 m units):
+   EN in 10 m: 2 of 9 -> 25 = Lake Laurentian Loop #376 0.255 km; Chickadee Loop #377 0.250 km; Lake Laurentian Loop #383 0.247 km | 4 = Red Winged Blackbird Trail #396 0.040 km
+   EN in 100 m: 5 of 9 -> 6 = Link Trail #287 0.635 km; Duck Trail #386 0.598 km | 2 = Chickadee Loop #377 0.250 km; Lake Laurentian Loop #383 0.247 km | 3 = Bypass Trail #297 0.312 km; The Great Trail #375 0.304 km; Lake Laurentian Loop #376 0.255 km | 25 = Mount Ramsey Trail #293 2.509 km; Beaver Pond Loop #294 2.520 km | 4 = Link to Ida Street Trail #292 0.393 km; Red Winged Blackbird Trail #300 0.448 km
+   FR in 10 m: 1 of 9 -> 25 = Lake Laurentian Loop #376 0.255 km; Chickadee Loop #377 0.250 km; Lake Laurentian Loop #383 0.247 km
+   FR in 100 m: 6 of 9 -> 3 = Bypass Trail #297 0.312 km; The Great Trail #375 0.304 km; Lake Laurentian Loop #376 0.255 km | 2 = Chickadee Loop #377 0.250 km; Lake Laurentian Loop #383 0.247 km | 16 = Perch Lake Trail #289 1.598 km | 7 = Lake Laurentian Loop #373 0.735 km; Link to University Trail #380 0.716 km | 25 = Mount Ramsey Trail #293 2.509 km; Beaver Pond Loop #294 2.520 km | 3 = Bypass Trail #297 0.312 km; The Great Trail #375 0.304 km; Lake Laurentian Loop #376 0.255 km
+   SUM in 10 m: 6 of 9 -> 9 = Red Winged Blackbird Trail #395 0.086 km | 4 = Red Winged Blackbird Trail #396 0.040 km | 134 = Thibault Trail #299 1.338 km | 53 = Link to University Trail #381 0.528 km | 10 = Perch Lake Trail #393 0.105 km; Perch Lake Trail #394 0.105 km | 39 = Link to Ida Street Trail #292 0.393 km
+   SUM in 100 m: 5 of 9 -> 9 = Chickadee Loop #295 0.906 km | 4 = Link to Ida Street Trail #292 0.393 km; Red Winged Blackbird Trail #300 0.448 km | 10 = The Great Trail #370 0.995 km | 39 = Lake Laurentian Conservation Area to Moonlight Beach Trail #261 3.904 km | 23 = Lake Laurentian Loop #397 2.323 km
+   DIFF in 10 m: 3 of 9 -> 0 = Link to University Trail #379 0.004 km; Link to University Trail #382 0.000 km | 4 = Red Winged Blackbird Trail #396 0.040 km | 45 = Red Winged Blackbird Trail #300 0.448 km
+   DIFF in 100 m: 3 of 9 -> 3 = Bypass Trail #297 0.312 km; The Great Trail #375 0.304 km; Lake Laurentian Loop #376 0.255 km | 0 = Link to University Trail #379 0.004 km; Link to University Trail #382 0.000 km; Lake Laurentian Loop #384 0.049 km; Red Winged Blackbird Trail #396 0.040 km | 4 = Link to Ida Street Trail #292 0.393 km; Red Winged Blackbird Trail #300 0.448 km
+   stepEN in 10 m: 2 of 8 -> 4 = Red Winged Blackbird Trail #396 0.040 km | 39 = Link to Ida Street Trail #292 0.393 km
+   stepEN in 100 m: 3 of 8 -> 4 = Link to Ida Street Trail #292 0.393 km; Red Winged Blackbird Trail #300 0.448 km | 39 = Lake Laurentian Conservation Area to Moonlight Beach Trail #261 3.904 km | 16 = Perch Lake Trail #289 1.598 km
+   stepFR in 10 m: 2 of 8 -> 9 = Red Winged Blackbird Trail #395 0.086 km | 10 = Perch Lake Trail #393 0.105 km; Perch Lake Trail #394 0.105 km
+   stepFR in 100 m: 5 of 8 -> 1 = Alternate Route to Lake Laurentian Loop #290 0.130 km; Lake Laurentian Loop #378 0.131 km; Perch Lake Trail #393 0.105 km; Perch Lake Trail #394 0.105 km; Red Winged Blackbird Trail #395 0.086 km | 9 = Chickadee Loop #295 0.906 km | 7 = Lake Laurentian Loop #373 0.735 km; Link to University Trail #380 0.716 km | 10 = The Great Trail #370 0.995 km | 1 = Alternate Route to Lake Laurentian Loop #290 0.130 km; Lake Laurentian Loop #378 0.131 km; Perch Lake Trail #393 0.105 km; Perch Lake Trail #394 0.105 km; Red Winged Blackbird Trail #395 0.086 km
+2. Nine-section tables (string laid on the nine parts in order):
+   nine key points along Lake Laurentian Loop [chain 1] (closed ring)
+      part   lat        lon        lat pairs   lon pairs |  EN  FR SUM DIFF
+      1   46.44301  -80.97081   [44, 30, 1]   [97, 8, 81] |   6   3   9   3
+      2   46.45246  -80.94139   [45, 24, 46]   [94, 13, 39] |   2   2   4   0
+      3   46.45473  -80.94688   [45, 47, 73]   [94, 68, 88] |  76  58 134  18
+      4   46.45576  -80.94825   [45, 57, 76]   [94, 82, 25] |  37  16  53  21
+      5   46.45496  -80.95413   [45, 49, 96]   [95, 41, 13] |   3   7  10   4
+      6   46.45609  -80.95505   [45, 60, 9]   [95, 50, 5] |  25  14  39  11
+      7   46.45591  -80.96287   [45, 59, 91]   [96, 28, 87] |  69  24  93  45
+      8   46.44724  -80.96744   [44, 72, 24]   [96, 74, 44] |   4  25  29  21
+      9   46.44291  -80.97085   [44, 29, 91]   [97, 8, 85] |  20   3  23  17
+   City layer: nine segments named "Lake Laurentian Loop", OBJECTID order [291, 373, 374, 376, 378, 383, 384, 397, 399]
+      part      km     10m  100m  d12  d23 |  EN  FR SUM DIFF
+      1     5.215    522    52   21   15 |   6   3   9   3
+      2     0.735     73     7   73   35 |   2   2   4   0
+      3     0.518     52     5   51   18 |  76  58 134  18
+      4     0.255     25     3   25   55 |  37  16  53  21
+      5     0.131     13     1   13   31 |   3   7  10   4
+      6     0.247     25     2   24   47 |  25  14  39  11
+      7     0.049      5     0    4   49 |  69  24  93  45
+      8     2.323    232    23   32   23 |   4  25  29  21
+      9     0.543     54     5   54   43 |  20   3  23  17
+      part   lat        lon        lat pairs   lon pairs |  EN  FR SUM DIFF
+      1   46.44380  -80.94581   [44, 38, 80]   [94, 58, 81] |   6   3   9   3
+      2   46.45608  -80.95505   [45, 60, 8]   [95, 50, 5] |   2   2   4   0
+      3   46.46151  -80.95622   [46, 15, 51]   [95, 62, 22] |  76  58 134  18
+      4   46.45966  -80.95458   [45, 96, 66]   [95, 45, 58] |  37  16  53  21
+      5   46.45576  -80.94825   [45, 57, 76]   [94, 82, 25] |   3   7  10   4
+      6   46.45759  -80.95545   [45, 75, 59]   [95, 54, 45] |  25  14  39  11
+      7   46.45493  -80.94714   [45, 49, 93]   [94, 71, 14] |  69  24  93  45
+      8   46.45459  -80.94695   [45, 45, 59]   [94, 69, 95] |   4  25  29  21
+      9   46.44384  -80.93935   [44, 38, 84]   [93, 93, 35] |  20   3  23  17
+   City layer: nine segments named "Lake Laurentian Loop", ground chain order [291, 374, 376, 383, 373, 378, 384, 397, 399]
+      part      km     10m  100m  d12  d23 |  EN  FR SUM DIFF
+      1     5.215    522    52   21   15 |   6   3   9   3
+      2     0.518     52     5   51   18 |   2   2   4   0
+      3     0.255     25     3   25   55 |  76  58 134  18
+      4     0.247     25     2   24   47 |  37  16  53  21
+      5     0.735     73     7   73   35 |   3   7  10   4
+      6     0.131     13     1   13   31 |  25  14  39  11
+      7     0.049      5     0    4   49 |  69  24  93  45
+      8     2.323    232    23   32   23 |   4  25  29  21
+      9     0.543     54     5   54   43 |  20   3  23  17
+   OSM way 353644308 (track), nine nodes
+      part   lat        lon        lat pairs   lon pairs |  EN  FR SUM DIFF
+      1   46.43022  -80.96022   [43, 2, 22]   [96, 2, 22] |   6   3   9   3
+      2   46.42996  -80.96025   [42, 99, 96]   [96, 2, 25] |   2   2   4   0
+      3   46.42972  -80.96023   [42, 97, 72]   [96, 2, 23] |  76  58 134  18
+      4   46.42963  -80.96024   [42, 96, 63]   [96, 2, 24] |  37  16  53  21
+      5   46.42954  -80.96027   [42, 95, 54]   [96, 2, 27] |   3   7  10   4
+      6   46.42946  -80.96034   [42, 94, 46]   [96, 3, 34] |  25  14  39  11
+      7   46.42938  -80.96039   [42, 93, 38]   [96, 3, 39] |  69  24  93  45
+      8   46.42931  -80.96043   [42, 93, 31]   [96, 4, 43] |   4  25  29  21
+      9   46.42925  -80.96044   [42, 92, 25]   [96, 4, 44] |  20   3  23  17
+   OSM way 1177709953 (path), nine nodes
+      part   lat        lon        lat pairs   lon pairs |  EN  FR SUM DIFF
+      1   46.46169  -80.93311   [46, 16, 69]   [93, 31, 11] |   6   3   9   3
+      2   46.46163  -80.93340   [46, 16, 63]   [93, 34, 40] |   2   2   4   0
+      3   46.46149  -80.93396   [46, 14, 49]   [93, 39, 96] |  76  58 134  18
+      4   46.46077  -80.93802   [46, 7, 77]   [93, 80, 2] |  37  16  53  21
+      5   46.46062  -80.93842   [46, 6, 62]   [93, 84, 42] |   3   7  10   4
+      6   46.46003  -80.93980   [46, 0, 3]   [93, 98, 80] |  25  14  39  11
+      7   46.45982  -80.94070   [45, 98, 82]   [94, 7, 70] |  69  24  93  45
+      8   46.45972  -80.94084   [45, 97, 72]   [94, 8, 84] |   4  25  29  21
+      9   46.45965  -80.94096   [45, 96, 65]   [94, 9, 96] |  20   3  23  17
+3. From the main lot (P1), each value as value x 100 m and value x 10 m: distance to the nearest junction or trail end
+   EN: 6->17m/88m  2->6m/128m  76->2866m/19m  37->104m/99m  3->29m/118m  25->62m/21m  69->2166m/3m  4->86m/108m  20->8m/6m
+   FR: 3->29m/118m  2->6m/128m  58->1066m/3m  16->1m/9m  7->7m/78m  14->44m/8m  24->67m/31m  25->62m/21m  3->29m/118m
+   SUM: 9->34m/58m  4->86m/108m  134->8666m/12m  53->566m/44m  10->51m/48m  39->90m/96m  93->4566m/4m  29->134m/19m  23->33m/24m
+   DIFF: 3->29m/118m  0->148m/148m  18->19m/1m  21->49m/4m  4->86m/108m  11->31m/38m  45->234m/36m  21->49m/4m  17->6m/11m
+   junctions and ends from P1 (m): 148 151 181 206 271 486 583 622 693 718 779 815 861 934 949 1069 1185 1352 1356 1569 1599 1706 1727 1754 1819 1912 2008 2024 2051 2333 2562 2680 3034 3291 3509 3596 3990 4734
+4. The coordinate read 46.452 N, 80.94134 W (latitude digits from DIFF, longitude digits from SUM):
+   1 m from the Lake Laurentian Loop line; 517 m from the main lot P1; nearest junction or end 51 m away at (46.45246, -80.94139)
+   random keys with at least one on-trail read, lat from EN / lon from EN: 9.4%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from EN / lon from FR: 10.7%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from EN / lon from SUM: 11.7%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from EN / lon from DIFF: 5.4%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from FR / lon from EN: 11.5%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from FR / lon from FR: 10.0%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from FR / lon from SUM: 11.2%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from FR / lon from DIFF: 6.0%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from SUM / lon from EN: 8.4%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from SUM / lon from FR: 8.1%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from SUM / lon from SUM: 6.5%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from SUM / lon from DIFF: 2.9%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from DIFF / lon from EN: 11.6%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from DIFF / lon from FR: 10.6%  (real: 0 reads)
+   random keys with at least one on-trail read, lat from DIFF / lon from SUM: 9.3%  (real: 9 reads)
+   random keys with at least one on-trail read, lat from DIFF / lon from DIFF: 4.5%  (real: 0 reads)
+   random keys with at least one on-trail read in ANY of the 16 pairings: 66.0%
+5. DIFF on Beaver Pond Loop chain 1: key positions from the end (m): 0 948 1691 1906 2078 2329
+
+CELLS: 1894 looks in all.
+  p < 0.050: 27 cells (a family this size gives about 94.7 by chance if cells were independent)
+  p < 0.010: 6 cells (a family this size gives about 18.9 by chance if cells were independent)
+  p < 0.001: 1 cells (a family this size gives about 1.9 by chance if cells were independent)
+  by test: {'A value hits': 172, 'B in-order run': 168, 'C nine sections': 168, 'D distance from access': 108, 'D distance along trail': 576, 'E nine successive legs': 640, 'F coordinates': 32, 'G name reads': 30}
+
+Top 30 cells by p:
+  p=0.0009  score 6.00 (chance mean 1.74)  [SUM] A value hits | M2 City LLCA segments, 10 m | pool 29 numbers, covers 19% of 1-99
+  p=0.0022  score 3.00 (chance mean 0.28)  [DIFF] D distance along trail | Beaver Pond Loop [chain 1] from end, value x 100 m | 
+  p=0.0023  score 5.00 (chance mean 1.94)  [SUM] A value hits | M2 City LLCA segments, 100 m | pool 18 numbers, covers 17% of 1-99
+  p=0.0043  score 2.00 (chance mean 0.29)  [DIFF] B in-order run | legs along Beaver Pond Loop [chain 1], km decimals 1-2 | 5 items
+  p=0.0089  score 2.00 (chance mean 0.57)  [stepFR] B in-order run | legs along Beaver Pond Loop [chain 1], 100 m | 5 items
+  p=0.0097  score 2.00 (chance mean 0.59)  [stepFR] B in-order run | legs along Link Trail [chain 1], 100 m | 6 items
+  p=0.0126  score 3.00 (chance mean 0.59)  [stepFR] D distance along trail | NASA Trail from start, value x 10 m | 
+  p=0.0126  score 3.00 (chance mean 0.59)  [stepFR] D distance along trail | NASA Trail from end, value x 10 m | 
+  p=0.0126  score 3.00 (chance mean 0.59)  [stepFR] D distance along trail | Perch Lake Trail from end, value x 10 m | 
+  p=0.0127  score 2.00 (chance mean 0.79)  [stepFR] B in-order run | M4 guide lengths, km whole | 13 items
+  p=0.0132  score 5.00 (chance mean 2.00)  [stepFR] A value hits | M4 printed guide numbers | pool 21 numbers, covers 14% of 1-99
+  p=0.0147  score 2.00 (chance mean 0.27)  [stepFR] D distance along trail | NASA Trail from start, value x 100 m | 
+  p=0.0147  score 2.00 (chance mean 0.27)  [stepFR] D distance along trail | NASA Trail from end, value x 100 m | 
+  p=0.0207  score 3.00 (chance mean 0.82)  [stepFR] A value hits | M3 OSM numbers in tags of trail ways and nodes near LLCA | pool 5 numbers, covers 4% of 1-99
+  p=0.0213  score 2.00 (chance mean 0.29)  [FR] E nine successive legs | Lake Laurentian Loop [chain 1] (closed ring) from A3 Avery centre forward, leg = value x 100 m | 
+  p=0.0213  score 9.00 (chance mean 0.51)  [DIFF/SUM] F coordinates | F1 digit windows 46.x N / 80.x W: lat from DIFF, lon from SUM (reads in box: 21) | score = reads within 30 m of a mapped trail; 3000 null keys
+  p=0.0273  score 6.00 (chance mean 2.88)  [stepEN] A value hits | all legs between junctions, 10 m | pool 38 numbers, covers 33% of 1-99
+  p=0.0281  score 2.00 (chance mean 0.28)  [FR] D distance along trail | Mount Ramsey Trail [chain 2] from start, value x 10 m | 
+  p=0.0281  score 2.00 (chance mean 0.28)  [FR] D distance along trail | Mount Ramsey Trail [chain 2] from end, value x 10 m | 
+  p=0.0294  score 2.00 (chance mean 0.28)  [FR] D distance along trail | Point Trails [chain 3] from start, value x 10 m | 
+  p=0.0294  score 2.00 (chance mean 0.28)  [FR] D distance along trail | Point Trails [chain 3] from end, value x 10 m | 
+  p=0.0365  score 3.00 (chance mean 0.89)  [FR] D distance along trail | Red-Winged Blackbird Trail [chain 1] from end, value x 100 m | 
+  p=0.0393  score 5.00 (chance mean 2.52)  [stepFR] A value hits | M2 City LLCA segments, 100 m | pool 18 numbers, covers 17% of 1-99
+  p=0.0407  score 2.00 (chance mean 0.37)  [stepFR] D distance along trail | Perch Lake Trail from end, value x 100 m | 
+  p=0.0471  score 2.00 (chance mean 0.38)  [DIFF] D distance along trail | Link Trail [chain 1] from start, value x 100 m | 
+  p=0.0486  score 1.00 (chance mean 0.06)  [SDIF] E nine successive legs | City link LLCA-Moonlight (261) from start forward, leg = value x 10 m | 
+  p=0.0486  score 1.00 (chance mean 0.06)  [SDIF] E nine successive legs | City link LLCA-Moonlight (261) from end backward, leg = value x 10 m | 
+  p=0.0503  score 2.00 (chance mean 0.85)  [FR] B in-order run | legs along Chickadee Loop (closed ring), 100 m | 3 items
+  p=0.0508  score 2.00 (chance mean 0.23)  [SDIF] E nine successive legs | Link Trail [chain 1] from start forward, leg = value x 10 m | 
+  p=0.0510  score 2.00 (chance mean 0.92)  [EN] B in-order run | M4 guide lengths guide order, 100 m | 13 items

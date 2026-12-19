@@ -1,0 +1,9522 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T02:55:14Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 61098231,
+  "lat": 46.4358342,
+  "lon": -80.9701212,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 301562071,
+  "lat": 46.4709836,
+  "lon": -80.9701837,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 333473845,
+  "lat": 46.4666416,
+  "lon": -80.9738711,
+  "tags": {
+    "amenity": "university",
+    "name": "Laurentian University",
+    "wikidata": "Q3551432",
+    "wikipedia": "en:Laurentian University"
+  }
+},
+{
+  "type": "node",
+  "id": 344631417,
+  "lat": 46.4817019,
+  "lon": -80.9069408,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 385017051,
+  "lat": 46.4327834,
+  "lon": -80.9729987,
+  "tags": {
+    "highway": "motorway_junction",
+    "noref": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 385017068,
+  "lat": 46.4382837,
+  "lon": -80.9635066,
+  "tags": {
+    "highway": "motorway_junction",
+    "noref": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 385027135,
+  "lat": 46.4356007,
+  "lon": -80.9663004,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 385027157,
+  "lat": 46.4356168,
+  "lon": -80.9664702,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 385027162,
+  "lat": 46.4358383,
+  "lon": -80.9698888,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 385027166,
+  "lat": 46.4350948,
+  "lon": -80.9666944,
+  "tags": {
+    "direction": "forward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 385035552,
+  "lat": 46.4343473,
+  "lon": -80.9660934,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 385035584,
+  "lat": 46.4341317,
+  "lon": -80.9516562,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 385035714,
+  "lat": 46.4316751,
+  "lon": -80.9302696,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 385035793,
+  "lat": 46.4345898,
+  "lon": -80.9204102,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 385035794,
+  "lat": 46.4342030,
+  "lon": -80.9215651,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 412979515,
+  "lat": 46.4411125,
+  "lon": -80.9844522,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "both"
+  }
+},
+{
+  "type": "node",
+  "id": 412980354,
+  "lat": 46.4591931,
+  "lon": -80.9809179,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413034924,
+  "lat": 46.4690574,
+  "lon": -80.9755593,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop",
+    "stop": "minor"
+  }
+},
+{
+  "type": "node",
+  "id": 413055370,
+  "lat": 46.4823955,
+  "lon": -80.9561203,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413065162,
+  "lat": 46.4357882,
+  "lon": -80.9838443,
+  "tags": {
+    "direction": "both",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 413087457,
+  "lat": 46.4561502,
+  "lon": -80.9786690,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413094268,
+  "lat": 46.4531844,
+  "lon": -80.9810405,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413101538,
+  "lat": 46.4643670,
+  "lon": -80.9654889,
+  "tags": {
+    "direction": "both",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 413102652,
+  "lat": 46.4378172,
+  "lon": -80.9827127,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413126994,
+  "lat": 46.4544600,
+  "lon": -80.9777570,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413140344,
+  "lat": 46.4625349,
+  "lon": -80.9713170,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413143323,
+  "lat": 46.4788971,
+  "lon": -80.9671164,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413191659,
+  "lat": 46.4835164,
+  "lon": -80.9761525,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413213985,
+  "lat": 46.4844650,
+  "lon": -80.9395627,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413218840,
+  "lat": 46.4780110,
+  "lon": -80.9589706,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413219023,
+  "lat": 46.4552712,
+  "lon": -80.9786808,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413229457,
+  "lat": 46.4525392,
+  "lon": -80.9808652,
+  "tags": {
+    "direction": "backward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 413244840,
+  "lat": 46.4573662,
+  "lon": -80.9827291,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413246411,
+  "lat": 46.4795701,
+  "lon": -80.9669960,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 413258498,
+  "lat": 46.4710473,
+  "lon": -80.9568641,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 1293387619,
+  "lat": 46.4357060,
+  "lon": -80.9699863,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 1293387730,
+  "lat": 46.4357201,
+  "lon": -80.9663638,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 1293387751,
+  "lat": 46.4393682,
+  "lon": -80.9710950,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 1616233350,
+  "lat": 46.4618357,
+  "lon": -80.9637920,
+  "tags": {
+    "name": "Northern Ontario School of Medicine",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 2344656531,
+  "lat": 46.4843581,
+  "lon": -80.9840818,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2349345737,
+  "lat": 46.4845022,
+  "lon": -80.9834461,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2349777096,
+  "lat": 46.4842788,
+  "lon": -80.9800236,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2349798063,
+  "lat": 46.4839962,
+  "lon": -80.9777597,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2349865122,
+  "lat": 46.4837336,
+  "lon": -80.9772769,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "both",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 2349874134,
+  "lat": 46.4836185,
+  "lon": -80.9784870,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2349874141,
+  "lat": 46.4835689,
+  "lon": -80.9796464,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2350977953,
+  "lat": 46.4834347,
+  "lon": -80.9804551,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2453266759,
+  "lat": 46.4833642,
+  "lon": -80.9775964,
+  "tags": {
+    "addr:housenumber": "573",
+    "addr:street": "Bayview Lane"
+  }
+},
+{
+  "type": "node",
+  "id": 2453266766,
+  "lat": 46.4834083,
+  "lon": -80.9775180,
+  "tags": {
+    "addr:housenumber": "571",
+    "addr:street": "Bayview Lane"
+  }
+},
+{
+  "type": "node",
+  "id": 2453284869,
+  "lat": 46.4833430,
+  "lon": -80.9834213,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2453292790,
+  "lat": 46.4827033,
+  "lon": -80.9824264,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 2453292792,
+  "lat": 46.4826319,
+  "lon": -80.9833892,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2453299705,
+  "lat": 46.4827809,
+  "lon": -80.9826704,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2460844900,
+  "lat": 46.4665044,
+  "lon": -80.9536159,
+  "tags": {
+    "direction": "both",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2460845007,
+  "lat": 46.4597578,
+  "lon": -80.9414409,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 2468696792,
+  "lat": 46.4833461,
+  "lon": -80.9836643,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306941,
+  "lat": 46.4325388,
+  "lon": -80.9603650,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1038",
+    "addr:street": "Clementine Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306943,
+  "lat": 46.4325389,
+  "lon": -80.9606655,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1038",
+    "addr:street": "Clementine Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306946,
+  "lat": 46.4328055,
+  "lon": -80.9405465,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1040",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306949,
+  "lat": 46.4325308,
+  "lon": -80.9591281,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1046",
+    "addr:street": "Clementine Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306953,
+  "lat": 46.4340855,
+  "lon": -80.9638224,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1054",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306965,
+  "lat": 46.4325373,
+  "lon": -80.9599789,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1082",
+    "addr:street": "Clementine Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306970,
+  "lat": 46.4339085,
+  "lon": -80.9638925,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1127",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306978,
+  "lat": 46.4337110,
+  "lon": -80.9590086,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1138",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306990,
+  "lat": 46.4337191,
+  "lon": -80.9588804,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1146",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502306994,
+  "lat": 46.4336405,
+  "lon": -80.9573553,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1147",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307003,
+  "lat": 46.4335496,
+  "lon": -80.9587400,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1171",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307012,
+  "lat": 46.4338268,
+  "lon": -80.9572422,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1190",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307015,
+  "lat": 46.4342510,
+  "lon": -80.9517460,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1222",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307030,
+  "lat": 46.4346525,
+  "lon": -80.9477618,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1269",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307032,
+  "lat": 46.4334695,
+  "lon": -80.9520090,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1271",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307035,
+  "lat": 46.4336727,
+  "lon": -80.9569701,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1271",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307039,
+  "lat": 46.4257406,
+  "lon": -80.9480783,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1275",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307041,
+  "lat": 46.4342241,
+  "lon": -80.9514761,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1279",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307044,
+  "lat": 46.4256024,
+  "lon": -80.9500981,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1282",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307047,
+  "lat": 46.4259075,
+  "lon": -80.9482019,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1282",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307054,
+  "lat": 46.4254302,
+  "lon": -80.9500332,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1309",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307063,
+  "lat": 46.4257027,
+  "lon": -80.9457298,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1331",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307066,
+  "lat": 46.4348452,
+  "lon": -80.9476527,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1332",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307094,
+  "lat": 46.4348597,
+  "lon": -80.9475256,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1342",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307098,
+  "lat": 46.4259146,
+  "lon": -80.9478152,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1348",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307103,
+  "lat": 46.4349670,
+  "lon": -80.9448272,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1353",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307110,
+  "lat": 46.4258806,
+  "lon": -80.9457261,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1396",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307119,
+  "lat": 46.4257438,
+  "lon": -80.9479506,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1405",
+    "addr:street": "Cawthorpe Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307123,
+  "lat": 46.4351371,
+  "lon": -80.9449574,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1414",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307126,
+  "lat": 46.4346963,
+  "lon": -80.9473769,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1417",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307129,
+  "lat": 46.4349702,
+  "lon": -80.9427001,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1425",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307131,
+  "lat": 46.4351492,
+  "lon": -80.9445708,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1432",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307147,
+  "lat": 46.4351483,
+  "lon": -80.9428132,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1478",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307148,
+  "lat": 46.4349445,
+  "lon": -80.9405747,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1489",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307150,
+  "lat": 46.4349713,
+  "lon": -80.9446987,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1489",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307152,
+  "lat": 46.4351456,
+  "lon": -80.9424255,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1496",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307166,
+  "lat": 46.4351213,
+  "lon": -80.9404762,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1534",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307169,
+  "lat": 46.4349694,
+  "lon": -80.9425714,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1549",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307172,
+  "lat": 46.4351403,
+  "lon": -80.9403542,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1570",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307174,
+  "lat": 46.4349668,
+  "lon": -80.9361967,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1571",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307178,
+  "lat": 46.4349679,
+  "lon": -80.9381188,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1579",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307181,
+  "lat": 46.4349682,
+  "lon": -80.9382476,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1581",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307184,
+  "lat": 46.4349776,
+  "lon": -80.9401894,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1583",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307192,
+  "lat": 46.4351462,
+  "lon": -80.9382466,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1622",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307195,
+  "lat": 46.4351459,
+  "lon": -80.9381178,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1624",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307198,
+  "lat": 46.4324232,
+  "lon": -80.9341211,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1648",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307201,
+  "lat": 46.4349115,
+  "lon": -80.9342561,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1648",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307204,
+  "lat": 46.4370595,
+  "lon": -80.9313134,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1671",
+    "addr:street": "Desloges Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307207,
+  "lat": 46.4351449,
+  "lon": -80.9363155,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1674",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307218,
+  "lat": 46.4349557,
+  "lon": -80.9343228,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1691",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307220,
+  "lat": 46.4351322,
+  "lon": -80.9359299,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1716",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307226,
+  "lat": 46.4323946,
+  "lon": -80.9338619,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1727",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307229,
+  "lat": 46.4349166,
+  "lon": -80.9339987,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1727",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307232,
+  "lat": 46.4349625,
+  "lon": -80.9360683,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1727",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307263,
+  "lat": 46.4351343,
+  "lon": -80.9342025,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1744",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307267,
+  "lat": 46.4351809,
+  "lon": -80.9359921,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1771",
+    "addr:street": "Desloges Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307273,
+  "lat": 46.4316263,
+  "lon": -80.9301706,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1790",
+    "addr:street": "Potvin Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307277,
+  "lat": 46.4351368,
+  "lon": -80.9340738,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1794",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307279,
+  "lat": 46.4351417,
+  "lon": -80.9315184,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1794",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307286,
+  "lat": 46.4349637,
+  "lon": -80.9315163,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1803",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307289,
+  "lat": 46.4320334,
+  "lon": -80.9338403,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1803",
+    "addr:street": "Potvin Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307293,
+  "lat": 46.4349632,
+  "lon": -80.9339368,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1807",
+    "addr:street": "Pioneer Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307301,
+  "lat": 46.4320622,
+  "lon": -80.9340999,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1838",
+    "addr:street": "Potvin Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307308,
+  "lat": 46.4316594,
+  "lon": -80.9304490,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1869",
+    "addr:street": "Potvin Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307354,
+  "lat": 46.4320698,
+  "lon": -80.9214986,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2260",
+    "addr:street": "Richard Lake Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307357,
+  "lat": 46.4320830,
+  "lon": -80.9206284,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2260",
+    "addr:street": "Richard Lake Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307370,
+  "lat": 46.4317007,
+  "lon": -80.9165470,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2377",
+    "addr:street": "Crown Ridge Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307373,
+  "lat": 46.4320514,
+  "lon": -80.9167851,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2388",
+    "addr:street": "Richard Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307379,
+  "lat": 46.4321354,
+  "lon": -80.9100341,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2409",
+    "addr:street": "Crown Ridge Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307383,
+  "lat": 46.4361683,
+  "lon": -80.9721827,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2468",
+    "addr:street": "Ida Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307387,
+  "lat": 46.4327560,
+  "lon": -80.9404807,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2500",
+    "addr:street": "South Lane Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307389,
+  "lat": 46.4351925,
+  "lon": -80.9427412,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2510",
+    "addr:street": "Laforge Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307391,
+  "lat": 46.4373824,
+  "lon": -80.9421546,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2517",
+    "addr:street": "Laforge Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307393,
+  "lat": 46.4373931,
+  "lon": -80.9812147,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2527",
+    "addr:street": "Access Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307394,
+  "lat": 46.4373219,
+  "lon": -80.9809747,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2532",
+    "addr:street": "Access Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307404,
+  "lat": 46.4321683,
+  "lon": -80.9097806,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2552",
+    "addr:street": "Crown Ridge Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307407,
+  "lat": 46.4351859,
+  "lon": -80.9448907,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2556",
+    "addr:street": "Philip Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307410,
+  "lat": 46.4367305,
+  "lon": -80.9838250,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2569",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307738,
+  "lat": 46.4351937,
+  "lon": -80.9446325,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2571",
+    "addr:street": "Philip Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307746,
+  "lat": 46.4363531,
+  "lon": -80.9445638,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2571",
+    "addr:street": "Philip Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307751,
+  "lat": 46.4363604,
+  "lon": -80.9448211,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2572",
+    "addr:street": "Philip Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307761,
+  "lat": 46.4316954,
+  "lon": -80.9168044,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2576",
+    "addr:street": "Crown Ridge Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307765,
+  "lat": 46.4351906,
+  "lon": -80.9424823,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2579",
+    "addr:street": "Laforge Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307770,
+  "lat": 46.4359616,
+  "lon": -80.9719540,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2589",
+    "addr:street": "Ida Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307782,
+  "lat": 46.4349317,
+  "lon": -80.9402527,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2599",
+    "addr:street": "South Lane Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307787,
+  "lat": 46.4331143,
+  "lon": -80.9404898,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2600",
+    "addr:street": "South Lane Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307792,
+  "lat": 46.4368213,
+  "lon": -80.9835728,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2608",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307804,
+  "lat": 46.4330909,
+  "lon": -80.9402320,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2621",
+    "addr:street": "South Lane Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307809,
+  "lat": 46.4359554,
+  "lon": -80.9838615,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2625",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307832,
+  "lat": 46.4365544,
+  "lon": -80.9835717,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2630",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307838,
+  "lat": 46.4335932,
+  "lon": -80.9760509,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2630",
+    "addr:street": "Green Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307845,
+  "lat": 46.4354355,
+  "lon": -80.9758424,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2635",
+    "addr:street": "Green Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307850,
+  "lat": 46.4348992,
+  "lon": -80.9405099,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2640",
+    "addr:street": "South Lane Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307856,
+  "lat": 46.4366415,
+  "lon": -80.9838247,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2641",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307861,
+  "lat": 46.4359531,
+  "lon": -80.9836040,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2642",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307868,
+  "lat": 46.4345880,
+  "lon": -80.9202991,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2643",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307879,
+  "lat": 46.4322914,
+  "lon": -80.9216928,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2648",
+    "addr:street": "Sunset Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307913,
+  "lat": 46.4342011,
+  "lon": -80.9214326,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2663",
+    "addr:street": "Sunset Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307923,
+  "lat": 46.4338324,
+  "lon": -80.9477086,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2676",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307940,
+  "lat": 46.4338059,
+  "lon": -80.9474515,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2685",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307946,
+  "lat": 46.4346445,
+  "lon": -80.9474410,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2685",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307954,
+  "lat": 46.4346152,
+  "lon": -80.9476988,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2694",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307972,
+  "lat": 46.4342013,
+  "lon": -80.9216901,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2704",
+    "addr:street": "Sunset Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307979,
+  "lat": 46.4322933,
+  "lon": -80.9214354,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2709",
+    "addr:street": "Sunset Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307988,
+  "lat": 46.4335966,
+  "lon": -80.9757935,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2711",
+    "addr:street": "Green Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502307994,
+  "lat": 46.4355468,
+  "lon": -80.9761698,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2712",
+    "addr:street": "Green Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308015,
+  "lat": 46.4334477,
+  "lon": -80.9474599,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2725",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308075,
+  "lat": 46.4323797,
+  "lon": -80.9202814,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2725",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308081,
+  "lat": 46.4323041,
+  "lon": -80.9205474,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2726",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308087,
+  "lat": 46.4323880,
+  "lon": -80.9205387,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2726",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308090,
+  "lat": 46.4324744,
+  "lon": -80.9205347,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2726",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308093,
+  "lat": 46.4345868,
+  "lon": -80.9205566,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2726",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308096,
+  "lat": 46.4322150,
+  "lon": -80.9202986,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2731",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308098,
+  "lat": 46.4324686,
+  "lon": -80.9202772,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2731",
+    "addr:street": "Whippoorwill Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308100,
+  "lat": 46.4327528,
+  "lon": -80.9590621,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2735",
+    "addr:street": "Octave Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308102,
+  "lat": 46.4334846,
+  "lon": -80.9590616,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2735",
+    "addr:street": "Octave Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308105,
+  "lat": 46.4259586,
+  "lon": -80.9481324,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2736",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308118,
+  "lat": 46.4324933,
+  "lon": -80.9600441,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2760",
+    "addr:street": "Winterhaven Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308128,
+  "lat": 46.4325733,
+  "lon": -80.9588055,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2763",
+    "addr:street": "Octave Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308135,
+  "lat": 46.4300969,
+  "lon": -80.9603511,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2765",
+    "addr:street": "Winterhaven Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308149,
+  "lat": 46.4324943,
+  "lon": -80.9603016,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2803",
+    "addr:street": "Winterhaven Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308154,
+  "lat": 46.4308727,
+  "lon": -80.9588341,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2817",
+    "addr:street": "Octave Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308161,
+  "lat": 46.4300943,
+  "lon": -80.9600937,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2854",
+    "addr:street": "Winterhaven Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308211,
+  "lat": 46.4356444,
+  "lon": -80.9838089,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2976",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308212,
+  "lat": 46.4359104,
+  "lon": -80.9839283,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2993",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308213,
+  "lat": 46.4362557,
+  "lon": -80.9760395,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2995",
+    "addr:street": "Regent Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308290,
+  "lat": 46.4355602,
+  "lon": -80.9819269,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3011",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308292,
+  "lat": 46.4359070,
+  "lon": -80.9835421,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3024",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308296,
+  "lat": 46.4259626,
+  "lon": -80.9478734,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3025",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308298,
+  "lat": 46.4334740,
+  "lon": -80.9477166,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3030",
+    "addr:street": "Henri Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308301,
+  "lat": 46.4320570,
+  "lon": -80.9165252,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3059",
+    "addr:street": "Richard Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308304,
+  "lat": 46.4356433,
+  "lon": -80.9836802,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3063",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308311,
+  "lat": 46.4356517,
+  "lon": -80.9723035,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3070",
+    "addr:street": "Regent Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308313,
+  "lat": 46.4359274,
+  "lon": -80.9759058,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3070",
+    "addr:street": "Regent Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308319,
+  "lat": 46.4357065,
+  "lon": -80.9759775,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3075",
+    "addr:street": "Herold Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308322,
+  "lat": 46.4358256,
+  "lon": -80.9818480,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3076",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308325,
+  "lat": 46.4357033,
+  "lon": -80.9815020,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3085",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308328,
+  "lat": 46.4355622,
+  "lon": -80.9762623,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3094",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308341,
+  "lat": 46.4355050,
+  "lon": -80.9710271,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3201",
+    "addr:street": "Herold Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308350,
+  "lat": 46.4357684,
+  "lon": -80.9765243,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3249",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308353,
+  "lat": 46.4355210,
+  "lon": -80.9818119,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3252",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308356,
+  "lat": 46.4336002,
+  "lon": -80.9572912,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3263",
+    "addr:street": "Ckso Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308359,
+  "lat": 46.4357927,
+  "lon": -80.9760684,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3274",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308362,
+  "lat": 46.4359033,
+  "lon": -80.9759931,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3274",
+    "addr:street": "Algonquin Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308389,
+  "lat": 46.4371542,
+  "lon": -80.9812706,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "376",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308406,
+  "lat": 46.4334133,
+  "lon": -80.9519470,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3767",
+    "addr:street": "Mtc Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308427,
+  "lat": 46.4337945,
+  "lon": -80.9477728,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3864",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308431,
+  "lat": 46.4341779,
+  "lon": -80.9514421,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3864",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308434,
+  "lat": 46.4367777,
+  "lon": -80.9835058,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "387",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308471,
+  "lat": 46.4337549,
+  "lon": -80.9473883,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3949",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308474,
+  "lat": 46.4330748,
+  "lon": -80.9405532,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3973",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308481,
+  "lat": 46.4334857,
+  "lon": -80.9473948,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "4030",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308522,
+  "lat": 46.4373375,
+  "lon": -80.9813084,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "443",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308526,
+  "lat": 46.4365997,
+  "lon": -80.9835050,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "444",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308538,
+  "lat": 46.4319194,
+  "lon": -80.9223825,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "4474",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308541,
+  "lat": 46.4319305,
+  "lon": -80.9300909,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "4474",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308563,
+  "lat": 46.4358450,
+  "lon": -80.9817494,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "459",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308567,
+  "lat": 46.4316546,
+  "lon": -80.9222494,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "4597",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308569,
+  "lat": 46.4316605,
+  "lon": -80.9300768,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "4597",
+    "addr:street": "Highway 69",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308575,
+  "lat": 46.4372469,
+  "lon": -80.9809752,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "466",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308598,
+  "lat": 46.4371351,
+  "lon": -80.9811767,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "509",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308622,
+  "lat": 46.4357599,
+  "lon": -80.9815148,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "522",
+    "addr:street": "Culver Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308696,
+  "lat": 46.4340234,
+  "lon": -80.9641873,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "905",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308701,
+  "lat": 46.4344045,
+  "lon": -80.9659128,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "906",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308714,
+  "lat": 46.4327307,
+  "lon": -80.9402221,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "965",
+    "addr:street": "South Lane Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308717,
+  "lat": 46.4335253,
+  "lon": -80.9591257,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "975",
+    "addr:street": "Goodview Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502308718,
+  "lat": 46.4354722,
+  "lon": -80.9396510,
+  "tags": {
+    "name": "McFarlane Lake",
+    "place": "village",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502327240,
+  "lat": 46.4309669,
+  "lon": -80.9280276,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2502327842,
+  "lat": 46.4334276,
+  "lon": -80.9507919,
+  "tags": {
+    "man_made": "tower",
+    "source": "NRCan-CanVec-10.0",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 2502327896,
+  "lat": 46.4333946,
+  "lon": -80.9510743,
+  "tags": {
+    "addr:city": "Sudbury",
+    "addr:housenumber": "3767",
+    "addr:postcode": "P3G 1E3",
+    "addr:province": "Ontario",
+    "addr:street": "Highway 69 South",
+    "addr:unit": "Suite 1",
+    "amenity": "police",
+    "building": "yes",
+    "name": "Ontario Provincial Police - Sudbury Detachment",
+    "operator": "Ontario Provincial Police",
+    "operator:wikidata": "Q1046157",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502328821,
+  "lat": 46.4372542,
+  "lon": -80.9339655,
+  "tags": {
+    "power": "substation",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334377,
+  "lat": 46.4566241,
+  "lon": -80.9800581,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "111",
+    "addr:street": "Eden Point Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334379,
+  "lat": 46.4574474,
+  "lon": -80.9828105,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "116",
+    "addr:street": "Eden Point Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334381,
+  "lat": 46.4545616,
+  "lon": -80.9782202,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "12",
+    "addr:street": "Delia Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334385,
+  "lat": 46.4686594,
+  "lon": -80.9597532,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1211",
+    "addr:street": "Belmont Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334386,
+  "lat": 46.4671866,
+  "lon": -80.9580622,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1212",
+    "addr:street": "Belmont Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334388,
+  "lat": 46.4685007,
+  "lon": -80.9485394,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1221",
+    "addr:street": "Keast Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334390,
+  "lat": 46.4685505,
+  "lon": -80.9599571,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1236",
+    "addr:street": "Belmont Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334391,
+  "lat": 46.4673012,
+  "lon": -80.9578638,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1239",
+    "addr:street": "Belmont Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334394,
+  "lat": 46.4650788,
+  "lon": -80.9651756,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1250",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334395,
+  "lat": 46.4684639,
+  "lon": -80.9602372,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1253",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334396,
+  "lat": 46.4685589,
+  "lon": -80.9600495,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1253",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334397,
+  "lat": 46.4686075,
+  "lon": -80.9603894,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1256",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334403,
+  "lat": 46.4687221,
+  "lon": -80.9597436,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1339",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334404,
+  "lat": 46.4647164,
+  "lon": -80.9580194,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1342",
+    "addr:street": "Arlington Boulevard",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334405,
+  "lat": 46.4672351,
+  "lon": -80.9577169,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1355",
+    "addr:street": "Arlington Boulevard",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334406,
+  "lat": 46.4650461,
+  "lon": -80.9650558,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1360",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334407,
+  "lat": 46.4665515,
+  "lon": -80.9536998,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1366",
+    "addr:street": "Keast Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334408,
+  "lat": 46.4666154,
+  "lon": -80.9533492,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1377",
+    "addr:street": "Keast Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334410,
+  "lat": 46.4683995,
+  "lon": -80.9487513,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1380",
+    "addr:street": "Keast Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334411,
+  "lat": 46.4671107,
+  "lon": -80.9580122,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1398",
+    "addr:street": "Arlington Boulevard",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334414,
+  "lat": 46.4646673,
+  "lon": -80.9580775,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1404",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334415,
+  "lat": 46.4647183,
+  "lon": -80.9576997,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1409",
+    "addr:street": "Arlington Boulevard",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334430,
+  "lat": 46.4531901,
+  "lon": -80.9796968,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1650",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334431,
+  "lat": 46.4554886,
+  "lon": -80.9805733,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1655",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334433,
+  "lat": 46.4553198,
+  "lon": -80.9786960,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1665",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334435,
+  "lat": 46.4545006,
+  "lon": -80.9785274,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1682",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334436,
+  "lat": 46.4551810,
+  "lon": -80.9788574,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1690",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334437,
+  "lat": 46.4546055,
+  "lon": -80.9783011,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1693",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334438,
+  "lat": 46.4532574,
+  "lon": -80.9784484,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1699",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334442,
+  "lat": 46.4543397,
+  "lon": -80.9782287,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1710",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334445,
+  "lat": 46.4524098,
+  "lon": -80.9820201,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1729",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334446,
+  "lat": 46.4553595,
+  "lon": -80.9807510,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1734",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334447,
+  "lat": 46.4532560,
+  "lon": -80.9781909,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1734",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334448,
+  "lat": 46.4544134,
+  "lon": -80.9785025,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1735",
+    "addr:street": "Virginia Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334449,
+  "lat": 46.4534764,
+  "lon": -80.9826238,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1739",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334450,
+  "lat": 46.4535908,
+  "lon": -80.9824250,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1744",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334452,
+  "lat": 46.4532505,
+  "lon": -80.9794379,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1753",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334454,
+  "lat": 46.4525456,
+  "lon": -80.9806743,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1764",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334455,
+  "lat": 46.4529915,
+  "lon": -80.9795413,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1767",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334456,
+  "lat": 46.4524694,
+  "lon": -80.9817752,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1774",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334457,
+  "lat": 46.4523596,
+  "lon": -80.9807368,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1775",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334461,
+  "lat": 46.4665574,
+  "lon": -80.9533234,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1780",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334467,
+  "lat": 46.4531095,
+  "lon": -80.9797356,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1792",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334468,
+  "lat": 46.4522153,
+  "lon": -80.9816297,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1794",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334469,
+  "lat": 46.4505457,
+  "lon": -80.9809244,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1795",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334470,
+  "lat": 46.4524330,
+  "lon": -80.9816981,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1800",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334475,
+  "lat": 46.4525045,
+  "lon": -80.9810608,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1816",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334480,
+  "lat": 46.4572728,
+  "lon": -80.9456858,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1825",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334488,
+  "lat": 46.4492342,
+  "lon": -80.9830680,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1851",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334489,
+  "lat": 46.4521119,
+  "lon": -80.9819926,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1853",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334490,
+  "lat": 46.4521315,
+  "lon": -80.9820606,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1854",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334491,
+  "lat": 46.4506370,
+  "lon": -80.9805600,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1858",
+    "addr:street": "Oriole Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334495,
+  "lat": 46.4506767,
+  "lon": -80.9796077,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1875",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334497,
+  "lat": 46.4506095,
+  "lon": -80.9804825,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1888",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334504,
+  "lat": 46.4504247,
+  "lon": -80.9804630,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1909",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334506,
+  "lat": 46.4495712,
+  "lon": -80.9849553,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1911",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334507,
+  "lat": 46.4503938,
+  "lon": -80.9805838,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1925",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334508,
+  "lat": 46.4508348,
+  "lon": -80.9797261,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1926",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334511,
+  "lat": 46.4492430,
+  "lon": -80.9827450,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1936",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334513,
+  "lat": 46.4461816,
+  "lon": -80.9847222,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1961",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334520,
+  "lat": 46.4489799,
+  "lon": -80.9826734,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1973",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334524,
+  "lat": 46.4486226,
+  "lon": -80.9845993,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1974",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334525,
+  "lat": 46.4492757,
+  "lon": -80.9828165,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1980",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334529,
+  "lat": 46.4523424,
+  "lon": -80.9820608,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1991",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334532,
+  "lat": 46.4561725,
+  "lon": -80.9788133,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2",
+    "addr:street": "Aspenwood Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334538,
+  "lat": 46.4545555,
+  "lon": -80.9777560,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "20",
+    "addr:street": "Delia Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334540,
+  "lat": 46.4504721,
+  "lon": -80.9809538,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2008",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334541,
+  "lat": 46.4489252,
+  "lon": -80.9827209,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2016",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334543,
+  "lat": 46.4475070,
+  "lon": -80.9818610,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2023",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334544,
+  "lat": 46.4489188,
+  "lon": -80.9830494,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2028",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334548,
+  "lat": 46.4488627,
+  "lon": -80.9848507,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2045",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334551,
+  "lat": 46.4487928,
+  "lon": -80.9849305,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2053",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334552,
+  "lat": 46.4476267,
+  "lon": -80.9816704,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2058",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334553,
+  "lat": 46.4488845,
+  "lon": -80.9829716,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2059",
+    "addr:street": "Latimer Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334554,
+  "lat": 46.4462783,
+  "lon": -80.9843404,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2060",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334556,
+  "lat": 46.4486865,
+  "lon": -80.9845320,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2070",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334558,
+  "lat": 46.4449980,
+  "lon": -80.9845383,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2075",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334560,
+  "lat": 46.4491811,
+  "lon": -80.9831218,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2087",
+    "addr:street": "Hunter Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334561,
+  "lat": 46.4451224,
+  "lon": -80.9841749,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2094",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334562,
+  "lat": 46.4460114,
+  "lon": -80.9843298,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2094",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334568,
+  "lat": 46.4450845,
+  "lon": -80.9841015,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2101",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334569,
+  "lat": 46.4460927,
+  "lon": -80.9847186,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2109",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334570,
+  "lat": 46.4433302,
+  "lon": -80.9817464,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2112",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334573,
+  "lat": 46.4448578,
+  "lon": -80.9841227,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2158",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334576,
+  "lat": 46.4432197,
+  "lon": -80.9849294,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2176",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334579,
+  "lat": 46.4449098,
+  "lon": -80.9845209,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2195",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334580,
+  "lat": 46.4416850,
+  "lon": -80.9829359,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2198",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334583,
+  "lat": 46.4431109,
+  "lon": -80.9816774,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2205",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334584,
+  "lat": 46.4433211,
+  "lon": -80.9814603,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2215",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334585,
+  "lat": 46.4449081,
+  "lon": -80.9840667,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2216",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334587,
+  "lat": 46.4396291,
+  "lon": -80.9813438,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2246",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334588,
+  "lat": 46.4432398,
+  "lon": -80.9814076,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2251",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334592,
+  "lat": 46.4413028,
+  "lon": -80.9842990,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2280",
+    "addr:street": "Armstrong Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334594,
+  "lat": 46.4416693,
+  "lon": -80.9826519,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2281",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334595,
+  "lat": 46.4432712,
+  "lon": -80.9817797,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2282",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334598,
+  "lat": 46.4415877,
+  "lon": -80.9826057,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2292",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334600,
+  "lat": 46.4394052,
+  "lon": -80.9813741,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2317",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334601,
+  "lat": 46.4663086,
+  "lon": -80.9534668,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2319",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334608,
+  "lat": 46.4394237,
+  "lon": -80.9812483,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2367",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334612,
+  "lat": 46.4411167,
+  "lon": -80.9848374,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2381",
+    "addr:street": "Mallards Landing Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334615,
+  "lat": 46.4396111,
+  "lon": -80.9814149,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2390",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334617,
+  "lat": 46.4543775,
+  "lon": -80.9777610,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "24",
+    "addr:street": "Delia Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334620,
+  "lat": 46.4414395,
+  "lon": -80.9827850,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2409",
+    "addr:street": "Louisa Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334622,
+  "lat": 46.4430865,
+  "lon": -80.9815885,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2416",
+    "addr:street": "Muriel Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334637,
+  "lat": 46.4380252,
+  "lon": -80.9839608,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2463",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334638,
+  "lat": 46.4393390,
+  "lon": -80.9709655,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2471",
+    "addr:street": "Ida Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334644,
+  "lat": 46.4561201,
+  "lon": -80.9785671,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "25",
+    "addr:street": "Aspenwood Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334661,
+  "lat": 46.4377355,
+  "lon": -80.9805875,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2532",
+    "addr:street": "Access Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334662,
+  "lat": 46.4378300,
+  "lon": -80.9808058,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2535",
+    "addr:street": "Access Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334664,
+  "lat": 46.4381226,
+  "lon": -80.9837233,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2544",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334668,
+  "lat": 46.4393443,
+  "lon": -80.9712229,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2558",
+    "addr:street": "Ida Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334669,
+  "lat": 46.4375550,
+  "lon": -80.9422579,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2574",
+    "addr:street": "Laforge Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334670,
+  "lat": 46.4378556,
+  "lon": -80.9836778,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2580",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334672,
+  "lat": 46.4571331,
+  "lon": -80.9793286,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "26",
+    "addr:street": "Aspenwood Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334675,
+  "lat": 46.4412657,
+  "lon": -80.9844386,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2601",
+    "addr:street": "Regent Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334677,
+  "lat": 46.4379369,
+  "lon": -80.9839452,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2617",
+    "addr:street": "Field Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334687,
+  "lat": 46.4380223,
+  "lon": -80.9804015,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2949",
+    "addr:street": "Regent Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334689,
+  "lat": 46.4572956,
+  "lon": -80.9792196,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3",
+    "addr:street": "Aspenwood Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334692,
+  "lat": 46.4574508,
+  "lon": -80.9456876,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "3000",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334703,
+  "lat": 46.4591006,
+  "lon": -80.9794226,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "35",
+    "addr:street": "Cerilli Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334704,
+  "lat": 46.4531830,
+  "lon": -80.9811697,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "35",
+    "addr:street": "Kristi Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334708,
+  "lat": 46.4543830,
+  "lon": -80.9781727,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "36",
+    "addr:street": "Delia Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334711,
+  "lat": 46.4462352,
+  "lon": -80.9842739,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "367",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334712,
+  "lat": 46.4377365,
+  "lon": -80.9829130,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "374",
+    "addr:street": "Gravelle Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334713,
+  "lat": 46.4380773,
+  "lon": -80.9836484,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "377",
+    "addr:street": "Gravelle Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334716,
+  "lat": 46.4473738,
+  "lon": -80.9815966,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "384",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334717,
+  "lat": 46.4681466,
+  "lon": -80.9832530,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "386",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334718,
+  "lat": 46.4534925,
+  "lon": -80.9827174,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "388",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334723,
+  "lat": 46.4378985,
+  "lon": -80.9836184,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "406",
+    "addr:street": "Gravelle Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334726,
+  "lat": 46.4681097,
+  "lon": -80.9831357,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "408",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334729,
+  "lat": 46.4379014,
+  "lon": -80.9828161,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "411",
+    "addr:street": "Gravelle Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334730,
+  "lat": 46.4525821,
+  "lon": -80.9807543,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "42",
+    "addr:street": "Kristi Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334731,
+  "lat": 46.4460573,
+  "lon": -80.9842668,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "464",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334732,
+  "lat": 46.4474436,
+  "lon": -80.9818639,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "467",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334733,
+  "lat": 46.4476231,
+  "lon": -80.9815780,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "475",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334734,
+  "lat": 46.4483756,
+  "lon": -80.9808048,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "482",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334735,
+  "lat": 46.4680698,
+  "lon": -80.9811130,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "494",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334736,
+  "lat": 46.4680986,
+  "lon": -80.9809911,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "498",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334737,
+  "lat": 46.4593196,
+  "lon": -80.9809435,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "5",
+    "addr:street": "Cerilli Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334738,
+  "lat": 46.4525553,
+  "lon": -80.9810090,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "5",
+    "addr:street": "Kristi Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334740,
+  "lat": 46.4474336,
+  "lon": -80.9815013,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "504",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334741,
+  "lat": 46.4537833,
+  "lon": -80.9827447,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "505",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334742,
+  "lat": 46.4530353,
+  "lon": -80.9783851,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "507",
+    "addr:street": "Montel Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334743,
+  "lat": 46.4483060,
+  "lon": -80.9810620,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "517",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334745,
+  "lat": 46.4515250,
+  "lon": -80.9849777,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "520",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334746,
+  "lat": 46.4485649,
+  "lon": -80.9810675,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "524",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334747,
+  "lat": 46.4553572,
+  "lon": -80.9808452,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "531",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334748,
+  "lat": 46.4530280,
+  "lon": -80.9794391,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "533",
+    "addr:street": "Montel Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334749,
+  "lat": 46.4537649,
+  "lon": -80.9826487,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "540",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334750,
+  "lat": 46.4530279,
+  "lon": -80.9778796,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "541",
+    "addr:street": "Montel Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334751,
+  "lat": 46.4530346,
+  "lon": -80.9782563,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "547",
+    "addr:street": "Montel Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334752,
+  "lat": 46.4485560,
+  "lon": -80.9809976,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "564",
+    "addr:street": "Kaireen Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334753,
+  "lat": 46.4591549,
+  "lon": -80.9810413,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "58",
+    "addr:street": "Cerilli Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334756,
+  "lat": 46.4589331,
+  "lon": -80.9795098,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "6",
+    "addr:street": "Cerilli Crescent",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334757,
+  "lat": 46.4564487,
+  "lon": -80.9801023,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "6",
+    "addr:street": "Eden Point Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334758,
+  "lat": 46.4532140,
+  "lon": -80.9809161,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "6",
+    "addr:street": "Kristi Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334760,
+  "lat": 46.4536454,
+  "lon": -80.9824026,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "615",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334761,
+  "lat": 46.4555402,
+  "lon": -80.9809447,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "620",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334762,
+  "lat": 46.4564585,
+  "lon": -80.9797756,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "624",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334763,
+  "lat": 46.4556046,
+  "lon": -80.9808559,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "631",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334766,
+  "lat": 46.4555507,
+  "lon": -80.9805787,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "666",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334767,
+  "lat": 46.4563982,
+  "lon": -80.9800471,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "673",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334769,
+  "lat": 46.4565461,
+  "lon": -80.9797533,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "685",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334770,
+  "lat": 46.4571161,
+  "lon": -80.9794117,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "685",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334771,
+  "lat": 46.4573507,
+  "lon": -80.9825943,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "7",
+    "addr:street": "Eden Point Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334774,
+  "lat": 46.4566613,
+  "lon": -80.9799807,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "708",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334775,
+  "lat": 46.4572801,
+  "lon": -80.9795831,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "708",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334777,
+  "lat": 46.4590705,
+  "lon": -80.9793014,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "736",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334779,
+  "lat": 46.4573594,
+  "lon": -80.9792489,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "758",
+    "addr:street": "Loachs Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334795,
+  "lat": 46.4623909,
+  "lon": -80.9834747,
+  "tags": {
+    "name": "McMahons Island",
+    "natural": "land",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334796,
+  "lat": 46.4603958,
+  "lon": -80.9834290,
+  "tags": {
+    "name": "Meda Island",
+    "natural": "land",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502334797,
+  "lat": 46.4631119,
+  "lon": -80.9464798,
+  "tags": {
+    "name": "South Bay",
+    "natural": "bay",
+    "source": "NRCan-CanVec-10.0",
+    "wikidata": "Q22656007"
+  }
+},
+{
+  "type": "node",
+  "id": 2502335032,
+  "lat": 46.4388995,
+  "lon": -80.9377879,
+  "tags": {
+    "barrier": "gate",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502337338,
+  "lat": 46.4509072,
+  "lon": -80.9680674,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502337354,
+  "lat": 46.4510328,
+  "lon": -80.9665178,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502337647,
+  "lat": 46.4525563,
+  "lon": -80.9488601,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502337847,
+  "lat": 46.4533364,
+  "lon": -80.9654877,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502338180,
+  "lat": 46.4550183,
+  "lon": -80.9622833,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502338354,
+  "lat": 46.4559684,
+  "lon": -80.9481409,
+  "tags": {
+    "source": "NRCan-CanVec-10.0",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 2502338562,
+  "lat": 46.4571049,
+  "lon": -80.9583100,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502338583,
+  "lat": 46.4572043,
+  "lon": -80.9457205,
+  "tags": {
+    "barrier": "gate",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502338868,
+  "lat": 46.4586563,
+  "lon": -80.9694823,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502339151,
+  "lat": 46.4604561,
+  "lon": -80.9646948,
+  "tags": {
+    "barrier": "gate",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502339332,
+  "lat": 46.4613302,
+  "lon": -80.9684449,
+  "tags": {
+    "barrier": "gate",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502339669,
+  "lat": 46.4644322,
+  "lon": -80.9814775,
+  "tags": {
+    "natural": "land",
+    "place": "islet",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502339793,
+  "lat": 46.4640780,
+  "lon": -80.9645214,
+  "tags": {
+    "barrier": "lift_gate",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2502340326,
+  "lat": 46.4686395,
+  "lon": -80.9769137,
+  "tags": {
+    "barrier": "gate",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429247,
+  "lat": 46.4767639,
+  "lon": -80.9576848,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1505",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429254,
+  "lat": 46.4748357,
+  "lon": -80.9589063,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "101;142",
+    "addr:street": "Bethel Lake Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429260,
+  "lat": 46.4762960,
+  "lon": -80.9562422,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "101;190",
+    "addr:street": "Merrygale Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429291,
+  "lat": 46.4748222,
+  "lon": -80.9627223,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1053",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429320,
+  "lat": 46.4717596,
+  "lon": -80.9682122,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1105",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429436,
+  "lat": 46.4749503,
+  "lon": -80.9630624,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1212",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429441,
+  "lat": 46.4750285,
+  "lon": -80.9630010,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1226",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429442,
+  "lat": 46.4757810,
+  "lon": -80.9625530,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1226",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429450,
+  "lat": 46.4764864,
+  "lon": -80.9588362,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "125;100",
+    "addr:street": "Merrygale Drive;Bethel Lake Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429452,
+  "lat": 46.4687514,
+  "lon": -80.9601051,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1258",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429455,
+  "lat": 46.4688058,
+  "lon": -80.9600032,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1262",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429457,
+  "lat": 46.4710562,
+  "lon": -80.9567206,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1265",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429483,
+  "lat": 46.4710926,
+  "lon": -80.9569728,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1340",
+    "addr:street": "Lakewood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429484,
+  "lat": 46.4757099,
+  "lon": -80.9621235,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1345",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429485,
+  "lat": 46.4764168,
+  "lon": -80.9590210,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1345;141",
+    "addr:street": "Ramsey Lake Road;Bethel Lake Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429492,
+  "lat": 46.4767172,
+  "lon": -80.9588518,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1372",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429493,
+  "lat": 46.4768750,
+  "lon": -80.9582362,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1372",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429521,
+  "lat": 46.4770124,
+  "lon": -80.9578293,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "705",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429525,
+  "lat": 46.4781902,
+  "lon": -80.9545131,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1433",
+    "addr:street": "Gennings Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429526,
+  "lat": 46.4787039,
+  "lon": -80.9572011,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1437",
+    "addr:street": "Gennings Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429528,
+  "lat": 46.4788824,
+  "lon": -80.9571567,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1450",
+    "addr:street": "Gennings Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429538,
+  "lat": 46.4770293,
+  "lon": -80.9543306,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1480;1586",
+    "addr:street": "Ramsey Lake Road;Dixon Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429550,
+  "lat": 46.4781901,
+  "lon": -80.9542554,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1504",
+    "addr:street": "Gennings Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429579,
+  "lat": 46.4775641,
+  "lon": -80.9542737,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1548",
+    "addr:street": "Dixon Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429611,
+  "lat": 46.4755940,
+  "lon": -80.9542802,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1600",
+    "addr:street": "Dixon Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429622,
+  "lat": 46.4768042,
+  "lon": -80.9544801,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1638;1417",
+    "addr:street": "Dixon Road;Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429664,
+  "lat": 46.4755261,
+  "lon": -80.9541867,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1657",
+    "addr:street": "Dixon Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505429668,
+  "lat": 46.4768287,
+  "lon": -80.9542011,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1657",
+    "addr:street": "Dixon Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430301,
+  "lat": 46.4803855,
+  "lon": -80.9651288,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "308",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430358,
+  "lat": 46.4802967,
+  "lon": -80.9574388,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "329",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430362,
+  "lat": 46.4823481,
+  "lon": -80.9841071,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "330",
+    "addr:street": "David Street",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430552,
+  "lat": 46.4823219,
+  "lon": -80.9840956,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "372",
+    "addr:street": "McNaughton Terrace",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430665,
+  "lat": 46.4805603,
+  "lon": -80.9575088,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "404",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430755,
+  "lat": 46.4822725,
+  "lon": -80.9560768,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "449",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430819,
+  "lat": 46.4806156,
+  "lon": -80.9574601,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "490",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430889,
+  "lat": 46.4802918,
+  "lon": -80.9647491,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "531",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430890,
+  "lat": 46.4805163,
+  "lon": -80.9571659,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "531",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430925,
+  "lat": 46.4824505,
+  "lon": -80.9560821,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "560",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430928,
+  "lat": 46.4788577,
+  "lon": -80.9576179,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "568",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430941,
+  "lat": 46.4802673,
+  "lon": -80.9573532,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "576",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430943,
+  "lat": 46.4789082,
+  "lon": -80.9647573,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "577",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430944,
+  "lat": 46.4795175,
+  "lon": -80.9647502,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "577",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430990,
+  "lat": 46.4789257,
+  "lon": -80.9572111,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "617",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430991,
+  "lat": 46.4804929,
+  "lon": -80.9570830,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "617",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430992,
+  "lat": 46.4783522,
+  "lon": -80.9647684,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "619",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505430993,
+  "lat": 46.4788191,
+  "lon": -80.9647587,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "619",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431001,
+  "lat": 46.4782632,
+  "lon": -80.9647736,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "625",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431010,
+  "lat": 46.4786595,
+  "lon": -80.9572780,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "641",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431014,
+  "lat": 46.4769346,
+  "lon": -80.9581687,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "650",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431022,
+  "lat": 46.4774060,
+  "lon": -80.9634409,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "665",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431024,
+  "lat": 46.4768246,
+  "lon": -80.9625486,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "669",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431030,
+  "lat": 46.4780208,
+  "lon": -80.9589180,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "677",
+    "addr:street": "Bedford Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431031,
+  "lat": 46.4766787,
+  "lon": -80.9591698,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "678",
+    "addr:street": "Bedford Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431036,
+  "lat": 46.4762545,
+  "lon": -80.9625373,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "680",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431037,
+  "lat": 46.4766667,
+  "lon": -80.9628604,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "680",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431046,
+  "lat": 46.4780202,
+  "lon": -80.9591758,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "696",
+    "addr:street": "Bedford Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431086,
+  "lat": 46.4787701,
+  "lon": -80.9576404,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "704",
+    "addr:street": "Lake Point Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431099,
+  "lat": 46.4767463,
+  "lon": -80.9589124,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "717",
+    "addr:street": "Bedford Court",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431108,
+  "lat": 46.4706007,
+  "lon": -80.9757450,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "730",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431112,
+  "lat": 46.4766191,
+  "lon": -80.9623473,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "747",
+    "addr:street": "Kirkwood Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431169,
+  "lat": 46.4706429,
+  "lon": -80.9756316,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "840",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431170,
+  "lat": 46.4710912,
+  "lon": -80.9715524,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "840",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431210,
+  "lat": 46.4796520,
+  "lon": -80.9670410,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "855",
+    "addr:street": "Elliot Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431214,
+  "lat": 46.4801597,
+  "lon": -80.9678050,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "856",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431218,
+  "lat": 46.4801744,
+  "lon": -80.9671809,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "856",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431222,
+  "lat": 46.4803377,
+  "lon": -80.9678138,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "857",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431239,
+  "lat": 46.4803977,
+  "lon": -80.9669839,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "867",
+    "addr:street": "Admiral Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431243,
+  "lat": 46.4808443,
+  "lon": -80.9674759,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "867",
+    "addr:street": "Admiral Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431247,
+  "lat": 46.4803956,
+  "lon": -80.9672418,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "868",
+    "addr:street": "Admiral Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431259,
+  "lat": 46.4787796,
+  "lon": -80.9652105,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "872",
+    "addr:street": "Woodlawn Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431263,
+  "lat": 46.4803496,
+  "lon": -80.9673080,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "879",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431279,
+  "lat": 46.4808571,
+  "lon": -80.9677330,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "880",
+    "addr:street": "Admiral Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431300,
+  "lat": 46.4803527,
+  "lon": -80.9669213,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "883",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431305,
+  "lat": 46.4794734,
+  "lon": -80.9652018,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "887",
+    "addr:street": "Elliot Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431309,
+  "lat": 46.4789852,
+  "lon": -80.9672343,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "887",
+    "addr:street": "Woodlawn Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431321,
+  "lat": 46.4801635,
+  "lon": -80.9652034,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "894",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431384,
+  "lat": 46.4796514,
+  "lon": -80.9652011,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "919",
+    "addr:street": "Elliot Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431395,
+  "lat": 46.4788072,
+  "lon": -80.9672394,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "934",
+    "addr:street": "Woodlawn Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431397,
+  "lat": 46.4708291,
+  "lon": -80.9714080,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "935",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431398,
+  "lat": 46.4708511,
+  "lon": -80.9704772,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "935",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431399,
+  "lat": 46.4789576,
+  "lon": -80.9652078,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "935",
+    "addr:street": "Woodlawn Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431402,
+  "lat": 46.4803415,
+  "lon": -80.9651968,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "937",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431403,
+  "lat": 46.4794740,
+  "lon": -80.9670411,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "938",
+    "addr:street": "Elliot Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431405,
+  "lat": 46.4801755,
+  "lon": -80.9670521,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "940",
+    "addr:street": "Roderick Avenue",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431418,
+  "lat": 46.4716925,
+  "lon": -80.9682229,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "968",
+    "addr:street": "South Bay Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431422,
+  "lat": 46.4718618,
+  "lon": -80.9686202,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "982",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505431545,
+  "lat": 46.4767269,
+  "lon": -80.9576530,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "100",
+    "addr:street": "Merrygale Drive",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505447813,
+  "lat": 46.4687500,
+  "lon": -80.9024171,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2505449041,
+  "lat": 46.4806648,
+  "lon": -80.9048856,
+  "tags": {
+    "crossing:barrier": "half",
+    "crossing:bell": "yes",
+    "crossing:light": "yes",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2505449556,
+  "lat": 46.4847901,
+  "lon": -80.9264928,
+  "tags": {
+    "crossing:barrier": "half",
+    "crossing:bell": "yes",
+    "crossing:light": "yes",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2505458515,
+  "lat": 46.4402535,
+  "lon": -80.9042820,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2759",
+    "addr:street": "Richard Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505458520,
+  "lat": 46.4403134,
+  "lon": -80.9045245,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "2798",
+    "addr:street": "Richard Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2505458636,
+  "lat": 46.4378831,
+  "lon": -80.9358987,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2505458869,
+  "lat": 46.4400735,
+  "lon": -80.9358463,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2505460366,
+  "lat": 46.4513210,
+  "lon": -80.9195821,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2505460796,
+  "lat": 46.4559157,
+  "lon": -80.9149834,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2505461682,
+  "lat": 46.4671311,
+  "lon": -80.9027982,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2505461749,
+  "lat": 46.4676054,
+  "lon": -80.9024454,
+  "tags": {
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 2629305278,
+  "lat": 46.4806965,
+  "lon": -80.9048487,
+  "tags": {
+    "crossing:barrier": "half",
+    "crossing:bell": "yes",
+    "crossing:light": "yes",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2629305375,
+  "lat": 46.4848163,
+  "lon": -80.9264522,
+  "tags": {
+    "crossing:barrier": "half",
+    "crossing:bell": "yes",
+    "crossing:light": "yes",
+    "railway": "level_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2698560415,
+  "lat": 46.4761510,
+  "lon": -80.9562645,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 2698560434,
+  "lat": 46.4749476,
+  "lon": -80.9589174,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 2698560440,
+  "lat": 46.4769539,
+  "lon": -80.9578010,
+  "tags": {
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "1424",
+    "addr:street": "Ramsey Lake Road",
+    "source": "NRCan-CanVec-10.0"
+  }
+},
+{
+  "type": "node",
+  "id": 2767237171,
+  "lat": 46.4849824,
+  "lon": -80.9385215,
+  "tags": {
+    "amenity": "post_box",
+    "operator:en": "Canada Post",
+    "operator:fr": "Postes Canada",
+    "operator:wikidata": "Q1032001",
+    "post_box:type": "community"
+  }
+},
+{
+  "type": "node",
+  "id": 2767237734,
+  "lat": 46.4847662,
+  "lon": -80.9383468,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2774911326,
+  "lat": 46.4825741,
+  "lon": -80.9824484,
+  "tags": {
+    "leisure": "picnic_table"
+  }
+},
+{
+  "type": "node",
+  "id": 2774911331,
+  "lat": 46.4825390,
+  "lon": -80.9831780,
+  "tags": {
+    "leisure": "picnic_table"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913964,
+  "lat": 46.4826111,
+  "lon": -80.9823948,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913967,
+  "lat": 46.4826370,
+  "lon": -80.9823492,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913968,
+  "lat": 46.4826535,
+  "lon": -80.9822633,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913969,
+  "lat": 46.4824911,
+  "lon": -80.9831324,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913970,
+  "lat": 46.4825335,
+  "lon": -80.9830787,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913971,
+  "lat": 46.4825612,
+  "lon": -80.9825718,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913972,
+  "lat": 46.4826351,
+  "lon": -80.9821963,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913975,
+  "lat": 46.4825631,
+  "lon": -80.9825020,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913976,
+  "lat": 46.4824097,
+  "lon": -80.9832236,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2774913977,
+  "lat": 46.4826499,
+  "lon": -80.9821024,
+  "tags": {
+    "leisure": "picnic_table"
+  }
+},
+{
+  "type": "node",
+  "id": 2774915619,
+  "lat": 46.4825741,
+  "lon": -80.9823974,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2775012735,
+  "lat": 46.4832815,
+  "lon": -80.9837064,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 2775025190,
+  "lat": 46.4827203,
+  "lon": -80.9838937,
+  "tags": {
+    "amenity": "bench"
+  }
+},
+{
+  "type": "node",
+  "id": 2775025191,
+  "lat": 46.4828623,
+  "lon": -80.9837251,
+  "tags": {
+    "amenity": "bench"
+  }
+},
+{
+  "type": "node",
+  "id": 2775027843,
+  "lat": 46.4824004,
+  "lon": -80.9839476,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2909292860,
+  "lat": 46.4657548,
+  "lon": -80.9727180,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2909292862,
+  "lat": 46.4662084,
+  "lon": -80.9751533,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909292865,
+  "lat": 46.4660225,
+  "lon": -80.9747798,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909292870,
+  "lat": 46.4657748,
+  "lon": -80.9726564,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "lines",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909292872,
+  "lat": 46.4681099,
+  "lon": -80.9763854,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909292873,
+  "lat": 46.4655454,
+  "lon": -80.9738432,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909299352,
+  "lat": 46.4709006,
+  "lon": -80.9701837,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909299354,
+  "lat": 46.4708991,
+  "lon": -80.9703400,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2909299355,
+  "lat": 46.4709760,
+  "lon": -80.9703478,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 2930690711,
+  "lat": 46.4286511,
+  "lon": -80.8964913,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 3082036891,
+  "lat": 46.4843617,
+  "lon": -80.9272993,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3082077677,
+  "lat": 46.4838742,
+  "lon": -80.9271570,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3082308481,
+  "lat": 46.4837302,
+  "lon": -80.9272002,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3090708539,
+  "lat": 46.4826868,
+  "lon": -80.9272164,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3090723457,
+  "lat": 46.4817006,
+  "lon": -80.9271332,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3090741352,
+  "lat": 46.4813940,
+  "lon": -80.9283053,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3090797428,
+  "lat": 46.4830377,
+  "lon": -80.9341817,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3090808600,
+  "lat": 46.4839038,
+  "lon": -80.9347396,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3090827471,
+  "lat": 46.4844625,
+  "lon": -80.9356132,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3109550981,
+  "lat": 46.4847885,
+  "lon": -80.8969180,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3147720089,
+  "lat": 46.4817448,
+  "lon": -80.9030844,
+  "tags": {
+    "amenity": "post_box",
+    "operator": "Canada Post",
+    "operator:en": "Canada Post",
+    "operator:fr": "Postes Canada",
+    "operator:wikidata": "Q1032001",
+    "operator:wikipedia": "en:Canada Post",
+    "post_box:type": "community"
+  }
+},
+{
+  "type": "node",
+  "id": 3147720730,
+  "lat": 46.4848003,
+  "lon": -80.9021556,
+  "tags": {
+    "direction": "both",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3147880131,
+  "lat": 46.4812446,
+  "lon": -80.9059359,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 3147880132,
+  "lat": 46.4807948,
+  "lon": -80.9051379,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 3147882948,
+  "lat": 46.4813106,
+  "lon": -80.9060670,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 3147923030,
+  "lat": 46.4845334,
+  "lon": -80.9017915,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3147943861,
+  "lat": 46.4843117,
+  "lon": -80.8998015,
+  "tags": {
+    "amenity": "drinking_water",
+    "operator": "City of Greater Sudbury"
+  }
+},
+{
+  "type": "node",
+  "id": 3147948248,
+  "lat": 46.4843191,
+  "lon": -80.8985112,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 3152559497,
+  "lat": 46.4846443,
+  "lon": -80.9357479,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3152561071,
+  "lat": 46.4841275,
+  "lon": -80.9368153,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3152570388,
+  "lat": 46.4843525,
+  "lon": -80.9368557,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3152570983,
+  "lat": 46.4848142,
+  "lon": -80.9381110,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3154011623,
+  "lat": 46.4836637,
+  "lon": -80.9377086,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3154011675,
+  "lat": 46.4843931,
+  "lon": -80.9371239,
+  "tags": {
+    "amenity": "post_box",
+    "operator:en": "Canada Post",
+    "operator:fr": "Postes Canada",
+    "operator:wikidata": "Q1032001",
+    "post_box:type": "community"
+  }
+},
+{
+  "type": "node",
+  "id": 3154013669,
+  "lat": 46.4841197,
+  "lon": -80.9390204,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 3154014229,
+  "lat": 46.4839812,
+  "lon": -80.9386125,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3167035961,
+  "lat": 46.4836545,
+  "lon": -80.9383260,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3167078567,
+  "lat": 46.4829419,
+  "lon": -80.9343929,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3167078572,
+  "lat": 46.4829490,
+  "lon": -80.9358502,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 3167082174,
+  "lat": 46.4829878,
+  "lon": -80.9353139,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3180862817,
+  "lat": 46.4806078,
+  "lon": -80.9312717,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 3180879503,
+  "lat": 46.4808305,
+  "lon": -80.9294504,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3180931334,
+  "lat": 46.4813659,
+  "lon": -80.9279052,
+  "tags": {
+    "addr:housenumber": "2351",
+    "addr:street": "Greenwood Drive"
+  }
+},
+{
+  "type": "node",
+  "id": 3180972512,
+  "lat": 46.4820015,
+  "lon": -80.9197113,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 3180984998,
+  "lat": 46.4827329,
+  "lon": -80.9246708,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3181003348,
+  "lat": 46.4821512,
+  "lon": -80.9212108,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3181012548,
+  "lat": 46.4819406,
+  "lon": -80.9198026,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 3181243964,
+  "lat": 46.4796479,
+  "lon": -80.9063071,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 3181247100,
+  "lat": 46.4762639,
+  "lon": -80.9180740,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 3181247115,
+  "lat": 46.4771387,
+  "lon": -80.9095083,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3181250883,
+  "lat": 46.4774276,
+  "lon": -80.9110864,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 3181536980,
+  "lat": 46.4769389,
+  "lon": -80.9091274,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 3181541659,
+  "lat": 46.4765557,
+  "lon": -80.9089967,
+  "tags": {
+    "highway": "bus_stop",
+    "operator": "Sudbury Transit",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3181549876,
+  "lat": 46.4758343,
+  "lon": -80.9089586,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 3181555172,
+  "lat": 46.4762518,
+  "lon": -80.9093287,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 3181619441,
+  "lat": 46.4699630,
+  "lon": -80.9220480,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3594573252,
+  "lat": 46.4335516,
+  "lon": -80.9589369,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3594597219,
+  "lat": 46.4299615,
+  "lon": -80.9618296,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 3594621920,
+  "lat": 46.4269813,
+  "lon": -80.9655874,
+  "tags": {
+    "abandoned": "yes",
+    "aerialway": "station",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3594621921,
+  "lat": 46.4290187,
+  "lon": -80.9613603,
+  "tags": {
+    "abandoned": "yes",
+    "aerialway": "station",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3594658194,
+  "lat": 46.4348808,
+  "lon": -80.9599068,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3629032905,
+  "lat": 46.4358513,
+  "lon": -80.9721917,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3633101475,
+  "lat": 46.4373284,
+  "lon": -80.9281390,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "LED"
+  }
+},
+{
+  "type": "node",
+  "id": 3633110860,
+  "lat": 46.4373413,
+  "lon": -80.9273717,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "HPSV"
+  }
+},
+{
+  "type": "node",
+  "id": 3633137198,
+  "lat": 46.4372791,
+  "lon": -80.9256539,
+  "tags": {
+    "amenity": "post_box",
+    "operator:en": "Canada Post",
+    "operator:fr": "Postes Canada",
+    "operator:wikidata": "Q1032001",
+    "post_box:type": "community"
+  }
+},
+{
+  "type": "node",
+  "id": 3633144577,
+  "lat": 46.4380499,
+  "lon": -80.9240526,
+  "tags": {
+    "natural": "tree",
+    "species": "Picea glauca"
+  }
+},
+{
+  "type": "node",
+  "id": 3633160602,
+  "lat": 46.4381646,
+  "lon": -80.9237549,
+  "tags": {
+    "natural": "tree",
+    "species": "Pinus strobus"
+  }
+},
+{
+  "type": "node",
+  "id": 3633220659,
+  "lat": 46.4373956,
+  "lon": -80.9257237,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "HPSV"
+  }
+},
+{
+  "type": "node",
+  "id": 3633220660,
+  "lat": 46.4375583,
+  "lon": -80.9250907,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "HPSV"
+  }
+},
+{
+  "type": "node",
+  "id": 3633222234,
+  "lat": 46.4380240,
+  "lon": -80.9237040,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "LED",
+    "ref": "S8420"
+  }
+},
+{
+  "type": "node",
+  "id": 3633222290,
+  "lat": 46.4381941,
+  "lon": -80.9235993,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "LED",
+    "ref": "S8478"
+  }
+},
+{
+  "type": "node",
+  "id": 3633223331,
+  "lat": 46.4377098,
+  "lon": -80.9244979,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "LED",
+    "ref": "S8421"
+  }
+},
+{
+  "type": "node",
+  "id": 3633227483,
+  "lat": 46.4385305,
+  "lon": -80.9224487,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "HPSV",
+    "ref": "S8422"
+  }
+},
+{
+  "type": "node",
+  "id": 3633227990,
+  "lat": 46.4387560,
+  "lon": -80.9219227,
+  "tags": {
+    "amenity": "post_box",
+    "operator:en": "Canada Post",
+    "operator:fr": "Postes Canada",
+    "operator:wikidata": "Q1032001",
+    "post_box:type": "community"
+  }
+},
+{
+  "type": "node",
+  "id": 3633228428,
+  "lat": 46.4388114,
+  "lon": -80.9217835,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "HPSV",
+    "ref": "S8423"
+  }
+},
+{
+  "type": "node",
+  "id": 3633229125,
+  "lat": 46.4392378,
+  "lon": -80.9208782,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_type": "HPSV",
+    "ref": "S8424"
+  }
+},
+{
+  "type": "node",
+  "id": 3767299752,
+  "lat": 46.4339842,
+  "lon": -80.9516981,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 3840229742,
+  "lat": 46.4698678,
+  "lon": -80.9219348,
+  "tags": {
+    "amenity": "bench"
+  }
+},
+{
+  "type": "node",
+  "id": 3873269459,
+  "lat": 46.4564329,
+  "lon": -80.8965057,
+  "tags": {
+    "maxspeed": "90",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 3873269793,
+  "lat": 46.4360661,
+  "lon": -80.9749128,
+  "tags": {
+    "maxspeed": "60",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 4119184326,
+  "lat": 46.4699624,
+  "lon": -80.9735954,
+  "tags": {
+    "access": "permissive",
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "933",
+    "addr:street": "Ramsey Lake Road",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10",
+    "covered": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4119187793,
+  "lat": 46.4699401,
+  "lon": -80.9736333,
+  "tags": {
+    "access": "permissive",
+    "addr:city": "Greater Sudbury",
+    "addr:housenumber": "933",
+    "addr:street": "Ramsey Lake Road",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10",
+    "covered": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4119207213,
+  "lat": 46.4699288,
+  "lon": -80.9748245,
+  "tags": {
+    "access": "private",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "wall_loops",
+    "capacity": "7",
+    "covered": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4119208383,
+  "lat": 46.4694218,
+  "lon": -80.9756739,
+  "tags": {
+    "access": "permissive",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10",
+    "covered": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4161730086,
+  "lat": 46.4693523,
+  "lon": -80.9749542,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fraser Building",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4161731801,
+  "lat": 46.4680088,
+  "lon": -80.9754479,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4161731880,
+  "lat": 46.4698453,
+  "lon": -80.9735938,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4161850721,
+  "lat": 46.4647855,
+  "lon": -80.9707230,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4161850746,
+  "lat": 46.4657772,
+  "lon": -80.9725124,
+  "tags": {
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 4161860577,
+  "lat": 46.4641512,
+  "lon": -80.9647848,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392190,
+  "lat": 46.4656981,
+  "lon": -80.9709876,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392191,
+  "lat": 46.4660067,
+  "lon": -80.9716654,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392193,
+  "lat": 46.4693763,
+  "lon": -80.9713869,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L.U Parking Lot 15",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392194,
+  "lat": 46.4678164,
+  "lon": -80.9685577,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392230,
+  "lat": 46.4683972,
+  "lon": -80.9741475,
+  "tags": {
+    "barrier": "lift_gate",
+    "lift_gate:type": "single"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392234,
+  "lat": 46.4673909,
+  "lon": -80.9751855,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392249,
+  "lat": 46.4643645,
+  "lon": -80.9705788,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392250,
+  "lat": 46.4636620,
+  "lon": -80.9709761,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392251,
+  "lat": 46.4635952,
+  "lon": -80.9706002,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392273,
+  "lat": 46.4655207,
+  "lon": -80.9703650,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Residence",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392274,
+  "lat": 46.4653443,
+  "lon": -80.9700015,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "name": "Residence",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392275,
+  "lat": 46.4657147,
+  "lon": -80.9743561,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "University",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392276,
+  "lat": 46.4662819,
+  "lon": -80.9750428,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "University",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392277,
+  "lat": 46.4685616,
+  "lon": -80.9757912,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fraser Building",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392278,
+  "lat": 46.4664740,
+  "lon": -80.9673917,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "St. Joseph Continuing Care",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392279,
+  "lat": 46.4650847,
+  "lon": -80.9659823,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "name": "St Joseph's Villa",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392280,
+  "lat": 46.4646598,
+  "lon": -80.9660950,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "name": "Alphonse Raymond",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392281,
+  "lat": 46.4643328,
+  "lon": -80.9656497,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "name": "Alphonse Raymond",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392282,
+  "lat": 46.4648488,
+  "lon": -80.9675727,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392283,
+  "lat": 46.4646154,
+  "lon": -80.9667107,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392284,
+  "lat": 46.4647970,
+  "lon": -80.9665397,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392285,
+  "lat": 46.4621217,
+  "lon": -80.9655430,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392599,
+  "lat": 46.4612753,
+  "lon": -80.9631902,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163392616,
+  "lat": 46.4610608,
+  "lon": -80.9636768,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423515,
+  "lat": 46.4692377,
+  "lon": -80.9717276,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L.U Parking Lot 15",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423517,
+  "lat": 46.4680988,
+  "lon": -80.9683372,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L.U Parking Lot 15",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423519,
+  "lat": 46.4701752,
+  "lon": -80.9684539,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hospice",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423520,
+  "lat": 46.4710019,
+  "lon": -80.9718618,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Living With Lakes",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423521,
+  "lat": 46.4708209,
+  "lon": -80.9728408,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Willet Green Miller",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423522,
+  "lat": 46.4704126,
+  "lon": -80.9760889,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Willet Green Miller",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423523,
+  "lat": 46.4681635,
+  "lon": -80.9838296,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "387 Ramsey Lake",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423524,
+  "lat": 46.4687897,
+  "lon": -80.9845324,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "387 Ramsey Lake",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423525,
+  "lat": 46.4660744,
+  "lon": -80.9734568,
+  "tags": {
+    "addr:city": "Sudbury",
+    "addr:housenumber": "935",
+    "addr:postcode": "P3E 2C3",
+    "addr:province": "ON",
+    "addr:street": "Ramsey Lake Road",
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "drive_through": "no",
+    "name": "Subway",
+    "opening_hours": "Mo-Th 08:30-19:30; Fr 08:30-18:00, Sa,Su 12:00-18:00",
+    "phone": "+1-705-675-1151",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423526,
+  "lat": 46.4662375,
+  "lon": -80.9729569,
+  "tags": {
+    "name": "Laurentian University Bookstore",
+    "shop": "books"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423527,
+  "lat": 46.4667808,
+  "lon": -80.9747783,
+  "tags": {
+    "addr:city": "Sudbury",
+    "addr:housenumber": "935",
+    "addr:postcode": "P3E 2C6",
+    "addr:province": "ON",
+    "addr:street": "Ramsey Lake Road",
+    "amenity": "cafe",
+    "brand": "Tim Hortons",
+    "brand:wikidata": "Q175106",
+    "brand:wikipedia": "en:Tim Hortons",
+    "cuisine": "coffee_shop",
+    "drive_through": "no",
+    "name": "Tim Hortons",
+    "outdoor_seating": "no",
+    "phone": "+1-705-673-6559",
+    "takeaway": "yes",
+    "website": "https://locations.timhortons.ca/en/on/sudbury/arts-building-laurentian-university-935-ramsey-lake-road/"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423529,
+  "lat": 46.4670390,
+  "lon": -80.9754680,
+  "tags": {
+    "amenity": "restaurant",
+    "brand": "Bento Sushi",
+    "brand:wikidata": "Q134445293",
+    "cuisine": "sushi",
+    "name": "Bento Sushi",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4163423530,
+  "lat": 46.4678417,
+  "lon": -80.9738837,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafeteria - Alumni Hall"
+  }
+},
+{
+  "type": "node",
+  "id": 4659923804,
+  "lat": 46.4808545,
+  "lon": -80.9049699,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4725624291,
+  "lat": 46.4307825,
+  "lon": -80.9157001,
+  "tags": {
+    "name": "Richard Lake Motel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 4725624292,
+  "lat": 46.4348762,
+  "lon": -80.9511101,
+  "tags": {
+    "name": "Pioneer Inn",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 5067445136,
+  "lat": 46.4397718,
+  "lon": -80.9658479,
+  "tags": {
+    "communication:lte": "yes",
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:construction": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5286901122,
+  "lat": 46.4619225,
+  "lon": -80.9650288,
+  "tags": {
+    "amenity": "bicycle_parking"
+  }
+},
+{
+  "type": "node",
+  "id": 5286901123,
+  "lat": 46.4628315,
+  "lon": -80.9659112,
+  "tags": {
+    "amenity": "bicycle_parking"
+  }
+},
+{
+  "type": "node",
+  "id": 5286901124,
+  "lat": 46.4653750,
+  "lon": -80.9676910,
+  "tags": {
+    "amenity": "bicycle_parking"
+  }
+},
+{
+  "type": "node",
+  "id": 5286901125,
+  "lat": 46.4661078,
+  "lon": -80.9708825,
+  "tags": {
+    "amenity": "bicycle_parking"
+  }
+},
+{
+  "type": "node",
+  "id": 5286901126,
+  "lat": 46.4665537,
+  "lon": -80.9747337,
+  "tags": {
+    "amenity": "bicycle_parking"
+  }
+},
+{
+  "type": "node",
+  "id": 5286901127,
+  "lat": 46.4671745,
+  "lon": -80.9749831,
+  "tags": {
+    "amenity": "bicycle_parking"
+  }
+},
+{
+  "type": "node",
+  "id": 5744472021,
+  "lat": 46.4355061,
+  "lon": -80.9763264,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "5995"
+  }
+},
+{
+  "type": "node",
+  "id": 5744671521,
+  "lat": 46.4412757,
+  "lon": -80.9839845,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5744671721,
+  "lat": 46.4381542,
+  "lon": -80.9806220,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "6000"
+  }
+},
+{
+  "type": "node",
+  "id": 6096773695,
+  "lat": 46.4638550,
+  "lon": -80.9637920,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "ChargePoint",
+    "brand:wikidata": "Q5176149",
+    "capacity": "2",
+    "name": "ChargePoint",
+    "operator": "ChargePoint",
+    "operator:wikidata": "Q5176149",
+    "socket:type1": "2",
+    "socket:type1:output": "6.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6331321858,
+  "lat": 46.4812548,
+  "lon": -80.9058647,
+  "tags": {
+    "name": "Moonlight",
+    "operator": "Canadian Pacific Kansas City",
+    "railway": "crossover"
+  }
+},
+{
+  "type": "node",
+  "id": 7333880632,
+  "lat": 46.4667913,
+  "lon": -80.9667791,
+  "tags": {
+    "addr:city": "Sudbury",
+    "addr:housenumber": "1250",
+    "addr:postcode": "P3E 6L9",
+    "addr:street": "South Bay Road",
+    "amenity": "social_facility",
+    "name": "St. Joseph's Villa",
+    "social_facility": "nursing_home",
+    "social_facility:for": "senior"
+  }
+},
+{
+  "type": "node",
+  "id": 9216528945,
+  "lat": 46.4554287,
+  "lon": -80.9474716,
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "node",
+  "id": 9967756920,
+  "lat": 46.4372552,
+  "lon": -80.9102088,
+  "tags": {
+    "guest_house": "hostel",
+    "name": "Villa Maria",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 10585434983,
+  "lat": 46.4357675,
+  "lon": -80.9816669,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10594441432,
+  "lat": 46.4335250,
+  "lon": -80.9475837,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10594441455,
+  "lat": 46.4316748,
+  "lon": -80.9224435,
+  "tags": {
+    "traffic_sign": "variable_message"
+  }
+},
+{
+  "type": "node",
+  "id": 10594441460,
+  "lat": 46.4337941,
+  "lon": -80.9475763,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10594441481,
+  "lat": 46.4323170,
+  "lon": -80.9339292,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10594441489,
+  "lat": 46.4320658,
+  "lon": -80.9339165,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10653227881,
+  "lat": 46.4356720,
+  "lon": -80.9761506,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10681135969,
+  "lat": 46.4335909,
+  "lon": -80.9519665,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10681135970,
+  "lat": 46.4317603,
+  "lon": -80.9166670,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10681135985,
+  "lat": 46.4329910,
+  "lon": -80.9403559,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10681135987,
+  "lat": 46.4319686,
+  "lon": -80.9166466,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10681135997,
+  "lat": 46.4368835,
+  "lon": -80.9785045,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 10681172911,
+  "lat": 46.4378595,
+  "lon": -80.9806580,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10681172924,
+  "lat": 46.4319058,
+  "lon": -80.9203656,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10710894073,
+  "lat": 46.4413138,
+  "lon": -80.9840945,
+  "tags": {
+    "direction": "forward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10766965754,
+  "lat": 46.4313432,
+  "lon": -80.9165856,
+  "tags": {
+    "amenity": "post_box",
+    "operator": "Canada Post",
+    "operator:wikidata": "Q1032001"
+  }
+},
+{
+  "type": "node",
+  "id": 10766965758,
+  "lat": 46.4327652,
+  "lon": -80.9403473,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10766965779,
+  "lat": 46.4333914,
+  "lon": -80.9477190,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146541,
+  "lat": 46.4535608,
+  "lon": -80.9824166,
+  "tags": {
+    "amenity": "post_box",
+    "operator": "Canada Post",
+    "operator:wikidata": "Q1032001"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146558,
+  "lat": 46.4432133,
+  "lon": -80.9816513,
+  "tags": {
+    "direction": "forward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146560,
+  "lat": 46.4461562,
+  "lon": -80.9843756,
+  "tags": {
+    "direction": "backward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146563,
+  "lat": 46.4449984,
+  "lon": -80.9842162,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146566,
+  "lat": 46.4535877,
+  "lon": -80.9825771,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146571,
+  "lat": 46.4554785,
+  "lon": -80.9806921,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146574,
+  "lat": 46.4531251,
+  "lon": -80.9794653,
+  "tags": {
+    "direction": "backward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146596,
+  "lat": 46.4415723,
+  "lon": -80.9828345,
+  "tags": {
+    "direction": "forward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146597,
+  "lat": 46.4532207,
+  "lon": -80.9783312,
+  "tags": {
+    "direction": "backward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10791146598,
+  "lat": 46.4475614,
+  "lon": -80.9817308,
+  "tags": {
+    "direction": "backward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 10809274257,
+  "lat": 46.4355258,
+  "lon": -80.9760362,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10812746397,
+  "lat": 46.4345194,
+  "lon": -80.9839245,
+  "tags": {
+    "emergency": "defibrillator",
+    "indoor": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10840274071,
+  "lat": 46.4362193,
+  "lon": -80.9771785,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 10872577120,
+  "lat": 46.4344295,
+  "lon": -80.9837154,
+  "tags": {
+    "amenity": "bench"
+  }
+},
+{
+  "type": "node",
+  "id": 10872577158,
+  "lat": 46.4344204,
+  "lon": -80.9837842,
+  "tags": {
+    "amenity": "bench"
+  }
+},
+{
+  "type": "node",
+  "id": 10872577166,
+  "lat": 46.4344415,
+  "lon": -80.9836700,
+  "tags": {
+    "country": "CA",
+    "flag:colour": "red",
+    "flag:name": "Canada",
+    "flag:type": "national",
+    "flag:wikidata": "Q80110",
+    "man_made": "flagpole",
+    "subject": "Canada",
+    "subject:wikidata": "Q16"
+  }
+},
+{
+  "type": "node",
+  "id": 10872577181,
+  "lat": 46.4344701,
+  "lon": -80.9836738,
+  "tags": {
+    "man_made": "flagpole",
+    "name": "Sudbury Catholic District School Board"
+  }
+},
+{
+  "type": "node",
+  "id": 10962264830,
+  "lat": 46.4662094,
+  "lon": -80.9540142,
+  "tags": {
+    "amenity": "post_box",
+    "operator": "Canada Post",
+    "operator:wikidata": "Q1032001"
+  }
+},
+{
+  "type": "node",
+  "id": 10962264832,
+  "lat": 46.4713680,
+  "lon": -80.9684249,
+  "tags": {
+    "amenity": "post_box",
+    "operator": "Canada Post",
+    "operator:wikidata": "Q1032001"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280617,
+  "lat": 46.4510980,
+  "lon": -80.9062335,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280624,
+  "lat": 46.4464682,
+  "lon": -80.9201216,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280626,
+  "lat": 46.4570230,
+  "lon": -80.8955467,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280640,
+  "lat": 46.4356515,
+  "lon": -80.9707442,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "straight_mast",
+    "ref": "30",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280648,
+  "lat": 46.4361323,
+  "lon": -80.9746663,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280650,
+  "lat": 46.4450199,
+  "lon": -80.9233120,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280664,
+  "lat": 46.4383746,
+  "lon": -80.9555369,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280674,
+  "lat": 46.4403195,
+  "lon": -80.9842420,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "straight_mast",
+    "ref": "C7478",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280675,
+  "lat": 46.4416602,
+  "lon": -80.9842030,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280681,
+  "lat": 46.4356375,
+  "lon": -80.9692053,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "ref": "33",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280685,
+  "lat": 46.4506525,
+  "lon": -80.9066190,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280689,
+  "lat": 46.4403016,
+  "lon": -80.9837458,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280700,
+  "lat": 46.4520307,
+  "lon": -80.9030582,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 10985280706,
+  "lat": 46.4384328,
+  "lon": -80.9807003,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 11734981653,
+  "lat": 46.4646730,
+  "lon": -80.9578838,
+  "tags": {
+    "direction": "backward",
+    "highway": "give_way"
+  }
+},
+{
+  "type": "node",
+  "id": 11897802383,
+  "lat": 46.4836991,
+  "lon": -80.9772673,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "backward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 11920338687,
+  "lat": 46.4401824,
+  "lon": -80.9823031,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 12080550372,
+  "lat": 46.4396336,
+  "lon": -80.9500197,
+  "tags": {
+    "highway": "turning_circle",
+    "turning_circle": "knuckle"
+  }
+},
+{
+  "type": "node",
+  "id": 12082094513,
+  "lat": 46.4318303,
+  "lon": -80.9439370,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12082094529,
+  "lat": 46.4312868,
+  "lon": -80.9412582,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12133261638,
+  "lat": 46.4672389,
+  "lon": -80.9810762,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133261748,
+  "lat": 46.4675703,
+  "lon": -80.9839905,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133303787,
+  "lat": 46.4641383,
+  "lon": -80.9810473,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133303874,
+  "lat": 46.4667496,
+  "lon": -80.9784458,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133303929,
+  "lat": 46.4636056,
+  "lon": -80.9805850,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133303998,
+  "lat": 46.4631495,
+  "lon": -80.9760924,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133304061,
+  "lat": 46.4645856,
+  "lon": -80.9780228,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133304128,
+  "lat": 46.4641977,
+  "lon": -80.9742345,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133304226,
+  "lat": 46.4661048,
+  "lon": -80.9771223,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133304296,
+  "lat": 46.4673851,
+  "lon": -80.9787262,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12133304409,
+  "lat": 46.4648409,
+  "lon": -80.9847721,
+  "tags": {
+    "golf": "pin"
+  }
+},
+{
+  "type": "node",
+  "id": 12639218191,
+  "lat": 46.4375804,
+  "lon": -80.9747858,
+  "tags": {
+    "amenity": "weighbridge"
+  }
+},
+{
+  "type": "node",
+  "id": 12639245548,
+  "lat": 46.4375451,
+  "lon": -80.9760895,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205127,
+  "lat": 46.4720438,
+  "lon": -80.9677553,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Southbay",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205128,
+  "lat": 46.4717999,
+  "lon": -80.9686512,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Southbay",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205129,
+  "lat": 46.4731429,
+  "lon": -80.9656819,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "1100 Ramsey Lake",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205130,
+  "lat": 46.4732260,
+  "lon": -80.9658483,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "1100 Ramsey Lake",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205131,
+  "lat": 46.4756458,
+  "lon": -80.9622862,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kirkwood",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205132,
+  "lat": 46.4756403,
+  "lon": -80.9624659,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ramsey Lake",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205133,
+  "lat": 46.4772085,
+  "lon": -80.9622702,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ruth MacMillan",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12642205134,
+  "lat": 46.4777608,
+  "lon": -80.9634637,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kirkwood Place",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12657574787,
+  "lat": 46.4619531,
+  "lon": -80.9651279,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Student Recreation Centre",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038545,
+  "lat": 46.4486508,
+  "lon": -80.9141635,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038546,
+  "lat": 46.4533289,
+  "lon": -80.9012161,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038547,
+  "lat": 46.4437271,
+  "lon": -80.9263950,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038548,
+  "lat": 46.4416901,
+  "lon": -80.9315353,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038549,
+  "lat": 46.4410699,
+  "lon": -80.9461843,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038551,
+  "lat": 46.4401243,
+  "lon": -80.9479594,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038553,
+  "lat": 46.4500346,
+  "lon": -80.9095965,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038555,
+  "lat": 46.4477817,
+  "lon": -80.9160418,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12669038556,
+  "lat": 46.4417147,
+  "lon": -80.9397874,
+  "tags": {
+    "advertising": "billboard"
+  }
+},
+{
+  "type": "node",
+  "id": 12699215133,
+  "lat": 46.4692229,
+  "lon": -80.9716732,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop",
+    "stop": "minor"
+  }
+},
+{
+  "type": "node",
+  "id": 12699215136,
+  "lat": 46.4691174,
+  "lon": -80.9717046,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12998348929,
+  "lat": 46.4845200,
+  "lon": -80.9199525,
+  "tags": {
+    "highway": "turning_circle"
+  }
+},
+{
+  "type": "node",
+  "id": 13042256357,
+  "lat": 46.4353421,
+  "lon": -80.9694735,
+  "tags": {
+    "camera:mount": "pole",
+    "camera:type": "dome",
+    "man_made": "surveillance",
+    "surveillance": "traffic",
+    "surveillance:type": "camera"
+  }
+},
+{
+  "type": "node",
+  "id": 13048879289,
+  "lat": 46.4331940,
+  "lon": -80.9458044,
+  "tags": {
+    "colour": "yellow",
+    "emergency": "fire_hydrant",
+    "fire_hydrant:type": "pillar"
+  }
+},
+{
+  "type": "node",
+  "id": 13048967713,
+  "lat": 46.4319027,
+  "lon": -80.9404315,
+  "tags": {
+    "direction": "backward",
+    "highway": "stop"
+  }
+},
+{
+  "type": "node",
+  "id": 13238304648,
+  "lat": 46.4835692,
+  "lon": -80.9788334,
+  "tags": {
+    "name": "Sudbury",
+    "note": "new controlled location added by CPKC Sept 2025",
+    "operator": "Canadian Pacific Kansas City",
+    "railway": "spur_junction"
+  }
+},
+{
+  "type": "node",
+  "id": 13324831475,
+  "lat": 46.4662563,
+  "lon": -80.9733810,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13324831490,
+  "lat": 46.4660733,
+  "lon": -80.9730381,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13324831491,
+  "lat": 46.4660189,
+  "lon": -80.9729223,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:markings": "yes",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 13324841905,
+  "lat": 46.4658887,
+  "lon": -80.9725440,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "yes",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 13733617554,
+  "lat": 46.4806219,
+  "lon": -80.9046996,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "forward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 13733617555,
+  "lat": 46.4805896,
+  "lon": -80.9047349,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "backward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 13733617556,
+  "lat": 46.4817392,
+  "lon": -80.9070152,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "forward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 13733617557,
+  "lat": 46.4817687,
+  "lon": -80.9069812,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "backward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 13733617558,
+  "lat": 46.4835696,
+  "lon": -80.9795597,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "forward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 13733617559,
+  "lat": 46.4836070,
+  "lon": -80.9795542,
+  "tags": {
+    "railway": "signal",
+    "railway:signal:direction": "forward",
+    "railway:signal:position": "right"
+  }
+},
+{
+  "type": "node",
+  "id": 13923073957,
+  "lat": 46.4411284,
+  "lon": -80.9845615,
+  "tags": {
+    "camera:type": "fixed",
+    "man_made": "surveillance",
+    "manufacturer": "Dahua Technology",
+    "manufacturer:wikidata": "Q18111506",
+    "operator": "Greater Sudbury Police Service",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14269370716,
+  "lat": 46.4678047,
+  "lon": -80.9389827,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 14269370717,
+  "lat": 46.4678053,
+  "lon": -80.9390360,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "plastic"
+  }
+},
+{
+  "type": "node",
+  "id": 14269370718,
+  "lat": 46.4652353,
+  "lon": -80.9336018,
+  "tags": {
+    "description": "360 degree view",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 14269370719,
+  "lat": 46.4652544,
+  "lon": -80.9335996,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "plastic",
+    "seats": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 14277615632,
+  "lat": 46.4550445,
+  "lon": -80.9490349,
+  "tags": {
+    "tourism": "viewpoint",
+    "viewpoint": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14277653167,
+  "lat": 46.4614215,
+  "lon": -80.9424083,
+  "tags": {
+    "tourism": "viewpoint",
+    "viewpoint": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14352045696,
+  "lat": 46.4361294,
+  "lon": -80.9759834,
+  "tags": {
+    "camera:direction": "297",
+    "camera:type": "fixed",
+    "man_made": "surveillance",
+    "operator": "City of Sudbury",
+    "surveillance:type": "ALPR"
+  }
+},
+{
+  "type": "node",
+  "id": 14352060928,
+  "lat": 46.4361449,
+  "lon": -80.9759647,
+  "tags": {
+    "direction": "280",
+    "highway": "speed_camera",
+    "maxspeed": "60"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542455,
+  "lat": 46.4683056,
+  "lon": -80.9745526,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542456,
+  "lat": 46.4683711,
+  "lon": -80.9746934,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542477,
+  "lat": 46.4693591,
+  "lon": -80.9746166,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:markings": "yes",
+    "highway": "crossing",
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542494,
+  "lat": 46.4699067,
+  "lon": -80.9740444,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542496,
+  "lat": 46.4680282,
+  "lon": -80.9744683,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542497,
+  "lat": 46.4676799,
+  "lon": -80.9749806,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop",
+    "stop": "minor"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542505,
+  "lat": 46.4683835,
+  "lon": -80.9743570,
+  "tags": {
+    "amenity": "parking_space",
+    "parking_space": "disabled"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542506,
+  "lat": 46.4683471,
+  "lon": -80.9743963,
+  "tags": {
+    "amenity": "parking_space",
+    "parking_space": "disabled"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542507,
+  "lat": 46.4683210,
+  "lon": -80.9744297,
+  "tags": {
+    "amenity": "parking_space",
+    "parking_space": "parent"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542508,
+  "lat": 46.4682997,
+  "lon": -80.9744537,
+  "tags": {
+    "amenity": "parking_space",
+    "parking_space": "parent"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542640,
+  "lat": 46.4680700,
+  "lon": -80.9744189,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:markings": "yes",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542641,
+  "lat": 46.4679938,
+  "lon": -80.9742739,
+  "tags": {
+    "entrance": "main"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542699,
+  "lat": 46.4671688,
+  "lon": -80.9749432,
+  "tags": {
+    "entrance": "main"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542700,
+  "lat": 46.4670111,
+  "lon": -80.9751108,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542702,
+  "lat": 46.4670943,
+  "lon": -80.9752823,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542707,
+  "lat": 46.4668071,
+  "lon": -80.9746937,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542709,
+  "lat": 46.4664959,
+  "lon": -80.9742119,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542749,
+  "lat": 46.4670685,
+  "lon": -80.9737129,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542813,
+  "lat": 46.4655387,
+  "lon": -80.9732340,
+  "tags": {
+    "direction": "forward",
+    "highway": "stop",
+    "stop": "minor"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542911,
+  "lat": 46.4676630,
+  "lon": -80.9739109,
+  "tags": {
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542952,
+  "lat": 46.4681662,
+  "lon": -80.9754138,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542957,
+  "lat": 46.4682666,
+  "lon": -80.9756063,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542958,
+  "lat": 46.4682716,
+  "lon": -80.9756170,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542959,
+  "lat": 46.4685561,
+  "lon": -80.9752947,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542960,
+  "lat": 46.4683438,
+  "lon": -80.9746533,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502542966,
+  "lat": 46.4685899,
+  "lon": -80.9743646,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543055,
+  "lat": 46.4656416,
+  "lon": -80.9740363,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:markings": "yes",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543056,
+  "lat": 46.4656310,
+  "lon": -80.9741602,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:markings": "yes",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543057,
+  "lat": 46.4657102,
+  "lon": -80.9741937,
+  "tags": {
+    "crossing": "uncontrolled",
+    "crossing:markings": "yes",
+    "highway": "crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543132,
+  "lat": 46.4658866,
+  "lon": -80.9748997,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543135,
+  "lat": 46.4658918,
+  "lon": -80.9748055,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543141,
+  "lat": 46.4653246,
+  "lon": -80.9746481,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543143,
+  "lat": 46.4654438,
+  "lon": -80.9744919,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543144,
+  "lat": 46.4655794,
+  "lon": -80.9743471,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543152,
+  "lat": 46.4669812,
+  "lon": -80.9766483,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543154,
+  "lat": 46.4668621,
+  "lon": -80.9764910,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543155,
+  "lat": 46.4667372,
+  "lon": -80.9763264,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543157,
+  "lat": 46.4668606,
+  "lon": -80.9766712,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543158,
+  "lat": 46.4666016,
+  "lon": -80.9763837,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543159,
+  "lat": 46.4666389,
+  "lon": -80.9761420,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543161,
+  "lat": 46.4665241,
+  "lon": -80.9759763,
+  "tags": {
+    "noexit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543163,
+  "lat": 46.4661309,
+  "lon": -80.9755075,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543164,
+  "lat": 46.4662902,
+  "lon": -80.9759503,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543165,
+  "lat": 46.4660139,
+  "lon": -80.9756409,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543166,
+  "lat": 46.4659500,
+  "lon": -80.9752637,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543167,
+  "lat": 46.4658144,
+  "lon": -80.9754127,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543168,
+  "lat": 46.4654894,
+  "lon": -80.9747866,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543169,
+  "lat": 46.4656279,
+  "lon": -80.9746407,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543170,
+  "lat": 46.4653057,
+  "lon": -80.9740198,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543171,
+  "lat": 46.4651715,
+  "lon": -80.9741709,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543172,
+  "lat": 46.4663103,
+  "lon": -80.9755479,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543173,
+  "lat": 46.4665780,
+  "lon": -80.9759711,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543174,
+  "lat": 46.4668786,
+  "lon": -80.9763825,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543175,
+  "lat": 46.4672010,
+  "lon": -80.9767602,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543176,
+  "lat": 46.4680304,
+  "lon": -80.9749766,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543177,
+  "lat": 46.4680233,
+  "lon": -80.9749663,
+  "tags": {
+    "amenity": "vending_machine",
+    "vending": "parking_tickets"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543178,
+  "lat": 46.4687403,
+  "lon": -80.9742261,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543179,
+  "lat": 46.4687011,
+  "lon": -80.9737359,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543180,
+  "lat": 46.4689018,
+  "lon": -80.9749163,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543181,
+  "lat": 46.4693042,
+  "lon": -80.9750974,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543182,
+  "lat": 46.4691539,
+  "lon": -80.9754099,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543183,
+  "lat": 46.4689386,
+  "lon": -80.9756965,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543184,
+  "lat": 46.4686710,
+  "lon": -80.9759791,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543185,
+  "lat": 46.4683146,
+  "lon": -80.9762712,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543259,
+  "lat": 46.4678635,
+  "lon": -80.9685727,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 14502543261,
+  "lat": 46.4677818,
+  "lon": -80.9684596,
+  "tags": {
+    "barrier": "lift_gate"
+  }
+}
+
+  ]
+}
