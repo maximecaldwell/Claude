@@ -1,0 +1,328 @@
+WALL: reads 675840, dictionary hits H = 0
+sweep hits: none
+one-per-section hits: []
+NULL (1000 random key sets): mean H 0.64, median 0, max 7, share with H >= observed: 1.0000
+TEXT CONTROL (guide, same lengths): reads 643616, H = 1; hits: ['recroiser']
+PLANTED CONTROLS: [('B EN bodies', 'mountains', True), ('B FR bodies', 'tellement', True)]
+
+ONE-PER-SECTION READS (real keys). letters string; for word reads, the nine words. · = no pick, # = a number
+B EN bodies | own | letters | start | no wrap | ehb·eigwn
+B EN bodies | own | letters | start | wrap | ehbseigwn
+B EN bodies | own | letters | end | no wrap | dch·tonta
+B EN bodies | own | letters | end | wrap | dchitonta
+B EN bodies | own | initials | start | no wrap | wi··p··so | with / India / — / — / profile / — / — / sculpted / of
+B EN bodies | own | initials | start | wrap | wiccpttso | with / India / celebrate / coin / profile / The / The / sculpted / of
+B EN bodies | own | initials | end | no wrap | us··a··wt | used, / since / — / — / an / — / — / was / the
+B EN bodies | own | initials | end | wrap | usisanmwt | used, / since / issue, / second / an / nickel. / machinery. / was / the
+B EN bodies | crossed | letters | start | no wrap | vhocsedoe
+B EN bodies | crossed | letters | start | wrap | vhocsedoe
+B EN bodies | crossed | letters | end | no wrap | acaccoeeo
+B EN bodies | crossed | letters | end | wrap | acaccoeeo
+B EN bodies | crossed | initials | start | no wrap | wit·q··tf | were / India / this / — / Queen / — / — / the / five-cent
+B EN bodies | crossed | initials | start | wrap | wit#qcrtf | were / India / this / 1951. / Queen / classic / round / the / five-cent
+B EN bodies | crossed | initials | end | no wrap | pse·c··pa | popular / since / Earth's / — / created / — / — / portrayed / and
+B EN bodies | crossed | initials | end | wrap | psetcpcpa | popular / since / Earth's / This / created / pure / costs / portrayed / and
+B EN bodies | SUM | letters | start | no wrap | pni·rc·ao
+B EN bodies | SUM | letters | start | wrap | pniirccao
+B EN bodies | SUM | letters | end | no wrap | iin·se·bo
+B EN bodies | SUM | letters | end | wrap | iinhseibo
+B EN bodies | SUM | initials | start | no wrap | ci··t··wa | composition / independent, / — / — / to / — / — / was / all
+B EN bodies | SUM | initials | start | wrap | ciwct#swa | composition / independent, / was / coin / to / 12-sided / shape / was / all
+B EN bodies | SUM | initials | end | no wrap | fc··t··sa | from / Canadian / — / — / This / — / — / sculpted / all
+B EN bodies | SUM | initials | end | wrap | fc#storsa | from / Canadian / 90% / second / This / of / reduce / sculpted / all
+B EN bodies | DIFF | letters | start | no wrap | vhifseye
+B EN bodies | DIFF | letters | start | wrap | vhifseye
+B EN bodies | DIFF | letters | end | no wrap | aitpfhco
+B EN bodies | DIFF | letters | end | wrap | aitpfhco
+B EN bodies | DIFF | initials | start | no wrap | wo·op·ga | were / of / — / of / pure / — / GRATIA" / a
+B EN bodies | DIFF | initials | start | wrap | wocopcga | were / of / coin / of / pure / costs / GRATIA" / a
+B EN bodies | DIFF | initials | end | no wrap | pt·gc·eo | popular / the / — / Gillick, / classic / — / Elizabeth / on
+B EN bodies | DIFF | initials | end | wrap | ptsgcreo | popular / the / second / Gillick, / classic / round / Elizabeth / on
+B EN titles+bodies | own | letters | start | no wrap | mnmiecetr
+B EN titles+bodies | own | letters | start | wrap | mnmiecetr
+B EN titles+bodies | own | letters | end | no wrap | dchntonta
+B EN titles+bodies | own | letters | end | wrap | dchntonta
+B EN titles+bodies | own | initials | start | no wrap | wi··q··ac | were / India / — / — / Queen / — / — / A / created
+B EN titles+bodies | own | initials | start | wrap | wi#tqdaac | were / India / 12-sided / Two / Queen / design / a / A / created
+B EN titles+bodies | own | initials | end | no wrap | us··a··wt | used, / since / — / — / an / — / — / was / the
+B EN titles+bodies | own | initials | end | wrap | us##abtwt | used, / since / 90% / 1951. / an / beaver / to / was / the
+B EN titles+bodies | crossed | letters | start | no wrap | lnmsecien
+B EN titles+bodies | crossed | letters | start | wrap | lnmsecien
+B EN titles+bodies | crossed | letters | end | no wrap | acaccoeeo
+B EN titles+bodies | crossed | letters | end | wrap | acaccoeeo
+B EN titles+bodies | crossed | initials | start | no wrap | nis·oo·l# | Nickel / India / supply, / — / of / of / — / (Latin / 100
+B EN titles+bodies | crossed | initials | start | wrap | nisyootl# | Nickel / India / supply, / Years / of / of / The / (Latin / 100
+B EN titles+bodies | crossed | initials | end | no wrap | pse·ci·pa | popular / since / Earth's / — / created / is / — / portrayed / and
+B EN titles+bodies | crossed | initials | end | wrap | pseccidpa | popular / since / Earth's / coin / created / is / dies / portrayed / and
+B EN titles+bodies | SUM | letters | start | no wrap | aew·ts·lh
+B EN titles+bodies | SUM | letters | start | wrap | aewwtsklh
+B EN titles+bodies | SUM | letters | end | no wrap | iin·se·bo
+B EN titles+bodies | SUM | letters | end | wrap | iinisenbo
+B EN titles+bodies | SUM | initials | start | no wrap | wi··q··gs | with / India / — / — / Queen / — / — / grace / set
+B EN titles+bodies | SUM | initials | start | wrap | widtq#rgs | with / India / Dynamic / This / Queen / 12-sided / reduce / grace / set
+B EN titles+bodies | SUM | initials | end | no wrap | fc··t··sa | from / Canadian / — / — / This / — / — / sculpted / all
+B EN titles+bodies | SUM | initials | end | wrap | fcmstrtsa | from / Canadian / much / second / This / returned / to / sculpted / all
+B EN titles+bodies | DIFF | letters | start | no wrap | lsiwshoy
+B EN titles+bodies | DIFF | letters | start | wrap | lsiwshoy
+B EN titles+bodies | DIFF | letters | end | no wrap | aitpfhco
+B EN titles+bodies | DIFF | letters | end | wrap | aitpfhco
+B EN titles+bodies | DIFF | initials | start | no wrap | nc·tt·tc | Nickel / celebrate / — / The / to / — / The / Confederation.
+B EN titles+bodies | DIFF | initials | start | wrap | nccttftc | Nickel / celebrate / coin / The / to / five-cent / The / Confederation.
+B EN titles+bodies | DIFF | initials | end | no wrap | pt·gc·eo | popular / the / — / Gillick, / classic / — / Elizabeth / on
+B EN titles+bodies | DIFF | initials | end | wrap | ptygcteo | popular / the / Years / Gillick, / classic / the / Elizabeth / on
+B FR bodies | own | letters | start | no wrap | poucicnep
+B FR bodies | own | letters | start | wrap | poucicnep
+B FR bodies | own | letters | end | no wrap | iiemnienc
+B FR bodies | own | letters | end | wrap | iiemnienc
+B FR bodies | own | initials | start | no wrap | dle·ldfgd | de / l'Inde / était / — / la / dodécagonale / frappe. / grâce / de
+B FR bodies | own | initials | start | wrap | dleeldfgd | de / l'Inde / était / est / la / dodécagonale / frappe. / grâce / de
+B FR bodies | own | initials | end | no wrap | fdf·ullee | forme / depuis / frappée / — / une / le / La / Élizabeth / et
+B FR bodies | own | initials | end | wrap | fdfdullee | forme / depuis / frappée / deuxième / une / le / La / Élizabeth / et
+B FR bodies | crossed | letters | start | no wrap | cogrpdunu
+B FR bodies | crossed | letters | start | wrap | cogrpdunu
+B FR bodies | crossed | letters | end | no wrap | uineiuiix
+B FR bodies | crossed | letters | end | wrap | uineiuiix
+B FR bodies | crossed | initials | start | no wrap | eld·e··sa | était / l'Inde / de / — / effigie / — / — / sculptée / a
+B FR bodies | crossed | initials | start | wrap | eldieclsa | était / l'Inde / de / ici / effigie / cents / la / sculptée / a
+B FR bodies | crossed | initials | end | no wrap | add·g··av | a / depuis / dans / — / Gillick, / — / — / abrégée / valeurs
+B FR bodies | crossed | initials | end | wrap | addpgucav | a / depuis / dans / pièce / Gillick, / une / cinq / abrégée / valeurs
+B FR bodies | SUM | letters | start | no wrap | est·eqirn
+B FR bodies | SUM | letters | start | wrap | estxeqirn
+B FR bodies | SUM | letters | end | no wrap | ppa·cdclr
+B FR bodies | SUM | letters | end | wrap | ppafcdclr
+B FR bodies | SUM | initials | start | no wrap | fa··i··le | faite / accédé / — / — / II / — / — / latin) / ensemble
+B FR bodies | SUM | initials | start | wrap | facfinlle | faite / accédé / Canada / frappée / II / nickel / la / latin) / ensemble
+B FR bodies | SUM | initials | end | no wrap | dm··c··mp | de / monnaie / — / — / Ce / — / — / Machin, / pour
+B FR bodies | SUM | initials | end | wrap | dmpecpcmp | de / monnaie / pour / exposée / Ce / pièce / cinq / Machin, / pour
+B FR bodies | DIFF | letters | start | no wrap | pplrinut
+B FR bodies | DIFF | letters | start | wrap | pplrinut
+B FR bodies | DIFF | letters | end | no wrap | iteaddel
+B FR bodies | DIFF | letters | end | wrap | iteaddel
+B FR bodies | DIFF | initials | start | no wrap | da·dc·dc | de / a / — / de / castor, / — / DEI / Confédération.
+B FR bodies | DIFF | initials | start | wrap | daedcldc | de / a / en / de / castor, / la / DEI / Confédération.
+B FR bodies | DIFF | initials | end | no wrap | fp·md·po | forme / plus / — / Mary / du / — / portant / outre
+B FR bodies | DIFF | initials | end | wrap | fppmdcpo | forme / plus / pièce / Mary / du / cinq / portant / outre
+B FR titles+bodies | own | letters | start | no wrap | lneivasnc
+B FR titles+bodies | own | letters | start | wrap | lneivasnc
+B FR titles+bodies | own | letters | end | no wrap | iiemnienc
+B FR titles+bodies | own | letters | end | wrap | iiemnienc
+B FR titles+bodies | own | initials | start | no wrap | rip·ddcdf | retour / Inde / pièce, / — / de / du / coins / DEI / fête
+B FR titles+bodies | own | initials | start | wrap | ripdddcdf | retour / Inde / pièce, / Deux / de / du / coins / DEI / fête
+B FR titles+bodies | own | initials | end | no wrap | fdf·ullee | forme / depuis / frappée / — / une / le / La / Élizabeth / et
+B FR titles+bodies | own | initials | end | wrap | fdf#ullee | forme / depuis / frappée / 1951. / une / le / La / Élizabeth / et
+B FR titles+bodies | crossed | letters | start | no wrap | inpseaere
+B FR titles+bodies | crossed | letters | start | wrap | inpseaere
+B FR titles+bodies | crossed | letters | end | no wrap | uineiuiix
+B FR titles+bodies | crossed | letters | end | wrap | uineiuiix
+B FR titles+bodies | crossed | initials | start | no wrap | lip·r··rd | La / Inde / provenait / — / reine / — / — / réfléchie / de
+B FR titles+bodies | crossed | initials | start | wrap | liperrdrd | La / Inde / provenait / exposée / reine / Retour / de / réfléchie / de
+B FR titles+bodies | crossed | initials | end | no wrap | add·g··av | a / depuis / dans / — / Gillick, / — / — / abrégée / valeurs
+B FR titles+bodies | crossed | initials | end | wrap | addegpcav | a / depuis / dans / est / Gillick, / pur. / coût / abrégée / valeurs
+B FR titles+bodies | SUM | letters | start | no wrap | niaelnuei
+B FR titles+bodies | SUM | letters | start | wrap | niaelnuei
+B FR titles+bodies | SUM | letters | end | no wrap | ppaucdclr
+B FR titles+bodies | SUM | letters | end | wrap | ppaucdclr
+B FR titles+bodies | SUM | initials | start | no wrap | cl··l··ga | cinq / Lorsque / — / — / la / — / — / grâce / Alex
+B FR titles+bodies | SUM | initials | start | wrap | cldilcrga | cinq / Lorsque / de / ici / la / castor, / ronde / grâce / Alex
+B FR titles+bodies | SUM | initials | end | no wrap | dm··c··mp | de / monnaie / — / — / Ce / — / — / Machin, / pour
+B FR titles+bodies | SUM | initials | end | wrap | dmaicrmmp | de / monnaie / à / ici / Ce / reprend / machinerie / Machin, / pour
+B FR titles+bodies | DIFF | letters | start | no wrap | lapnmsee
+B FR titles+bodies | DIFF | letters | start | wrap | lapnmsee
+B FR titles+bodies | DIFF | letters | end | no wrap | iteaddel
+B FR titles+bodies | DIFF | letters | end | wrap | iteaddel
+B FR titles+bodies | DIFF | initials | start | no wrap | rp·ll·dl | retour / pièce / — / La / le / — / diadème / l'honneur
+B FR titles+bodies | DIFF | initials | start | wrap | rppllcdl | retour / pièce / pièce / La / le / circulaire / diadème / l'honneur
+B FR titles+bodies | DIFF | initials | end | no wrap | fp·md·po | forme / plus / — / Mary / du / — / portant / outre
+B FR titles+bodies | DIFF | initials | end | wrap | fplmddpo | forme / plus / la / Mary / du / dans / portant / outre
+C EN bodies | own | letters | start | no wrap | uh·neensh
+C EN bodies | own | letters | start | wrap | uhrneensh
+C EN bodies | own | letters | end | no wrap | tg·aenhfe
+C EN bodies | own | letters | end | wrap | tgnaenhfe
+C EN bodies | own | initials | start | no wrap | hi··mr·c· | how / is / — / — / mark / reverse / — / coin / —
+C EN bodies | own | initials | start | wrap | hiycmrtcy | how / is / years / coinage, / mark / reverse / the / coin / year
+C EN bodies | own | initials | end | no wrap | tc··th·t· | to / Canadian / — / — / to / her / — / the / —
+C EN bodies | own | initials | end | wrap | tcdfthttm | to / Canadian / dates, / for / to / her / the / the / minted
+C EN bodies | crossed | letters | start | no wrap | thisrsoip
+C EN bodies | crossed | letters | start | wrap | thisrsoip
+C EN bodies | crossed | letters | end | no wrap | ngedewwmh
+C EN bodies | crossed | letters | end | wrap | ngedewwmh
+C EN bodies | crossed | initials | start | no wrap | di·cqo·st | did / is / — / change / Queen's / of / — / same / the
+C EN bodies | crossed | initials | start | wrap | diucqoist | did / is / used / change / Queen's / of / is / same / the
+C EN bodies | crossed | initials | end | no wrap | cc·iss·t# | composition / Canadian / — / in / signify / side / — / the / 278,530,000
+C EN bodies | crossed | initials | end | wrap | ccsissut# | composition / Canadian / signify / in / signify / side / "Uncrowned / the / 278,530,000
+C EN bodies | SUM | letters | start | no wrap | is·cplcst
+C EN bodies | SUM | letters | start | wrap | isscplcst
+C EN bodies | SUM | letters | end | no wrap | on·glihht
+C EN bodies | SUM | letters | end | wrap | oneglihht
+C EN bodies | SUM | initials | start | no wrap | lt··se·c· | looked, / third / — / — / signify / errors! / — / coin / —
+C EN bodies | SUM | initials | start | wrap | lt#tsepch | looked, / third / 1867-1992, / the / signify / errors! / portrait / coin / highest
+C EN bodies | SUM | initials | end | no wrap | cu··qt·t· | copper / used / — / — / Queen's / The / — / the / —
+C EN bodies | SUM | initials | end | wrap | cu#aqtktf | copper / used / 125 / along / Queen's / The / known / the / five-cent
+C EN bodies | DIFF | letters | start | no wrap | tuspaaoa
+C EN bodies | DIFF | letters | start | wrap | tuspaaoa
+C EN bodies | DIFF | letters | end | no wrap | nsstesds
+C EN bodies | DIFF | letters | end | wrap | nsstesds
+C EN bodies | DIFF | initials | start | no wrap | d·sao·i· | did / — / small / appears / of / — / its / —
+C EN bodies | DIFF | initials | start | wrap | dasaoti# | did / are / small / appears / of / This / its / 2008
+C EN bodies | DIFF | initials | end | no wrap | c·dco·w· | composition / — / design / change / obverse / — / War / —
+C EN bodies | DIFF | initials | end | wrap | ccdcopwt | composition / Canada's / design / change / obverse / Portrait." / War / them!
+C EN titles+bodies | own | letters | start | no wrap | onoeatcte
+C EN titles+bodies | own | letters | start | wrap | onoeatcte
+C EN titles+bodies | own | letters | end | no wrap | tgoaenhfe
+C EN titles+bodies | own | letters | end | wrap | tgoaenhfe
+C EN titles+bodies | own | initials | start | no wrap | nn··of·s· | not / New / — / — / On! / from / — / special / —
+C EN titles+bodies | own | initials | start | wrap | nncoofisr | not / New / Canada's / one / On! / from / It / special / represented
+C EN titles+bodies | own | initials | end | no wrap | tc··th·t· | to / Canadian / — / — / to / her / — / the / —
+C EN titles+bodies | own | initials | end | wrap | tcdcthft# | to / Canadian / double / change / to / her / fourth / the / 278,530,000
+C EN titles+bodies | crossed | letters | start | no wrap | rnrigtsin
+C EN titles+bodies | crossed | letters | start | wrap | rnrigtsin
+C EN titles+bodies | crossed | letters | end | no wrap | ngedewwmh
+C EN titles+bodies | crossed | letters | end | wrap | ngedewwmh
+C EN titles+bodies | crossed | initials | start | no wrap | an·fatuir | Although / New / — / for / appears / the / "Uncrowned / is / represented
+C EN titles+bodies | crossed | initials | start | wrap | antfatuir | Although / New / to / for / appears / the / "Uncrowned / is / represented
+C EN titles+bodies | crossed | initials | end | no wrap | cc·isstt# | composition / Canadian / — / in / signify / side / the / the / 278,530,000
+C EN titles+bodies | crossed | initials | end | wrap | cc#isstt# | composition / Canadian / 1867-1992, / in / signify / side / the / the / 278,530,000
+C EN titles+bodies | SUM | letters | start | no wrap | ew·eotniw
+C EN titles+bodies | SUM | letters | start | wrap | ewaeotniw
+C EN titles+bodies | SUM | letters | end | no wrap | on·glihht
+C EN titles+bodies | SUM | letters | end | wrap | ondglihht
+C EN titles+bodies | SUM | initials | start | no wrap | tp··qw·t· | the / Portrait / — / — / Queen's / were / — / the / —
+C EN titles+bodies | SUM | initials | start | wrap | tpdtqwbtw | the / Portrait / dates, / the / Queen's / were / Blunt. / the / when
+C EN titles+bodies | SUM | initials | end | no wrap | cu··qt·t· | copper / used / — / — / Queen's / The / — / the / —
+C EN titles+bodies | SUM | initials | end | wrap | cusfqtptp | copper / used / signify / Faces / Queen's / The / portrait / the / pieces
+C EN titles+bodies | DIFF | letters | start | no wrap | rthtlush
+C EN titles+bodies | DIFF | letters | start | wrap | rthtlush
+C EN titles+bodies | DIFF | letters | end | no wrap | nsstesds
+C EN titles+bodies | DIFF | letters | end | wrap | nsstesds
+C EN titles+bodies | DIFF | initials | start | no wrap | a·ot#·pt | Although / — / of / The / 50th / — / Part / them!
+C EN titles+bodies | DIFF | initials | start | wrap | adot#ipt | Although / Dating... / of / The / 50th / is / Part / them!
+C EN titles+bodies | DIFF | initials | end | no wrap | c·dco·wm | composition / — / design / change / obverse / — / War / Mint
+C EN titles+bodies | DIFF | initials | end | wrap | csdcotwm | composition / since / design / change / obverse / the / War / Mint
+C FR bodies | own | letters | start | no wrap | teunasrpf
+C FR bodies | own | letters | start | wrap | teunasrpf
+C FR bodies | own | letters | end | no wrap | eeslreeit
+C FR bodies | own | letters | end | wrap | eeslreeit
+C FR bodies | own | initials | start | no wrap | nt·elalpe | nettement / troisième / — / exception / la / au / le / presque / en
+C FR bodies | own | initials | start | wrap | ntdelalpe | nettement / troisième / depuis / exception / la / au / le / presque / en
+C FR bodies | own | initials | end | no wrap | dp·luldg# | de / pièces / — / la / un / la / de / Guerre / 000
+C FR bodies | own | initials | end | wrap | dpmluldg# | de / pièces / millésime, / la / un / la / de / Guerre / 000
+C FR bodies | crossed | letters | start | no wrap | ee·eprdtn
+C FR bodies | crossed | letters | start | wrap | eeleprdtn
+C FR bodies | crossed | letters | end | no wrap | ae·rqaunn
+C FR bodies | crossed | letters | end | wrap | aenrqaunn
+C FR bodies | crossed | initials | start | no wrap | et··pd·c# | en / troisième / — / — / paraît / des / — / circulation / 000
+C FR bodies | crossed | initials | start | wrap | etldpdoc# | en / troisième / Le / de / paraît / des / œuvre / circulation / 000
+C FR bodies | crossed | initials | end | no wrap | ep··ve·de | effet / pièces / — / — / vers / Élizabeth / — / de / en
+C FR bodies | crossed | initials | end | wrap | epcaveede | effet / pièces / Confédération. / avec / vers / Élizabeth / est / de / en
+C FR bodies | SUM | letters | start | no wrap | nr·vsoaao
+C FR bodies | SUM | letters | start | wrap | nrivsoaao
+C FR bodies | SUM | letters | end | no wrap | dn·uctuut
+C FR bodies | SUM | letters | end | wrap | dneuctuut
+C FR bodies | SUM | initials | start | no wrap | nd··ia·d· | n'a / de / — / — / indiquant / à / — / de / —
+C FR bodies | SUM | initials | start | wrap | ndlpiapdc | n'a / de / la / présente / indiquant / à / pièce / de / Ce
+C FR bodies | SUM | initials | end | no wrap | qp··rd·f· | qui / pour / — / — / reine / d'or, / — / fin / —
+C FR bodies | SUM | initials | end | wrap | qpdlrddft | qui / pour / double / long / reine / d'or, / d'une / fin / total!
+C FR bodies | DIFF | letters | start | no wrap | tsmplnig
+C FR bodies | DIFF | letters | start | wrap | tsmplnig
+C FR bodies | DIFF | letters | end | no wrap | eueaeeft
+C FR bodies | DIFF | letters | end | wrap | eueaeeft
+C FR bodies | DIFF | initials | start | no wrap | n·psa·mf | nettement / — / perles / sous / anniversaire / — / mondiale. / frappées
+C FR bodies | DIFF | initials | start | wrap | nmpsacmf | nettement / millésime, / perles / sous / anniversaire / canadienne, / mondiale. / frappées
+C FR bodies | DIFF | initials | end | no wrap | d·mca·el | de / — / motif / composition / a / — / est / le
+C FR bodies | DIFF | initials | end | wrap | ddmcaoel | de / depuis / motif / composition / a / orne / est / le
+C FR titles+bodies | own | letters | start | no wrap | vnrsuuucm
+C FR titles+bodies | own | letters | start | wrap | vnrsuuucm
+C FR titles+bodies | own | letters | end | no wrap | eeslreeit
+C FR titles+bodies | own | letters | end | wrap | eeslreeit
+C FR titles+bodies | own | initials | start | no wrap | cn·asdbmc | cuivre! / nouveau / — / avec / sous / de / Blunt / motif / Ce
+C FR titles+bodies | own | initials | start | wrap | cndasdbmc | cuivre! / nouveau / depuis / avec / sous / de / Blunt / motif / Ce
+C FR titles+bodies | own | initials | end | no wrap | dp·luldg# | de / pièces / — / la / un / la / de / Guerre / 000
+C FR titles+bodies | own | initials | end | wrap | dpmluldg# | de / pièces / millésime... / la / un / la / de / Guerre / 000
+C FR titles+bodies | crossed | letters | start | no wrap | endeamtvl
+C FR titles+bodies | crossed | letters | start | wrap | endeamtvl
+C FR titles+bodies | crossed | letters | end | no wrap | aeurqaunn
+C FR titles+bodies | crossed | letters | end | wrap | aeurqaunn
+C FR titles+bodies | crossed | initials | start | no wrap | nn··pl·p# | nettement / nouveau / — / — / placage! / Le / — / pièce / 278
+C FR titles+bodies | crossed | initials | start | wrap | nndcplpp# | nettement / nouveau / du / celui / placage! / Le / portrait / pièce / 278
+C FR titles+bodies | crossed | initials | end | no wrap | ep··ve·de | effet / pièces / — / — / vers / Élizabeth / — / de / en
+C FR titles+bodies | crossed | initials | end | wrap | epveveede | effet / pièces / vu! / exception / vers / Élizabeth / et / de / en
+C FR titles+bodies | SUM | letters | start | no wrap | io·iauacl
+C FR titles+bodies | SUM | letters | start | wrap | ioeiauacl
+C FR titles+bodies | SUM | letters | end | no wrap | dn·uctuut
+C FR titles+bodies | SUM | letters | end | wrap | dnnuctuut
+C FR titles+bodies | SUM | initials | start | no wrap | er··ll·aa | en / royal / — / — / la / la / — / au / au
+C FR titles+bodies | SUM | initials | start | wrap | er#dllcaa | en / royal / 125 / du / la / la / couronné / au / au
+C FR titles+bodies | SUM | initials | end | no wrap | qp··rd·fm | qui / pour / — / — / reine / d'or, / — / fin / Monnaie
+C FR titles+bodies | SUM | initials | end | wrap | qpdcrdufm | qui / pour / double / connaissances / reine / d'or, / Une / fin / Monnaie
+C FR titles+bodies | DIFF | letters | start | no wrap | vdeceeeq
+C FR titles+bodies | DIFF | letters | start | wrap | vdeceeeq
+C FR titles+bodies | DIFF | letters | end | no wrap | eueaeeft
+C FR titles+bodies | DIFF | letters | end | wrap | eueaeeft
+C FR titles+bodies | DIFF | initials | start | no wrap | cddll·do | cuivre! / depuis / distincte / Le / le / — / Deuxième / ont
+C FR titles+bodies | DIFF | initials | start | wrap | cddllodo | cuivre! / depuis / distincte / Le / le / orne / Deuxième / ont
+C FR titles+bodies | DIFF | initials | end | no wrap | dmmca·el | de / millésime... / motif / composition / a / — / est / le
+C FR titles+bodies | DIFF | initials | end | wrap | dmmcauel | de / millésime... / motif / composition / a / une / est / le
+C EN bubbles | own | letters | start | no wrap | ud·te··st
+C EN bubbles | own | letters | start | wrap | udtteaest
+C EN bubbles | own | letters | end | no wrap | te·oe··cl
+C EN bubbles | own | letters | end | wrap | tesoedacl
+C EN bubbles | own | initials | start | no wrap | hd··m··a· | how / diamond / — / — / mark / — / — / and / —
+C EN bubbles | own | initials | start | wrap | hd#amtaar | how / diamond / 1867-1992, / along / mark / The / a / and / Royal
+C EN bubbles | own | initials | end | no wrap | tt··t··t· | to / the / — / — / to / — / — / the / —
+C EN bubbles | own | initials | end | wrap | tt#ot#qtq | to / the / 125 / of / to / 1952-2002 / Queen / the / Queen's
+C EN bubbles | crossed | letters | start | no wrap | td·ars·oe
+C EN bubbles | crossed | letters | start | wrap | tdtarseoe
+C EN bubbles | crossed | letters | end | no wrap | ne·eet·ha
+C EN bubbles | crossed | letters | end | wrap | neneetoha
+C EN bubbles | crossed | initials | start | no wrap | dd··p···c | did / diamond / — / — / portrait / — / — / — / Canadian
+C EN bubbles | crossed | initials | start | wrap | ddytpdatc | did / diamond / years / the / portrait / double / a / The / Canadian
+C EN bubbles | crossed | initials | end | no wrap | ct··s···t | composition / the / — / — / signify / — / — / — / the
+C EN bubbles | crossed | initials | end | wrap | ctdisdqct | composition / the / dates / instead / signify / dates, / Queen / coin / the
+C EN bubbles | SUM | letters | start | no wrap | ia·te··eg
+C EN bubbles | SUM | letters | start | wrap | iaoteaweg
+C EN bubbles | SUM | letters | end | no wrap | ou·ml··to
+C EN bubbles | SUM | letters | end | wrap | ourmldoto
+C EN bubbles | SUM | initials | start | no wrap | lf··t···· | looked, / for / — / — / the / — / — / — / —
+C EN bubbles | SUM | initials | start | wrap | lfdttdwtl | looked, / for / double / the / the / dates, / without / torch / logo
+C EN bubbles | SUM | initials | end | no wrap | cc··q···· | copper / crown / — / — / Queen's / — / — / — / —
+C EN bubbles | SUM | initials | end | wrap | ccsbqdwol | copper / crown / since / beads / Queen's / double / without / on / logo
+C EN bubbles | DIFF | letters | start | no wrap | tdtpa·gm
+C EN bubbles | DIFF | letters | start | wrap | tdtpaegm
+C EN bubbles | DIFF | letters | end | no wrap | nsdtd·it
+C EN bubbles | DIFF | letters | end | wrap | nsdtdoit
+C EN bubbles | DIFF | initials | start | no wrap | d··b···· | did / — / — / below / — / — / — / —
+C EN bubbles | DIFF | initials | start | wrap | dttbdctq | did / to / tooth-shaped / below / dates, / crown / the / Queen's
+C EN bubbles | DIFF | initials | end | no wrap | c··c···· | composition / — / — / change / — / — / — / —
+C EN bubbles | DIFF | initials | end | wrap | csrcdtar | composition / signify / round / change / double / The / and / Royal
+C FR bubbles | own | letters | start | no wrap | tnesps·al
+C FR bubbles | own | letters | start | wrap | tnespsial
+C FR bubbles | own | letters | end | no wrap | enloro·ni
+C FR bubbles | own | letters | end | wrap | enlororni
+C FR bubbles | own | initials | start | no wrap | nc··d···d | nettement / couronne / — / — / de / — / — / — / de
+C FR bubbles | own | initials | start | wrap | ncdpddcfd | nettement / couronne / double / petites / de / double / couronne / flambeau / de
+C FR bubbles | own | initials | end | no wrap | dl··u···d | de / la / — / — / un / — / — / — / de
+C FR bubbles | own | initials | end | wrap | dlllumlod | de / la / la / la / un / millésime, / La / ornait / de
+C FR bubbles | crossed | letters | start | no wrap | en·np··ey
+C FR bubbles | crossed | letters | start | wrap | enlnpecey
+C FR bubbles | crossed | letters | end | no wrap | an·uq··rs
+C FR bubbles | crossed | letters | end | wrap | anouqisrs
+C FR bubbles | crossed | initials | start | no wrap | ec··q··d· | en / couronne / — / — / qui / — / — / du / —
+C FR bubbles | crossed | initials | start | wrap | eccsqlldc | en / couronne / commémore / sur / qui / Le / La / du / canadienne,
+C FR bubbles | crossed | initials | end | no wrap | el··v··l· | effet / la / — / — / vers / — / — / la / —
+C FR bubbles | crossed | initials | end | wrap | elaqv#clc | effet / la / ans / que / vers / 1952-2002 / couronne / la / canadienne,
+C FR bubbles | SUM | letters | start | no wrap | nc·ra··ie
+C FR bubbles | SUM | letters | start | wrap | ncbraunie
+C FR bubbles | SUM | letters | end | no wrap | de·lc··us
+C FR bubbles | SUM | letters | end | wrap | derlcerus
+C FR bubbles | SUM | initials | start | no wrap | nd··i···· | n'a / de / — / — / indique / — / — / — / —
+C FR bubbles | SUM | initials | start | wrap | nd#pimlpp | n'a / de / 125 / pourtour / indique / millésime, / La / pièce / portrait
+C FR bubbles | SUM | initials | end | no wrap | qd··l···· | qui / diamants / — / — / la / — / — / — / —
+C FR bubbles | SUM | initials | end | wrap | qdlrldcel | qui / diamants / les / rondes, / la / double / couronne / et / la
+C FR bubbles | DIFF | letters | start | no wrap | tqeql·ae
+C FR bubbles | DIFF | letters | start | wrap | tqeqleae
+C FR bubbles | DIFF | letters | end | no wrap | euual·lp
+C FR bubbles | DIFF | letters | end | wrap | euualolp
+C FR bubbles | DIFF | initials | start | no wrap | n··p···· | nettement / — / — / paraît / — / — / — / —
+C FR bubbles | DIFF | initials | start | wrap | n#dpmldl | nettement / 1867-1992, / des / paraît / millésime, / La / du / la
+C FR bubbles | DIFF | initials | end | no wrap | d··c···· | de / — / — / composition / — / — / — / —
+C FR bubbles | DIFF | initials | end | wrap | dcdcdclp | de / Canada / denticules, / composition / double / couronne / la / portrait
