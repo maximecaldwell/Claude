@@ -1,0 +1,192 @@
+BioSki ski posts (24): [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 150]
+BioSki snowshoe posts (14): [19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 59, 68]
+Straight-line distance between posts of neighbouring number (m, from label positions, crude +-30 m):
+   ski: 101-102:83 102-103:120 103-104:46 104-105:174 105-106:368 106-107:346 107-108:263 108-109:381 109-110:99 110-111:360 111-112:267 112-113:564 113-114:324 114-115:206 115-116:52 116-117:105 117-118:869 118-119:734 119-120:55 120-121:94 121-122:209 122-123:96 123-150:341
+   snowshoe: 019-020:285 020-021:442 021-022:421 022-023:438 023-024:581 024-025:137 025-026:917 026-028:322 028-029:47 029-030:306 030-031:143 031-059:349 059-068:976
+OSM trail-type or piste ways in the box not on the 13 LLCA trails: 105  ({'other': 46, 'campus': 49, 'piste': 10});  total 46.1 km
+   names: {'Mallards Landing Path': 1, "Loach's Path": 1, '85': 1, 'T-Bar Track': 1, 'Gully Loop': 1, 'Shed Loop': 2, 'Wax Test Hill': 1, 'Wall Loop': 1, 'Sprint Loop': 1, "Sophie's Loop": 1, 'The Extension': 1, 'Stadium Loop': 2, "Mochi's Path": 1, 'Ptarmigans Trail': 1, 'Jim Gordon Boardwalk': 1}
+   piste tags: [('Gully Loop', 'nordic', 'intermediate', 1412), ('Shed Loop', 'nordic', 'easy', 357), ('Wax Test Hill', 'nordic', 'easy', 134), ('Wall Loop', 'nordic', 'intermediate', 1586), ('Sprint Loop', 'nordic', 'intermediate', 181), ("Sophie's Loop", 'nordic', 'advanced', 2751), ('The Extension', 'nordic', 'advanced', 1583), ('Stadium Loop', 'nordic', 'novice', 409), ('Stadium Loop', 'nordic', 'novice', 252), ('Shed Loop', 'nordic', 'easy', 51)]
+   numbers in their tags: [0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 85, 111, 111]
+   network from OSM node ids: 58 junction nodes, 164 legs, median leg 84 m
+Nine-part objects: none in the LU map (ten numbered trails, five loops, seven hot spots) or the BioSki maps (eight ski trails, six snowshoe trails, 24 and 14 posts). In OSM: 6 nine-part lists.
+F: campus and ski trails in OSM, buffered 30 m, cover 4.9% of the box
+   random keys with at least one on-trail read in any pairing: 53%
+G name reads (real strings):
+   LU ten numbered trails, EN names                               | D1 EN digit=item, FR digit=letter  -> neetbtabrugnhp   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | D2 FR digit=item, EN digit=letter  -> peltlgnoeltch_   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | EN digit = item, take initial      -> hbbhbbbbthtubb   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | EN value = nth letter of the list  -> oosuloefh   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | EN value = nth item, take initial  -> hb__b__u_   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | FR digit = item, take initial      -> bbttghbgububtb   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | FR value = nth letter of the list  -> loabuikol   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | FR value = nth item, take initial  -> bb__b___b   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | SUM digit = item, take initial     -> tugbutbgbbttbbtbb   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | SUM value = nth letter of the list -> sfoueioeo   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | SUM value = nth item, take initial -> tu__b____   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | DIFF digit = item, take initial    -> bbgtbguggutbggb   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | DIFF value = nth letter of the list -> l_alfttle   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, EN names                               | DIFF value = nth item, take initial -> b___u____   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | D1 EN digit=item, FR digit=letter  -> noidcedpteretn   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | D2 FR digit=item, EN digit=letter  -> norenrneidenea   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | EN digit = item, take initial      -> spsscscpsslsps   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | EN value = nth letter of the list  -> eeepniito   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | EN value = nth item, take initial  -> sp__c__s_   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | FR digit = item, take initial      -> cpssssssspspsc   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | FR value = nth letter of the list  -> neenraoin   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | FR value = nth item, take initial  -> cp__s___c   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | SUM digit = item, take initial     -> lsscsscsscllcplpc   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | SUM value = nth letter of the list -> uteltadep   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | SUM value = nth item, take initial -> ls__s____   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | DIFF digit = item, take initial    -> cssspsssssspsss   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | DIFF value = nth letter of the list -> n_eltemld   (longest word 0; starts the/le/la: no)
+   LU ten numbered trails, FR names                               | DIFF value = nth item, take initial -> c___s____   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | D1 EN digit=item, FR digit=letter  -> neetbtabrugnhp   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | D2 FR digit=item, EN digit=letter  -> peltlgnoeltch1   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | EN digit = item, take initial      -> hbbhbbbbthtubb   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | EN value = nth letter of the list  -> oorclolfe   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | EN value = nth item, take initial  -> hb__b__u_   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | FR digit = item, take initial      -> bbttghbgububtb   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | FR value = nth letter of the list  -> los4uilol   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | FR value = nth item, take initial  -> bb__b___b   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | SUM digit = item, take initial     -> tugbutbgbbttbbtbb   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | SUM value = nth letter of the list -> sftiepruh   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | SUM value = nth item, take initial -> tu__b____   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | DIFF digit = item, take initial    -> bbgtbguggutbggb   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | DIFF value = nth letter of the list -> l_5aft5a1   (longest word 0; starts the/le/la: no)
+   LU ten trails, EN name + printed length                        | DIFF value = nth item, take initial -> b___u____   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | D1 EN digit=item, FR digit=letter  -> uwnstpotto_eo_   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | D2 FR digit=item, EN digit=letter  -> pwvnrrvuiirplt   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | EN digit = item, take initial      -> ftsftsttff_rt_   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | EN value = nth letter of the list  -> tuirrrsti   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | EN value = nth item, take initial  -> ft__t__r_   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | FR digit = item, take initial      -> ttftkfskrtrtft   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | FR value = nth letter of the list  -> ruoirphrr   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | FR value = nth item, take initial  -> tt__s___t   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | SUM digit = item, take initial     -> _rktrftk_t__tt_tt   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | SUM value = nth letter of the list -> it_fld_ot   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | SUM value = nth item, take initial -> _r_______   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | DIFF digit = item, take initial    -> t_kttkrkkrftkks   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | DIFF value = nth letter of the list -> r_tvttrvn   (longest word 0; starts the/le/la: no)
+   BioSki ski trails, legend order                                | DIFF value = nth item, take initial -> t___r____   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | D1 EN digit=item, FR digit=letter  -> re_dp_abce_te_   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | D2 FR digit=item, EN digit=letter  -> lea_ui_omrsvet   (longest word 0; starts the/le/la: yes)
+   BioSki snowshoe trails, legend order                           | EN digit = item, take initial      -> pb_pp_pbpp_mb_   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | EN value = nth letter of the list  -> rokaunlnv   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | EN value = nth item, take initial  -> pb__p__m_   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | FR digit = item, take initial      -> pbp_mp_mmbmbpp   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | FR value = nth letter of the list  -> uotlaaonu   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | FR value = nth item, take initial  -> pb______p   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | SUM digit = item, take initial     -> _mmpmppm_p__pb_bp   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | SUM value = nth letter of the list -> sn_seerop   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | SUM value = nth item, take initial -> _m_______   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | DIFF digit = item, take initial    -> p_m_bmmmmmpbmm_   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | DIFF value = nth letter of the list -> u_eenymeb   (longest word 0; starts the/le/la: no)
+   BioSki snowshoe trails, legend order                           | DIFF value = nth item, take initial -> p___m____   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | D1 EN digit=item, FR digit=letter  -> _h__w_osi__hl_   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | D2 FR digit=item, EN digit=letter  -> ohl_l__uxosdo_   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | EN digit = item, take initial      -> _s__w_wss__ts_   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | EN value = nth letter of the list  -> lu_nlp_ll   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | EN value = nth item, take initial  -> _s__w__t_   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | FR digit = item, take initial      -> wss_g__gtstssw   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | FR value = nth letter of the list  -> lu_oolopl   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | FR value = nth item, take initial  -> ws______w   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | SUM digit = item, take initial     -> _tgwtswg_w__ws_sw   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | SUM value = nth letter of the list -> pl__so_eo   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | SUM value = nth item, take initial -> _t_______   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | DIFF digit = item, take initial    -> w_g_sgtggtssgg_   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | DIFF value = nth letter of the list -> l_wllholp   (longest word 0; starts the/le/la: no)
+   LU five ski loops EN                                           | DIFF value = nth item, take initial -> w___t____   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | D1 EN digit=item, FR digit=letter  -> _o__b_dbc__el_   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | D2 FR digit=item, EN digit=letter  -> eod_u__oeeocou   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | EN digit = item, take initial      -> _b__b_bbb__lb_   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | EN value = nth letter of the list  -> eo_ruo_cc   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | EN value = nth item, take initial  -> _b__b__l_   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | FR digit = item, take initial      -> bbb_b__blblbbb   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | FR value = nth letter of the list  -> uoflgunou   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | FR value = nth item, take initial  -> bb______b   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | SUM digit = item, take initial     -> _lbblbbb_b__bb_bb   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | SUM value = nth letter of the list -> lc_ele_ua   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | SUM value = nth item, take initial -> _l_______   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | DIFF digit = item, take initial    -> b_b_bblbblbbbb_   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | DIFF value = nth letter of the list -> u_dacyiae   (longest word 0; starts the/le/la: no)
+   LU five ski loops FR                                           | DIFF value = nth item, take initial -> b___l____   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | D1 EN digit=item, FR digit=letter  -> l_ancro_uuu___   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | D2 FR digit=item, EN digit=letter  -> r_tr_ur_____ms   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | EN digit = item, take initial      -> g_tgctc_kgk___   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | EN value = nth letter of the list  -> rranoyisn   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | EN value = nth item, take initial  -> g___c____   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | FR digit = item, take initial      -> c_kk_gt_____kc   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | FR value = nth letter of the list  -> ortcoulyo   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | FR value = nth item, take initial  -> c___tp__c   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | SUM digit = item, take initial     -> k__c_kc__ckkc_k_c   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | SUM value = nth letter of the list -> dsimsrrcl   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | SUM value = nth item, take initial -> k_______c   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | DIFF digit = item, take initial    -> c__k______k___t   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | DIFF value = nth letter of the list -> o_igskugt   (longest word 0; starts the/le/la: no)
+   BioSki ski posts 101-123 by last two digits (named posts only) | DIFF value = nth item, take initial -> c_a__m__b   (longest word 0; starts the/le/la: no)
+Controls:
+  A/B/C planted from LU trails 1-9: 9 9 9 (need 9 9 9)
+  E planted from the first 7 legs of OSM way 456437994: 9 stops on junctions (need at least 7)
+  F planted position on a campus trail: True
+  G planted: item 7 letters 1-7 reads "bennett", longest word 7 (need bennett, 7)
+  ALL CONTROLS PASSED
+
+DETAILS
+1. Which string values are BioSki post codes:
+   EN      snowshoe posts: [25, 20] | ski posts by last two digits: [6, 2, 3, 4, 20] | ski posts as printed: []
+   FR      snowshoe posts: [24, 25] | ski posts by last two digits: [3, 2, 16, 7, 14, 3] | ski posts as printed: []
+   SUM     snowshoe posts: [29, 23] | ski posts by last two digits: [9, 4, 10, 23] | ski posts as printed: []
+   DIFF    snowshoe posts: [21, 21] | ski posts by last two digits: [3, 18, 21, 4, 11, 21, 17] | ski posts as printed: []
+   stepEN  snowshoe posts: [22] | ski posts by last two digits: [4, 22, 16] | ski posts as printed: []
+   stepFR  snowshoe posts: [22] | ski posts by last two digits: [1, 9, 7, 10, 1, 22] | ski posts as printed: []
+2. The ten LU trails against the strings (the string laid on trails 1-9):
+   no  length  10m(up) 10m(cut) 100m |  EN  FR SUM DIFF
+    1    415     42      41     4  |   6   3   9   3   Golf Course Trail
+    2    300     30      30     3  |   2   2   4   0   Beach Lookout
+    3    145     15      14     1  |  76  58 134  18   Beach Path
+    4    150     15      15     2  |  37  16  53  21   University of Sudbury Trail
+    5    350     35      35     4  |   3   7  10   4   Thorneloe University Trail
+    6    235     24      23     2  |  25  14  39  11   Huntington University Trail
+    7   1800    180     180    18  |  69  24  93  45   Bennett Lake Trail
+    8    545     55      54     5  |   4  25  29  21   Trail to Conservation Area
+    9    685     69      68     7  |  20   3  23  17   The Great Trail
+   10    115     12      11     1  |   -   -   -   -   Beppi's Forest Therapy Trail
+   EN      values equal to an LU length: in 10 m (half up) [69]; in 10 m (cut) []; in 100 m [2, 3, 4]
+   FR      values equal to an LU length: in 10 m (half up) [24]; in 10 m (cut) [14]; in 100 m [3, 2, 7, 3]
+   SUM     values equal to an LU length: in 10 m (half up) []; in 10 m (cut) [23]; in 100 m [4]
+   DIFF    values equal to an LU length: in 10 m (half up) []; in 10 m (cut) [11]; in 100 m [3, 18, 4]
+   stepEN  values equal to an LU length: in 10 m (half up) []; in 10 m (cut) []; in 100 m [4]
+   stepFR  values equal to an LU length: in 10 m (half up) [42]; in 10 m (cut) []; in 100 m [1, 7, 1]
+
+CELLS: 1316 looks.
+  p < 0.050: 35 cells (about 65.8 by chance if independent)
+  p < 0.010: 7 cells (about 13.2 by chance if independent)
+  p < 0.001: 0 cells (about 1.3 by chance if independent)
+  by test: {'A value hits': (144, 0.0034), 'B in-order run': (240, 0.00575), 'C nine sections': (48, 0.1066), 'D distance along trail': (348, 0.01475), 'E nine successive legs': (280, 0.0131), 'F coordinates': (32, 1.0), 'G name reads': (224, 0.0036)}
+
+Top 25 cells by p:
+  p=0.0034  score 5.00 (chance mean 1.79)  [stepFR] A value hits | LU ten numbered trails: number itself (1-10) | pool 10 numbers, covers 10% of 1-99
+  p=0.0036  score 1.00 (chance mean 0.00)  [D2 FR digit=item, EN digit=letter] G name reads | BioSki snowshoe trails, legend order | D2 FR digit=item, EN digit=letter | starts the/le/la | read lea_ui_omrsvet
+  p=0.0057  score 2.00 (chance mean 0.30)  [stepFR] B in-order run | legs along OSM way 1452947762  (campus), 10 m | 3 items
+  p=0.0073  score 4.00 (chance mean 1.22)  [stepFR] A value hits | BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude) | pool 7 numbers, covers 6% of 1-99
+  p=0.0083  score 6.00 (chance mean 2.57)  [stepFR] A value hits | LU everything printed (numbers, lengths /10 and /100, loops x10) | pool 30 numbers, covers 19% of 1-99
+  p=0.0086  score 2.00 (chance mean 0.45)  [stepFR] B in-order run | legs along OSM way 526088497  (campus), 100 m | 3 items
+  p=0.0095  score 2.00 (chance mean 0.59)  [FR] B in-order run | BioSki snowshoe post codes in number order | 14 items
+  p=0.0126  score 4.00 (chance mean 1.51)  [stepFR] A value hits | BioSki ski: distance between neighbouring-number posts, 100 m (crude) | pool 8 numbers, covers 7% of 1-99
+  p=0.0131  score 4.00 (chance mean 0.68)  [SDIF] E nine successive legs | OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 10 m | 
+  p=0.0141  score 9.00 (chance mean 6.12)  [FR] A value hits | OSM campus/ski legs, km decimals 1-2 | pool 48 numbers, covers 47% of 1-99
+  p=0.0147  score 2.00 (chance mean 0.27)  [stepFR] D distance along trail | OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m | 
+  p=0.0163  score 2.00 (chance mean 0.19)  [SDIF] E nine successive legs | OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m | 
+  p=0.0163  score 2.00 (chance mean 0.19)  [SDIF] E nine successive legs | OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m | 
+  p=0.0169  score 9.00 (chance mean 6.03)  [DIFF] A value hits | OSM campus/ski way lengths, 10 m | pool 55 numbers, covers 39% of 1-99
+  p=0.0172  score 3.00 (chance mean 0.61)  [DIFF] A value hits | BioSki snowshoe trails: km x 10 | pool 6 numbers, covers 6% of 1-99
+  p=0.0181  score 2.00 (chance mean 0.26)  [DIFF] E nine successive legs | OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m | 
+  p=0.0181  score 2.00 (chance mean 0.26)  [DIFF] E nine successive legs | OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m | 
+  p=0.0213  score 8.00 (chance mean 5.35)  [FR] A value hits | BioSki all post codes, both maps, last two digits | pool 33 numbers, covers 33% of 1-99
+  p=0.0257  score 2.00 (chance mean 0.17)  [SDIF] E nine successive legs | OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 10 m | 
+  p=0.0257  score 2.00 (chance mean 0.17)  [SDIF] E nine successive legs | OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 10 m | 
+  p=0.0285  score 1.00 (chance mean 0.03)  [SUM] B in-order run | legs along OSM way 415113649  (campus), 10 m | 3 items
+  p=0.0295  score 2.00 (chance mean 0.97)  [stepFR] B in-order run | BioSki ski: distances between neighbouring-number posts, 100 m (crude) | 23 items
+  p=0.0305  score 5.00 (chance mean 2.39)  [stepFR] D distance along trail | OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m | 
+  p=0.0314  score 6.00 (chance mean 3.16)  [stepFR] A value hits | BioSki ski post codes, last two digits (1-23, 50) | pool 24 numbers, covers 24% of 1-99
+  p=0.0319  score 2.00 (chance mean 0.29)  [SUM] D distance along trail | OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m | 

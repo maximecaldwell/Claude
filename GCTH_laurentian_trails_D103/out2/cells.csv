@@ -1,0 +1,1317 @@
+test,what,string,score,null_mean,p,note
+A value hits,LU ten numbered trails: number itself (1-10),stepFR,5.0,1.791,0.0034,"pool 10 numbers, covers 10% of 1-99"
+G name reads,"BioSki snowshoe trails, legend order | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",1,0.004,0.0036,read lea_ui_omrsvet
+B in-order run,"legs along OSM way 1452947762  (campus), 10 m",stepFR,2.0,0.296,0.00575,3 items
+A value hits,"BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude)",stepFR,4.0,1.221,0.00735,"pool 7 numbers, covers 6% of 1-99"
+A value hits,"LU everything printed (numbers, lengths /10 and /100, loops x10)",stepFR,6.0,2.57,0.00825,"pool 30 numbers, covers 19% of 1-99"
+B in-order run,"legs along OSM way 526088497  (campus), 100 m",stepFR,2.0,0.446,0.00865,3 items
+B in-order run,BioSki snowshoe post codes in number order,FR,2.0,0.586,0.00955,14 items
+A value hits,"BioSki ski: distance between neighbouring-number posts, 100 m (crude)",stepFR,4.0,1.506,0.01265,"pool 8 numbers, covers 7% of 1-99"
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 10 m",SDIF,4.0,0.675,0.0131,
+A value hits,"OSM campus/ski legs, km decimals 1-2",FR,9.0,6.12,0.0141,"pool 48 numbers, covers 47% of 1-99"
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m",stepFR,2.0,0.274,0.01475,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m",SDIF,2.0,0.188,0.01625,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m",SDIF,2.0,0.188,0.01625,
+A value hits,"OSM campus/ski way lengths, 10 m",DIFF,9.0,6.026,0.01695,"pool 55 numbers, covers 39% of 1-99"
+A value hits,BioSki snowshoe trails: km x 10,DIFF,3.0,0.608,0.0172,"pool 6 numbers, covers 6% of 1-99"
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m",DIFF,2.0,0.255,0.01815,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m",DIFF,2.0,0.255,0.01815,
+A value hits,"BioSki all post codes, both maps, last two digits",FR,8.0,5.347,0.02125,"pool 33 numbers, covers 33% of 1-99"
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 10 m",SDIF,2.0,0.169,0.02575,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 10 m",SDIF,2.0,0.169,0.02575,
+B in-order run,"legs along OSM way 415113649  (campus), 10 m",SUM,1.0,0.029,0.02855,3 items
+B in-order run,"BioSki ski: distances between neighbouring-number posts, 100 m (crude)",stepFR,2.0,0.967,0.0295,23 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m",stepFR,5.0,2.388,0.0305,
+A value hits,"BioSki ski post codes, last two digits (1-23, 50)",stepFR,6.0,3.156,0.03135,"pool 24 numbers, covers 24% of 1-99"
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m",SUM,2.0,0.295,0.03185,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 10 m",FR,5.0,2.516,0.03425,
+A value hits,"OSM campus/ski legs, 10 m",DIFF,9.0,6.494,0.03465,"pool 57 numbers, covers 43% of 1-99"
+A value hits,BioSki ski trails: km x 10,EN,2.0,0.331,0.03635,"pool 7 numbers, covers 6% of 1-99"
+A value hits,"BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude)",SUM,3.0,0.998,0.03685,"pool 7 numbers, covers 6% of 1-99"
+A value hits,LU ten trails: last two digits of the printed figure,DIFF,3.0,0.799,0.0374,"pool 7 numbers, covers 6% of 1-99"
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 10 m",SUM,4.0,1.894,0.04195,
+A value hits,"BioSki snowshoe post codes (19-26, 28-31, 59, 68)",SUM,2.0,0.395,0.04485,"pool 14 numbers, covers 14% of 1-99"
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 10 m",DIFF,3.0,0.882,0.04545,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 100 m",DIFF,2.0,0.378,0.04725,
+A value hits,"OSM campus/ski legs, 100 m",stepFR,5.0,2.698,0.04955,"pool 19 numbers, covers 18% of 1-99"
+A value hits,"OSM campus/ski way lengths, 10 m",stepFR,7.0,4.345,0.0509,"pool 55 numbers, covers 39% of 1-99"
+B in-order run,"legs along OSM way 312312648  (other), 100 m",DIFF,2.0,0.718,0.0515,3 items
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 100 m",stepFR,2.0,0.485,0.0536,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 100 m",FR,1.0,0.055,0.0538,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 100 m",FR,1.0,0.055,0.0538,
+A value hits,"OSM campus/ski legs, km decimals 1-2",DIFF,9.0,6.713,0.0543,"pool 48 numbers, covers 47% of 1-99"
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 100 m",FR,1.0,0.058,0.05615,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 100 m",FR,1.0,0.058,0.05615,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 10 m",SDIF,1.0,0.066,0.057,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 10 m",SDIF,1.0,0.066,0.057,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 10 m",SDIF,4.0,1.369,0.059,
+B in-order run,"legs along OSM way 415113649  (campus), 100 m",DIFF,2.0,0.71,0.06175,3 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 100 m",DIFF,2.0,0.711,0.06175,5 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 100 m",DIFF,2.0,0.71,0.06175,4 items
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 100 m",SDIF,2.0,0.42,0.0627,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 100 m",FR,2.0,0.446,0.0642,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 100 m",FR,2.0,0.446,0.0642,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 100 m",FR,2.0,0.446,0.0642,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 10 m",SDIF,4.0,1.454,0.06565,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 10 m",EN,5.0,2.559,0.0667,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 10 m",DIFF,2.0,0.463,0.0729,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 10 m",DIFF,2.0,0.463,0.0729,
+A value hits,"BioSki all post codes, both maps, last two digits",SUM,5.0,3.518,0.0755,"pool 33 numbers, covers 33% of 1-99"
+A value hits,"OSM campus/ski legs, 10 m",stepFR,7.0,4.697,0.0785,"pool 57 numbers, covers 43% of 1-99"
+A value hits,"OSM campus/ski legs, 100 m",FR,6.0,4.497,0.08165,"pool 19 numbers, covers 18% of 1-99"
+A value hits,"LU ten trails: 100 m, half rounds up",stepFR,3.0,1.384,0.085,"pool 7 numbers, covers 7% of 1-99"
+D distance along trail,value x 100 m equals the full length of one of the ten LU trails (5%),stepFR,3.0,1.384,0.085,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 10 m",SDIF,2.0,0.384,0.08695,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 100 m",stepEN,1.0,0.091,0.08795,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 100 m",stepEN,1.0,0.091,0.08795,
+B in-order run,"legs along OSM way 272560601  (other), 10 m",DIFF,2.0,0.951,0.0946,3 items
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 10 m",EN,2.0,0.57,0.1002,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 10 m",FR,2.0,0.564,0.10035,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 100 m",stepFR,1.0,0.106,0.1014,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 100 m",stepFR,1.0,0.106,0.1014,
+B in-order run,"legs along OSM way 649715080  (campus), 10 m",DIFF,2.0,0.978,0.10155,3 items
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 10 m",DIFF,3.0,1.155,0.1042,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 10 m",stepFR,4.0,2.088,0.10535,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 100 m",DIFF,2.0,0.576,0.10575,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 4-5",FR,1.0,0.108,0.1066,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 100 m",SUM,1.0,0.112,0.107,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 100 m",SUM,1.0,0.112,0.107,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 100 m",SUM,1.0,0.112,0.107,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 100 m",SUM,1.0,0.112,0.107,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 3-4",SUM,1.0,0.111,0.10805,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 100 m",SUM,1.0,0.108,0.1084,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 100 m",SUM,1.0,0.108,0.1084,
+A value hits,"BioSki all post codes, both maps, last two digits",stepFR,6.0,3.919,0.10965,"pool 33 numbers, covers 33% of 1-99"
+C nine sections,"string laid on LU trails 1-9, 100 m",DIFF,2.0,0.656,0.1111,
+A value hits,"BioSki ski post codes, last two digits (1-23, 50)",DIFF,7.0,4.937,0.1117,"pool 24 numbers, covers 24% of 1-99"
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 3-4",SUM,1.0,0.117,0.1136,
+A value hits,"OSM campus/ski legs, km decimals 1-2",stepFR,7.0,4.973,0.1143,"pool 48 numbers, covers 47% of 1-99"
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 10 m",DIFF,1.0,0.122,0.117,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 10 m",DIFF,1.0,0.122,0.117,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 10 m",SUM,2.0,0.631,0.12135,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 3-4",EN,2.0,0.714,0.1224,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 10 m",EN,1.0,0.134,0.1225,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 10 m",EN,1.0,0.134,0.1225,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 10 m",SUM,2.0,0.632,0.1226,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 10 m",FR,1.0,0.134,0.12695,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 10 m",FR,1.0,0.134,0.12695,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 10 m",SUM,1.0,0.14,0.13405,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 10 m",SUM,1.0,0.14,0.13405,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 10 m",DIFF,1.0,0.147,0.1361,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 10 m",DIFF,1.0,0.147,0.1361,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 100 m",FR,1.0,0.138,0.1382,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m",FR,1.0,0.138,0.1382,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m",FR,1.0,0.138,0.1382,
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 100 m",SUM,1.0,0.143,0.1423,7 items
+A value hits,"BioSki all printed lengths x 10 and whole km, plus 6.5, 13, 360",DIFF,6.0,4.14,0.14585,"pool 24 numbers, covers 20% of 1-99"
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 10 m",FR,2.0,0.717,0.1468,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 10 m",SUM,1.0,0.161,0.15215,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 10 m",SUM,1.0,0.161,0.15215,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 10 m",FR,2.0,0.862,0.1555,
+A value hits,"OSM campus/ski way lengths, 10 m",FR,7.0,5.279,0.1601,"pool 55 numbers, covers 39% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 100 m",FR,3.0,1.505,0.162,
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 10 m",SUM,1.0,0.168,0.1658,4 items
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 10 m",DIFF,1.0,0.201,0.1688,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 10 m",DIFF,1.0,0.201,0.1688,
+A value hits,LU ten numbered trails: number itself (1-10),SUM,3.0,1.666,0.1713,"pool 10 numbers, covers 10% of 1-99"
+C nine sections,"string laid on LU trails 1-9, first two digits",DIFF,1.0,0.179,0.1713,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 10 m",SDIF,1.0,0.249,0.1793,
+A value hits,"BioSki snowshoe post codes (19-26, 28-31, 59, 68)",EN,2.0,0.796,0.17995,"pool 14 numbers, covers 14% of 1-99"
+A value hits,"BioSki snowshoe post codes (19-26, 28-31, 59, 68)",FR,2.0,0.793,0.18095,"pool 14 numbers, covers 14% of 1-99"
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 100 m",stepEN,1.0,0.193,0.1827,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 100 m",stepEN,1.0,0.193,0.1827,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 100 m",stepEN,1.0,0.193,0.1827,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 10 m",EN,4.0,2.505,0.18415,
+A value hits,LU ten trails: first two digits of the printed figure,DIFF,2.0,0.802,0.18555,"pool 10 numbers, covers 10% of 1-99"
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 10 m",stepEN,2.0,0.797,0.1872,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 10 m",DIFF,3.0,1.614,0.18875,
+A value hits,"BioSki all printed lengths x 10 and whole km, plus 6.5, 13, 360",FR,5.0,3.447,0.191,"pool 24 numbers, covers 20% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 10 m",FR,2.0,0.837,0.1939,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 10 m",SDIF,3.0,1.515,0.1958,
+A value hits,"BioSki ski post codes, last two digits (1-23, 50)",FR,6.0,4.837,0.1994,"pool 24 numbers, covers 24% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 100 m",stepFR,2.0,0.851,0.2007,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 10 m",EN,4.0,2.499,0.20755,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 10 m",DIFF,3.0,1.96,0.2084,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 10 m",SUM,2.0,0.874,0.2086,
+A value hits,"BioSki all printed lengths x 10 and whole km, plus 6.5, 13, 360",stepFR,4.0,2.578,0.21135,"pool 24 numbers, covers 20% of 1-99"
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 10 m",EN,2.0,0.874,0.21445,
+B in-order run,"BioSki ski post codes in number order, last two digits",FR,2.0,1.215,0.21505,24 items
+A value hits,"LU ten trails: 100 m, half rounds up",FR,4.0,2.727,0.2205,"pool 7 numbers, covers 7% of 1-99"
+D distance along trail,value x 100 m equals the full length of one of the ten LU trails (5%),FR,4.0,2.727,0.2205,
+A value hits,"BioSki ski post codes, last two digits (1-23, 50)",SUM,4.0,3.24,0.2231,"pool 24 numbers, covers 24% of 1-99"
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 100 m",stepFR,1.0,0.246,0.22345,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 10 m",FR,4.0,2.557,0.22445,
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 10 m",SUM,1.0,0.232,0.23025,5 items
+A value hits,"BioSki ski: distance between neighbouring-number posts, 100 m (crude)",SUM,2.0,0.935,0.2309,"pool 8 numbers, covers 7% of 1-99"
+B in-order run,"legs along OSM way 547167580  (campus), 10 m",SUM,1.0,0.239,0.234,3 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 10 m",DIFF,2.0,0.948,0.24205,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 10 m",DIFF,1.0,0.322,0.2472,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 10 m",FR,1.0,0.281,0.25015,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 10 m",FR,1.0,0.281,0.25015,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 10 m",SUM,1.0,0.275,0.25045,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m",FR,1.0,0.28,0.25135,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m",EN,1.0,0.281,0.25205,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 10 m",EN,1.0,0.283,0.2522,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 10 m",EN,1.0,0.283,0.2522,
+A value hits,"BioSki all post codes, both maps, last two digits",DIFF,7.0,5.616,0.2532,"pool 33 numbers, covers 33% of 1-99"
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 10 m",EN,5.0,4.0,0.25425,
+A value hits,OSM campus/ski tag numbers,FR,3.0,1.836,0.25635,"pool 7 numbers, covers 5% of 1-99"
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 10 m",SDIF,2.0,0.928,0.2581,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m",SUM,3.0,1.879,0.25825,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 100 m",stepEN,1.0,0.289,0.25945,
+A value hits,"OSM campus/ski way lengths, 10 m",SUM,5.0,3.845,0.26085,"pool 55 numbers, covers 39% of 1-99"
+A value hits,OSM campus/ski tag numbers,stepFR,2.0,1.122,0.26135,"pool 7 numbers, covers 5% of 1-99"
+A value hits,"OSM campus/ski legs, km decimals 1-2",SUM,5.0,3.905,0.2628,"pool 48 numbers, covers 47% of 1-99"
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 100 m",SUM,1.0,0.296,0.2667,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 100 m",SUM,1.0,0.296,0.2667,
+B in-order run,"BioSki ski: distances between neighbouring-number posts, 100 m (crude)",FR,2.0,1.27,0.27225,23 items
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 10 m",stepEN,3.0,1.934,0.28355,
+A value hits,"OSM campus/ski legs, 10 m",FR,7.0,5.897,0.284,"pool 57 numbers, covers 43% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 100 m",FR,2.0,1.058,0.2845,
+A value hits,"OSM campus/ski legs, km decimals 1-2",stepEN,6.0,4.769,0.28795,"pool 48 numbers, covers 47% of 1-99"
+A value hits,BioSki ski trails: km x 10,FR,1.0,0.332,0.29065,"pool 7 numbers, covers 6% of 1-99"
+B in-order run,BioSki ski trails legend order: km x 10,FR,1.0,0.295,0.29065,8 items
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 10 m",SDIF,1.0,0.408,0.29065,
+B in-order run,BioSki ski trails legend order: km x 10,EN,1.0,0.294,0.2918,8 items
+B in-order run,"BioSki snowshoe: distances between neighbouring-number posts, 100 m (crude)",DIFF,2.0,1.281,0.2928,13 items
+B in-order run,"legs along OSM way 312312648  (other), 10 m",stepEN,1.0,0.301,0.2981,3 items
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 100 m",DIFF,1.0,0.348,0.30025,
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 100 m",SUM,1.0,0.303,0.3032,3 items
+B in-order run,"legs along OSM way 353647453  (other), 10 m",stepFR,1.0,0.319,0.31335,3 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 100 m",SUM,2.0,1.122,0.3143,
+D distance along trail,value x 10 m equals the full length of one of the ten LU trails (5%),SUM,3.0,1.98,0.31515,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 10 m",DIFF,2.0,1.124,0.31525,
+B in-order run,"legs along OSM way 312312648  (other), 10 m",stepFR,1.0,0.321,0.31715,3 items
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 10 m",SDIF,3.0,2.04,0.31785,
+A value hits,"BioSki snowshoe post codes (19-26, 28-31, 59, 68)",DIFF,2.0,1.135,0.3182,"pool 14 numbers, covers 14% of 1-99"
+B in-order run,"legs along OSM way 272560601  (other), 100 m",DIFF,1.0,0.341,0.3247,3 items
+B in-order run,"legs along OSM way 312306464  (other), 100 m",DIFF,1.0,0.341,0.3247,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 100 m",DIFF,1.0,0.341,0.3247,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 100 m",DIFF,1.0,0.341,0.3247,3 items
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 10 m",stepFR,3.0,2.048,0.3261,
+B in-order run,"legs along OSM way 547167580  (campus), 10 m",stepEN,1.0,0.334,0.33035,3 items
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 10 m",stepEN,1.0,0.398,0.33445,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 10 m",stepEN,1.0,0.398,0.33445,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 10 m",SUM,1.0,0.398,0.34005,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 10 m",stepFR,1.0,0.408,0.34225,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 10 m",stepFR,1.0,0.408,0.34225,
+B in-order run,BioSki snowshoe post codes in number order,SUM,1.0,0.352,0.3476,14 items
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 100 m",SUM,1.0,0.411,0.3548,
+A value hits,BioSki ski trails: km x 10,DIFF,1.0,0.426,0.3563,"pool 7 numbers, covers 6% of 1-99"
+B in-order run,BioSki ski trails legend order: km x 10,DIFF,1.0,0.362,0.3563,8 items
+A value hits,"OSM campus/ski legs, km decimals 1-2",EN,7.0,6.115,0.3579,"pool 48 numbers, covers 47% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 10 m",EN,2.0,1.231,0.3587,
+A value hits,"BioSki ski: distance between neighbouring-number posts, 100 m (crude)",FR,4.0,3.105,0.3617,"pool 8 numbers, covers 7% of 1-99"
+A value hits,"BioSki ski: distance between neighbouring-number posts, 100 m (crude)",EN,4.0,3.1,0.3619,"pool 8 numbers, covers 7% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 10 m",DIFF,2.0,1.262,0.3677,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 10 m",DIFF,2.0,1.294,0.3683,
+B in-order run,"legs along OSM way 312306464  (other), 10 m",EN,1.0,0.385,0.37305,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 100 m",EN,1.0,0.373,0.37305,3 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 100 m",EN,1.0,0.373,0.37305,5 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 100 m",EN,1.0,0.373,0.37305,4 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 100 m",EN,1.0,0.439,0.37305,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 100 m",EN,1.0,0.439,0.37305,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 100 m",EN,1.0,0.439,0.37305,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 10 m",SUM,2.0,1.276,0.3733,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m",EN,5.0,4.443,0.37365,
+A value hits,"LU ten trails: 10 m, half rounds up",FR,1.0,0.449,0.37465,"pool 9 numbers, covers 8% of 1-99"
+B in-order run,LU ten trails in number order: 10 m half up,FR,1.0,0.38,0.37465,10 items
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 100 m",EN,1.0,0.445,0.3758,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 100 m",EN,1.0,0.445,0.3758,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 100 m",EN,1.0,0.445,0.3758,
+B in-order run,"legs along OSM way 415098347  (campus), 100 m",stepFR,1.0,0.377,0.3764,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 100 m",stepFR,1.0,0.377,0.3764,3 items
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 100 m",FR,1.0,0.445,0.37655,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 100 m",FR,1.0,0.445,0.37655,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 100 m",FR,1.0,0.445,0.37655,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 100 m",EN,1.0,0.445,0.3766,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 100 m",EN,1.0,0.445,0.3766,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 100 m",EN,1.0,0.445,0.3766,
+B in-order run,"legs along OSM way 312306464  (other), 10 m",FR,1.0,0.389,0.3774,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 100 m",FR,1.0,0.377,0.3774,3 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 100 m",FR,1.0,0.377,0.3774,5 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 100 m",FR,1.0,0.377,0.3774,4 items
+A value hits,"LU ten trails: 10 m, half rounds up",EN,1.0,0.451,0.37745,"pool 9 numbers, covers 8% of 1-99"
+B in-order run,LU ten trails in number order: 10 m half up,EN,1.0,0.381,0.37745,10 items
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 10 m",stepEN,1.0,0.459,0.38265,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 10 m",stepEN,1.0,0.459,0.38265,
+B in-order run,"legs along OSM way 353647453  (other), 100 m",stepFR,1.0,0.387,0.38355,3 items
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 100 m",DIFF,1.0,0.473,0.3954,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 100 m",DIFF,1.0,0.473,0.3954,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 100 m",DIFF,1.0,0.473,0.3954,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 100 m",stepEN,1.0,0.438,0.39835,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 10 m",DIFF,1.0,0.557,0.39955,
+B in-order run,"legs along OSM way 526088497  (campus), 10 m",EN,1.0,0.413,0.4068,3 items
+B in-order run,"legs along OSM way 312312648  (other), 100 m",EN,1.0,0.413,0.40695,3 items
+B in-order run,"legs along OSM way 312312648  (other), 100 m",FR,1.0,0.414,0.40965,3 items
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 100 m",FR,1.0,0.502,0.4103,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 100 m",EN,1.0,0.501,0.41055,
+A value hits,"BioSki all post codes, both maps, last two digits",EN,6.0,5.349,0.4114,"pool 33 numbers, covers 33% of 1-99"
+A value hits,"LU ten trails: 10 m, cut off",FR,1.0,0.511,0.41545,"pool 10 numbers, covers 9% of 1-99"
+B in-order run,LU ten trails in number order: 10 m cut off,FR,1.0,0.421,0.41545,10 items
+A value hits,"BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude)",EN,3.0,2.265,0.4155,"pool 7 numbers, covers 6% of 1-99"
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 10 m",stepEN,1.0,0.438,0.43025,4 items
+B in-order run,"legs along OSM way 415113649  (campus), 10 m",stepFR,1.0,0.436,0.43205,3 items
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 10 m",EN,1.0,0.551,0.4415,
+B in-order run,"legs along OSM way 312306464  (other), 10 m",DIFF,1.0,0.476,0.4429,3 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 100 m",DIFF,1.0,0.544,0.4429,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 100 m",DIFF,1.0,0.544,0.4429,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 100 m",DIFF,1.0,0.544,0.4429,
+B in-order run,"legs along OSM way 1452947762  (campus), 100 m",stepFR,1.0,0.448,0.4452,3 items
+A value hits,"LU everything printed (numbers, lengths /10 and /100, loops x10)",FR,5.0,4.557,0.4456,"pool 30 numbers, covers 19% of 1-99"
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 100 m",SUM,1.0,0.491,0.4481,
+B in-order run,"legs along OSM way 1452947762  (campus), 10 m",SUM,1.0,0.464,0.44825,3 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 100 m",stepEN,1.0,0.562,0.44885,
+A value hits,"City layer: university routes (Loach connector 1.291; Link to University 0.716, 0.528), 10 m and 100 m",stepFR,1.0,0.563,0.44895,"pool 6 numbers, covers 5% of 1-99"
+A value hits,"LU everything printed (numbers, lengths /10 and /100, loops x10)",EN,5.0,4.563,0.4494,"pool 30 numbers, covers 19% of 1-99"
+A value hits,LU ten trails: first two digits of the printed figure,FR,1.0,0.566,0.4495,"pool 10 numbers, covers 10% of 1-99"
+B in-order run,LU ten trails in number order: first two digits,FR,1.0,0.457,0.4495,10 items
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 10 m",EN,1.0,0.56,0.4495,
+B in-order run,"legs along OSM way 526088497  (campus), 100 m",SUM,1.0,0.461,0.46115,3 items
+B in-order run,BioSki snowshoe trails legend order: km x 10,DIFF,1.0,0.482,0.47025,6 items
+A value hits,BioSki snowshoe trails: km x 10,SUM,1.0,0.596,0.47395,"pool 6 numbers, covers 6% of 1-99"
+B in-order run,BioSki snowshoe trails legend order: km x 10,SUM,1.0,0.488,0.47395,6 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 10 m",stepEN,2.0,1.539,0.474,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 100 m",stepFR,1.0,0.614,0.4771,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 10 m",FR,3.0,2.494,0.47975,
+A value hits,"LU everything printed (numbers, lengths /10 and /100, loops x10)",SUM,3.0,2.448,0.4838,"pool 30 numbers, covers 19% of 1-99"
+A value hits,"BioSki all printed lengths x 10 and whole km, plus 6.5, 13, 360",EN,4.0,3.45,0.48425,"pool 24 numbers, covers 20% of 1-99"
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 10 m",DIFF,1.0,0.497,0.48525,7 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 100 m",stepEN,1.0,0.491,0.48705,3 items
+D distance along trail,value x 10 m equals the full length of one of the ten LU trails (5%),FR,2.0,1.558,0.49785,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 100 m",EN,1.0,0.572,0.4999,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 10 m",FR,2.0,1.543,0.50025,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 10 m",EN,2.0,1.545,0.50035,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 10 m",stepEN,1.0,0.655,0.50405,
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 10 m",stepFR,1.0,0.519,0.5053,7 items
+A value hits,"LU ten trails: 10 m, half rounds up",stepFR,1.0,0.685,0.5128,"pool 9 numbers, covers 8% of 1-99"
+B in-order run,LU ten trails in number order: 10 m half up,stepFR,1.0,0.526,0.5128,10 items
+A value hits,"LU ten trails: 100 m, half rounds up",SUM,1.0,0.65,0.5179,"pool 7 numbers, covers 7% of 1-99"
+B in-order run,LU ten trails in number order: 100 m,SUM,1.0,0.528,0.5179,10 items
+D distance along trail,value x 100 m equals the full length of one of the ten LU trails (5%),SUM,1.0,0.65,0.5179,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 10 m",DIFF,2.0,1.619,0.51955,
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 100 m",stepFR,1.0,0.528,0.5223,3 items
+A value hits,"BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude)",DIFF,3.0,2.599,0.52825,"pool 7 numbers, covers 6% of 1-99"
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 10 m",FR,1.0,0.679,0.53145,
+A value hits,"LU ten trails: 10 m, cut off",DIFF,1.0,0.711,0.53185,"pool 10 numbers, covers 9% of 1-99"
+B in-order run,LU ten trails in number order: 10 m cut off,DIFF,1.0,0.54,0.53185,10 items
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 10 m",FR,1.0,0.68,0.53445,
+B in-order run,"legs along OSM way 649715080  (campus), 10 m",stepFR,1.0,0.551,0.54905,3 items
+A value hits,"City layer: university routes (Loach connector 1.291; Link to University 0.716, 0.528), 10 m and 100 m",SUM,1.0,0.726,0.5503,"pool 6 numbers, covers 5% of 1-99"
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 10 m",SUM,1.0,0.592,0.5574,
+A value hits,"OSM campus/ski legs, 100 m",DIFF,5.0,4.744,0.5644,"pool 19 numbers, covers 18% of 1-99"
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 10 m",SUM,1.0,0.6,0.56675,
+B in-order run,"legs along OSM way 649715079  (campus), 10 m",stepFR,1.0,0.576,0.5707,3 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 100 m",stepEN,1.0,0.783,0.57655,
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 100 m",stepEN,1.0,0.583,0.57735,7 items
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 10 m",stepFR,1.0,0.819,0.57815,
+B in-order run,LU ten trails in number order: first two digits,DIFF,1.0,0.591,0.5795,10 items
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 3-4",FR,1.0,0.709,0.5817,
+B in-order run,BioSki snowshoe post codes in number order,EN,1.0,0.589,0.58265,14 items
+C nine sections,"string laid on LU trails 2-10, 100 m",FR,1.0,0.726,0.58895,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 100 m",FR,1.0,0.71,0.59395,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 100 m",DIFF,1.0,0.852,0.59525,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 10 m",EN,2.0,1.649,0.5972,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 10 m",EN,1.0,0.837,0.5976,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 10 m",FR,2.0,1.647,0.5979,
+A value hits,"BioSki ski post codes, last two digits (1-23, 50)",EN,5.0,4.84,0.6025,"pool 24 numbers, covers 24% of 1-99"
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 10 m",FR,1.0,0.864,0.60865,
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 100 m",stepFR,1.0,0.617,0.60945,7 items
+A value hits,"LU ten trails: 10 m, cut off",SUM,1.0,0.865,0.6114,"pool 10 numbers, covers 9% of 1-99"
+B in-order run,LU ten trails in number order: 10 m cut off,SUM,1.0,0.622,0.6114,10 items
+A value hits,"LU ten trails: 100 m, half rounds up",EN,3.0,2.731,0.6147,"pool 7 numbers, covers 7% of 1-99"
+D distance along trail,value x 100 m equals the full length of one of the ten LU trails (5%),EN,3.0,2.731,0.6147,
+B in-order run,"legs along OSM way 547167580  (campus), 10 m",DIFF,1.0,0.684,0.61905,3 items
+A value hits,OSM campus/ski tag numbers,EN,2.0,1.84,0.6211,"pool 7 numbers, covers 5% of 1-99"
+A value hits,"OSM campus/ski legs, 10 m",EN,6.0,5.894,0.6254,"pool 57 numbers, covers 43% of 1-99"
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 10 m",stepEN,1.0,0.899,0.62695,
+A value hits,"BioSki ski post codes, last two digits (1-23, 50)",stepEN,3.0,2.924,0.62885,"pool 24 numbers, covers 24% of 1-99"
+B in-order run,"legs along OSM way 649715080  (campus), 10 m",FR,1.0,0.632,0.6318,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 100 m",FR,1.0,0.666,0.6318,3 items
+B in-order run,"legs along OSM way 353647453  (other), 100 m",EN,1.0,0.656,0.63295,3 items
+A value hits,LU ten trails: first two digits of the printed figure,SUM,1.0,0.909,0.6332,"pool 10 numbers, covers 10% of 1-99"
+B in-order run,LU ten trails in number order: first two digits,SUM,1.0,0.644,0.6332,10 items
+B in-order run,"legs along OSM way 272560601  (other), 10 m",EN,1.0,0.634,0.6337,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 10 m",EN,1.0,0.634,0.63385,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 100 m",EN,1.0,0.672,0.63385,3 items
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 100 m",EN,1.0,0.89,0.6339,
+B in-order run,"legs along OSM way 272560601  (other), 10 m",FR,1.0,0.635,0.6352,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 10 m",EN,1.0,0.679,0.6407,3 items
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 10 m",stepEN,2.0,1.954,0.6439,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 10 m",stepFR,1.0,0.948,0.6482,
+B in-order run,"legs along OSM way 526088497  (campus), 100 m",FR,1.0,0.683,0.6534,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 10 m",FR,1.0,0.684,0.65415,3 items
+B in-order run,"legs along OSM way 353647453  (other), 10 m",EN,1.0,0.666,0.6553,3 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 10 m",FR,1.0,0.68,0.65795,4 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 10 m",EN,1.0,0.683,0.65805,4 items
+A value hits,"BioSki all printed lengths x 10 and whole km, plus 6.5, 13, 360",SUM,2.0,1.978,0.66375,"pool 24 numbers, covers 20% of 1-99"
+C nine sections,"string laid on LU trails 2-10, 100 m",DIFF,1.0,0.859,0.665,
+B in-order run,"BioSki ski: distances between neighbouring-number posts, 100 m (crude)",SUM,1.0,0.693,0.67145,23 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 10 m",stepEN,2.0,2.065,0.67345,
+B in-order run,"legs along OSM way 415098347  (campus), 10 m",DIFF,1.0,0.732,0.6843,3 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 100 m",EN,1.0,1.049,0.68855,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 10 m",EN,1.0,0.853,0.6928,
+A value hits,"City layer: university routes (Loach connector 1.291; Link to University 0.716, 0.528), 10 m and 100 m",FR,1.0,1.064,0.69515,"pool 6 numbers, covers 5% of 1-99"
+B in-order run,"BioSki snowshoe: distances between neighbouring-number posts, 100 m (crude)",SUM,1.0,0.723,0.7035,13 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 10 m",stepFR,2.0,2.187,0.7048,
+A value hits,"OSM campus/ski legs, 10 m",SUM,4.0,4.122,0.7067,"pool 57 numbers, covers 43% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 10 m",stepEN,1.0,1.136,0.70675,
+D distance along trail,value x 10 m equals the full length of one of the ten LU trails (5%),stepFR,2.0,2.232,0.70755,
+B in-order run,BioSki snowshoe post codes in number order,DIFF,1.0,0.73,0.71185,14 items
+A value hits,"LU ten trails: 100 m, half rounds up",DIFF,3.0,3.046,0.7125,"pool 7 numbers, covers 7% of 1-99"
+D distance along trail,value x 100 m equals the full length of one of the ten LU trails (5%),DIFF,3.0,3.046,0.7125,
+B in-order run,"legs along OSM way 415098347  (campus), 100 m",DIFF,1.0,0.82,0.71395,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 100 m",DIFF,1.0,0.786,0.71395,3 items
+A value hits,"BioSki snowshoe post codes (19-26, 28-31, 59, 68)",stepEN,1.0,1.2,0.73405,"pool 14 numbers, covers 14% of 1-99"
+B in-order run,BioSki snowshoe post codes in number order,stepEN,1.0,0.755,0.73405,14 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 10 m",DIFF,1.0,0.775,0.73565,4 items
+B in-order run,"legs along OSM way 415113649  (campus), 10 m",DIFF,1.0,0.805,0.73775,3 items
+A value hits,"OSM campus/ski way lengths, 10 m",EN,5.0,5.29,0.74155,"pool 55 numbers, covers 39% of 1-99"
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 10 m",FR,4.0,4.004,0.74445,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 100 m",DIFF,1.0,1.162,0.7462,
+A value hits,"BioSki snowshoe post codes (19-26, 28-31, 59, 68)",stepFR,1.0,1.244,0.7464,"pool 14 numbers, covers 14% of 1-99"
+B in-order run,BioSki snowshoe post codes in number order,stepFR,1.0,0.768,0.7464,14 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 10 m",stepEN,1.0,0.759,0.7496,5 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m",stepEN,2.0,2.23,0.75115,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 10 m",DIFF,2.0,2.393,0.7627,
+B in-order run,"legs along OSM way 1452947762  (campus), 100 m",DIFF,1.0,0.904,0.77345,3 items
+A value hits,"BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude)",FR,2.0,2.265,0.77455,"pool 7 numbers, covers 6% of 1-99"
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 10 m",stepFR,1.0,0.787,0.775,5 items
+A value hits,"BioSki snowshoe: distance between neighbouring-number posts, 100 m (crude)",stepEN,1.0,1.134,0.7911,"pool 7 numbers, covers 6% of 1-99"
+B in-order run,"BioSki snowshoe: distances between neighbouring-number posts, 100 m (crude)",stepEN,1.0,0.81,0.7911,13 items
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 10 m",stepEN,1.0,1.302,0.794,
+B in-order run,"legs along OSM way 649715079  (campus), 10 m",FR,1.0,0.848,0.7984,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 10 m",FR,1.0,0.848,0.80055,3 items
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 100 m",EN,1.0,0.886,0.8013,7 items
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 100 m",FR,1.0,0.889,0.8014,7 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 100 m",EN,1.0,0.854,0.8029,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 10 m",EN,1.0,0.853,0.80415,3 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 100 m",FR,1.0,0.857,0.8055,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 10 m",EN,1.0,0.856,0.80635,3 items
+B in-order run,"BioSki snowshoe: distances between neighbouring-number posts, 100 m (crude)",stepFR,1.0,0.836,0.81215,13 items
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 10 m",stepFR,1.0,1.395,0.81475,
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 100 m",DIFF,1.0,0.923,0.8174,3 items
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 10 m",stepFR,1.0,1.51,0.81805,
+A value hits,"BioSki ski: distance between neighbouring-number posts, 100 m (crude)",DIFF,3.0,3.349,0.8332,"pool 8 numbers, covers 7% of 1-99"
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 100 m",EN,1.0,1.507,0.8374,
+A value hits,"BioSki all post codes, both maps, last two digits",stepEN,3.0,3.668,0.83945,"pool 33 numbers, covers 33% of 1-99"
+D distance along trail,value x 10 m equals the full length of one of the ten LU trails (5%),EN,1.0,1.554,0.84435,
+A value hits,"OSM campus/ski legs, 100 m",SUM,3.0,2.937,0.8449,"pool 19 numbers, covers 18% of 1-99"
+A value hits,"OSM campus/ski legs, 100 m",stepEN,2.0,2.499,0.8449,"pool 19 numbers, covers 18% of 1-99"
+A value hits,"LU ten trails: 100 m, half rounds up",stepEN,1.0,1.277,0.87545,"pool 7 numbers, covers 7% of 1-99"
+B in-order run,LU ten trails in number order: 100 m,stepEN,1.0,0.891,0.87545,10 items
+D distance along trail,value x 100 m equals the full length of one of the ten LU trails (5%),stepEN,1.0,1.277,0.87545,
+B in-order run,"legs along OSM way 649715079  (campus), 10 m",DIFF,1.0,1.004,0.87795,3 items
+A value hits,OSM campus/ski tag numbers,DIFF,2.0,2.638,0.8824,"pool 7 numbers, covers 5% of 1-99"
+B in-order run,LU ten trails in number order: 100 m,stepFR,1.0,0.918,0.895,10 items
+D distance along trail,value x 10 m equals the full length of one of the ten LU trails (5%),DIFF,1.0,1.926,0.8999,
+A value hits,"OSM campus/ski way lengths, 10 m",stepEN,3.0,4.128,0.9034,"pool 55 numbers, covers 39% of 1-99"
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 100 m",DIFF,1.0,1.16,0.90435,7 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 10 m",EN,1.0,0.971,0.9092,5 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 10 m",FR,1.0,0.969,0.9099,5 items
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 10 m",DIFF,2.0,3.28,0.9198,
+A value hits,"BioSki ski: distance between neighbouring-number posts, 100 m (crude)",stepEN,1.0,1.397,0.9281,"pool 8 numbers, covers 7% of 1-99"
+B in-order run,"BioSki ski: distances between neighbouring-number posts, 100 m (crude)",stepEN,1.0,0.949,0.9281,23 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 10 m",DIFF,2.0,3.425,0.9301,
+D distance along trail,value x 10 m equals the full length of one of the ten LU trails (5%),stepEN,1.0,2.202,0.9301,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 10 m",DIFF,2.0,2.3,0.94005,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 10 m",DIFF,2.0,3.449,0.9438,
+A value hits,"LU everything printed (numbers, lengths /10 and /100, loops x10)",DIFF,3.0,4.339,0.9477,"pool 30 numbers, covers 19% of 1-99"
+A value hits,"OSM campus/ski legs, 10 m",stepEN,3.0,4.49,0.9509,"pool 57 numbers, covers 43% of 1-99"
+A value hits,LU ten numbered trails: number itself (1-10),stepEN,1.0,1.649,0.95295,"pool 10 numbers, covers 10% of 1-99"
+B in-order run,"BioSki snowshoe: distances between neighbouring-number posts, 100 m (crude)",EN,1.0,1.125,0.96065,13 items
+B in-order run,"BioSki snowshoe: distances between neighbouring-number posts, 100 m (crude)",FR,1.0,1.125,0.9652,13 items
+A value hits,"BioSki all printed lengths x 10 and whole km, plus 6.5, 13, 360",stepEN,1.0,2.427,0.9707,"pool 24 numbers, covers 20% of 1-99"
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 10 m",DIFF,1.0,1.126,0.9723,5 items
+A value hits,"LU everything printed (numbers, lengths /10 and /100, loops x10)",stepEN,1.0,2.406,0.9809,"pool 30 numbers, covers 19% of 1-99"
+B in-order run,LU ten trails in number order: 100 m,FR,1.0,1.147,0.9882,10 items
+A value hits,LU ten numbered trails: number itself (1-10),DIFF,2.0,3.643,0.9885,"pool 10 numbers, covers 10% of 1-99"
+B in-order run,LU ten trails in number order: 100 m,EN,1.0,1.146,0.989,10 items
+B in-order run,"BioSki ski post codes in number order, last two digits",stepEN,1.0,1.03,0.99355,24 items
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m",DIFF,2.0,4.177,0.99385,
+B in-order run,"BioSki ski post codes in number order, last two digits",stepFR,1.0,1.044,0.99455,24 items
+B in-order run,LU ten trails in number order: 100 m,DIFF,1.0,1.335,0.9956,10 items
+B in-order run,"BioSki ski: distances between neighbouring-number posts, 100 m (crude)",EN,1.0,1.271,0.9973,23 items
+B in-order run,"BioSki ski: distances between neighbouring-number posts, 100 m (crude)",DIFF,1.0,1.609,0.9992,23 items
+B in-order run,"BioSki ski post codes in number order, last two digits",DIFF,1.0,1.317,0.99985,24 items
+A value hits,LU ten numbered trails: number itself (1-10),EN,4.0,4.056,1.0,"pool 10 numbers, covers 10% of 1-99"
+A value hits,LU ten numbered trails: number itself (1-10),FR,4.0,4.053,1.0,"pool 10 numbers, covers 10% of 1-99"
+A value hits,"OSM campus/ski legs, 100 m",EN,4.0,4.497,1.0,"pool 19 numbers, covers 18% of 1-99"
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 10 m",FR,4.0,4.443,1.0,
+B in-order run,"BioSki ski post codes in number order, last two digits",EN,1.0,1.208,1.0,24 items
+B in-order run,"BioSki ski post codes in number order, last two digits",SUM,1.0,1.145,1.0,24 items
+A value hits,LU ten trails: length in m,EN,0.0,0.0,1.0,"pool 10 numbers, covers 0% of 1-99"
+A value hits,LU ten trails: length in m,FR,0.0,0.0,1.0,"pool 10 numbers, covers 0% of 1-99"
+A value hits,LU ten trails: length in m,SUM,0.0,0.09,1.0,"pool 10 numbers, covers 0% of 1-99"
+A value hits,LU ten trails: length in m,DIFF,0.0,0.0,1.0,"pool 10 numbers, covers 0% of 1-99"
+A value hits,LU ten trails: length in m,stepEN,0.0,0.0,1.0,"pool 10 numbers, covers 0% of 1-99"
+A value hits,LU ten trails: length in m,stepFR,0.0,0.0,1.0,"pool 10 numbers, covers 0% of 1-99"
+A value hits,"LU ten trails: 10 m, half rounds up",SUM,0.0,0.639,1.0,"pool 9 numbers, covers 8% of 1-99"
+A value hits,"LU ten trails: 10 m, half rounds up",DIFF,0.0,0.604,1.0,"pool 9 numbers, covers 8% of 1-99"
+A value hits,"LU ten trails: 10 m, half rounds up",stepEN,0.0,0.663,1.0,"pool 9 numbers, covers 8% of 1-99"
+A value hits,"LU ten trails: 10 m, cut off",EN,0.0,0.5,1.0,"pool 10 numbers, covers 9% of 1-99"
+A value hits,"LU ten trails: 10 m, cut off",stepEN,0.0,0.757,1.0,"pool 10 numbers, covers 9% of 1-99"
+A value hits,"LU ten trails: 10 m, cut off",stepFR,0.0,0.785,1.0,"pool 10 numbers, covers 9% of 1-99"
+A value hits,LU ten trails: first two digits of the printed figure,EN,0.0,0.557,1.0,"pool 10 numbers, covers 10% of 1-99"
+A value hits,LU ten trails: first two digits of the printed figure,stepEN,0.0,0.85,1.0,"pool 10 numbers, covers 10% of 1-99"
+A value hits,LU ten trails: first two digits of the printed figure,stepFR,0.0,0.879,1.0,"pool 10 numbers, covers 10% of 1-99"
+A value hits,LU ten trails: last two digits of the printed figure,EN,0.0,0.333,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,LU ten trails: last two digits of the printed figure,FR,0.0,0.336,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,LU ten trails: last two digits of the printed figure,SUM,0.0,0.373,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,LU ten trails: last two digits of the printed figure,stepEN,0.0,0.612,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,LU ten trails: last two digits of the printed figure,stepFR,0.0,0.617,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,LU five ski loops: km x 10,EN,0.0,0.569,1.0,"pool 3 numbers, covers 3% of 1-99"
+A value hits,LU five ski loops: km x 10,FR,0.0,0.568,1.0,"pool 3 numbers, covers 3% of 1-99"
+A value hits,LU five ski loops: km x 10,SUM,0.0,0.336,1.0,"pool 3 numbers, covers 3% of 1-99"
+A value hits,LU five ski loops: km x 10,DIFF,0.0,0.57,1.0,"pool 3 numbers, covers 3% of 1-99"
+A value hits,LU five ski loops: km x 10,stepEN,0.0,0.35,1.0,"pool 3 numbers, covers 3% of 1-99"
+A value hits,LU five ski loops: km x 10,stepFR,0.0,0.375,1.0,"pool 3 numbers, covers 3% of 1-99"
+A value hits,BioSki ski trails: km x 10,SUM,0.0,0.29,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,BioSki ski trails: km x 10,stepEN,0.0,0.485,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,BioSki ski trails: km x 10,stepFR,0.0,0.495,1.0,"pool 7 numbers, covers 6% of 1-99"
+A value hits,BioSki snowshoe trails: km x 10,EN,0.0,0.724,1.0,"pool 6 numbers, covers 6% of 1-99"
+A value hits,BioSki snowshoe trails: km x 10,FR,0.0,0.727,1.0,"pool 6 numbers, covers 6% of 1-99"
+A value hits,BioSki snowshoe trails: km x 10,stepEN,0.0,0.56,1.0,"pool 6 numbers, covers 6% of 1-99"
+A value hits,BioSki snowshoe trails: km x 10,stepFR,0.0,0.596,1.0,"pool 6 numbers, covers 6% of 1-99"
+A value hits,"BioSki ski post codes as printed (101-123, 150)",EN,0.0,0.0,1.0,"pool 24 numbers, covers 0% of 1-99"
+A value hits,"BioSki ski post codes as printed (101-123, 150)",FR,0.0,0.0,1.0,"pool 24 numbers, covers 0% of 1-99"
+A value hits,"BioSki ski post codes as printed (101-123, 150)",SUM,0.0,1.067,1.0,"pool 24 numbers, covers 0% of 1-99"
+A value hits,"BioSki ski post codes as printed (101-123, 150)",DIFF,0.0,0.0,1.0,"pool 24 numbers, covers 0% of 1-99"
+A value hits,"BioSki ski post codes as printed (101-123, 150)",stepEN,0.0,0.0,1.0,"pool 24 numbers, covers 0% of 1-99"
+A value hits,"BioSki ski post codes as printed (101-123, 150)",stepFR,0.0,0.0,1.0,"pool 24 numbers, covers 0% of 1-99"
+A value hits,OSM campus/ski tag numbers,SUM,0.0,0.355,1.0,"pool 7 numbers, covers 5% of 1-99"
+A value hits,OSM campus/ski tag numbers,stepEN,0.0,1.049,1.0,"pool 7 numbers, covers 5% of 1-99"
+A value hits,"City layer: university routes (Loach connector 1.291; Link to University 0.716, 0.528), 10 m and 100 m",EN,0.0,1.065,1.0,"pool 6 numbers, covers 5% of 1-99"
+A value hits,"City layer: university routes (Loach connector 1.291; Link to University 0.716, 0.528), 10 m and 100 m",DIFF,0.0,0.843,1.0,"pool 6 numbers, covers 5% of 1-99"
+A value hits,"City layer: university routes (Loach connector 1.291; Link to University 0.716, 0.528), 10 m and 100 m",stepEN,0.0,0.533,1.0,"pool 6 numbers, covers 5% of 1-99"
+B in-order run,LU ten trails in number order: 10 m half up,SUM,0.0,0.497,1.0,10 items
+B in-order run,LU ten trails in number order: 10 m half up,DIFF,0.0,0.479,1.0,10 items
+B in-order run,LU ten trails in number order: 10 m half up,stepEN,0.0,0.517,1.0,10 items
+B in-order run,LU ten trails in number order: 10 m cut off,EN,0.0,0.414,1.0,10 items
+B in-order run,LU ten trails in number order: 10 m cut off,stepEN,0.0,0.568,1.0,10 items
+B in-order run,LU ten trails in number order: 10 m cut off,stepFR,0.0,0.58,1.0,10 items
+B in-order run,LU ten trails in number order: first two digits,EN,0.0,0.451,1.0,10 items
+B in-order run,LU ten trails in number order: first two digits,stepEN,0.0,0.617,1.0,10 items
+B in-order run,LU ten trails in number order: first two digits,stepFR,0.0,0.63,1.0,10 items
+B in-order run,BioSki ski trails legend order: km x 10,SUM,0.0,0.26,1.0,8 items
+B in-order run,BioSki ski trails legend order: km x 10,stepEN,0.0,0.4,1.0,8 items
+B in-order run,BioSki ski trails legend order: km x 10,stepFR,0.0,0.413,1.0,8 items
+B in-order run,BioSki snowshoe trails legend order: km x 10,EN,0.0,0.549,1.0,6 items
+B in-order run,BioSki snowshoe trails legend order: km x 10,FR,0.0,0.544,1.0,6 items
+B in-order run,BioSki snowshoe trails legend order: km x 10,stepEN,0.0,0.456,1.0,6 items
+B in-order run,BioSki snowshoe trails legend order: km x 10,stepFR,0.0,0.477,1.0,6 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 10 m",EN,0.0,0.459,1.0,3 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 10 m",FR,0.0,0.456,1.0,3 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 10 m",SUM,0.0,0.203,1.0,3 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 10 m",DIFF,0.0,0.423,1.0,3 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 10 m",stepEN,0.0,0.287,1.0,3 items
+B in-order run,"legs along OSM way 234800265 Loach's Path (campus), 10 m",stepFR,0.0,0.298,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 10 m",SUM,0.0,0.109,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 10 m",stepEN,0.0,0.512,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 10 m",stepFR,0.0,0.526,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 100 m",EN,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 100 m",FR,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 100 m",SUM,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 100 m",stepEN,0.0,0.131,1.0,3 items
+B in-order run,"legs along OSM way 272560601  (other), 100 m",stepFR,0.0,0.133,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 10 m",SUM,0.0,0.074,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 10 m",stepEN,0.0,0.203,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 10 m",stepFR,0.0,0.214,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 100 m",EN,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 100 m",FR,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 100 m",SUM,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 100 m",stepEN,0.0,0.131,1.0,3 items
+B in-order run,"legs along OSM way 312306464  (other), 100 m",stepFR,0.0,0.133,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 10 m",EN,0.0,0.417,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 10 m",FR,0.0,0.411,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 10 m",SUM,0.0,0.03,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 10 m",DIFF,0.0,0.579,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 100 m",SUM,0.0,0.11,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 100 m",stepEN,0.0,0.374,1.0,3 items
+B in-order run,"legs along OSM way 312312648  (other), 100 m",stepFR,0.0,0.383,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 10 m",FR,0.0,0.663,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 10 m",SUM,0.0,0.41,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 10 m",DIFF,0.0,0.433,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 10 m",stepEN,0.0,0.297,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 100 m",FR,0.0,0.658,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 100 m",SUM,0.0,0.174,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 100 m",DIFF,0.0,0.732,1.0,3 items
+B in-order run,"legs along OSM way 353647453  (other), 100 m",stepEN,0.0,0.362,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 10 m",SUM,0.0,0.449,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 10 m",stepEN,0.0,0.412,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 10 m",stepFR,0.0,0.435,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 100 m",EN,0.0,0.39,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 100 m",FR,0.0,0.381,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 100 m",SUM,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 415098347  (campus), 100 m",stepEN,0.0,0.358,1.0,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 10 m",EN,0.0,0.416,1.0,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 10 m",FR,0.0,0.409,1.0,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 10 m",stepEN,0.0,0.415,1.0,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 100 m",SUM,0.0,0.073,1.0,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 100 m",stepEN,0.0,0.322,1.0,3 items
+B in-order run,"legs along OSM way 415113649  (campus), 100 m",stepFR,0.0,0.332,1.0,3 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 100 m",SUM,0.0,0.073,1.0,5 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 100 m",stepEN,0.0,0.322,1.0,5 items
+B in-order run,"legs along OSM way 456437992 Shed Loop (piste), 100 m",stepFR,0.0,0.332,1.0,5 items
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 10 m",EN,0.0,0.337,1.0,7 items
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 10 m",FR,0.0,0.339,1.0,7 items
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 10 m",SUM,0.0,0.653,1.0,7 items
+B in-order run,"legs along OSM way 456437994 Wall Loop (piste), 10 m",stepEN,0.0,0.495,1.0,7 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 10 m",stepFR,0.0,0.466,1.0,4 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 100 m",SUM,0.0,0.073,1.0,4 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 100 m",stepEN,0.0,0.322,1.0,4 items
+B in-order run,"legs along OSM way 456446945 Stadium Loop (piste), 100 m",stepFR,0.0,0.332,1.0,4 items
+B in-order run,"legs along OSM way 526088497  (campus), 10 m",FR,0.0,0.417,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 10 m",SUM,0.0,0.26,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 10 m",DIFF,0.0,0.314,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 10 m",stepEN,0.0,0.204,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 10 m",stepFR,0.0,0.206,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 100 m",EN,0.0,0.686,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 100 m",DIFF,0.0,0.735,1.0,3 items
+B in-order run,"legs along OSM way 526088497  (campus), 100 m",stepEN,0.0,0.409,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 10 m",FR,0.0,0.676,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 10 m",stepFR,0.0,0.357,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 100 m",EN,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 100 m",FR,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 100 m",SUM,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 100 m",stepEN,0.0,0.131,1.0,3 items
+B in-order run,"legs along OSM way 547167580  (campus), 100 m",stepFR,0.0,0.133,1.0,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 10 m",SUM,0.0,0.205,1.0,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 10 m",stepEN,0.0,0.546,1.0,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 100 m",EN,0.0,0.376,1.0,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 100 m",FR,0.0,0.371,1.0,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 100 m",SUM,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 649715079  (campus), 100 m",stepEN,0.0,0.357,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 10 m",SUM,0.0,0.073,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 10 m",stepEN,0.0,0.529,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 100 m",EN,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 100 m",FR,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 100 m",SUM,0.0,0.0,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 100 m",stepEN,0.0,0.131,1.0,3 items
+B in-order run,"legs along OSM way 649715080  (campus), 100 m",stepFR,0.0,0.133,1.0,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 10 m",EN,0.0,0.688,1.0,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 10 m",DIFF,0.0,0.363,1.0,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 10 m",stepEN,0.0,0.284,1.0,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 100 m",SUM,0.0,0.073,1.0,3 items
+B in-order run,"legs along OSM way 1452947762  (campus), 100 m",stepEN,0.0,0.421,1.0,3 items
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 1-2",EN,0.0,0.069,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 1-2",FR,0.0,0.056,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 1-2",SUM,0.0,0.043,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 1-2",DIFF,0.0,0.08,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 1-2",EN,0.0,0.054,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 1-2",FR,0.0,0.057,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 1-2",SUM,0.0,0.058,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 1-2",DIFF,0.0,0.008,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 3-4",EN,0.0,0.206,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 3-4",FR,0.0,0.307,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 3-4",DIFF,0.0,0.189,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 3-4",DIFF,0.0,0.874,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 4-5",EN,0.0,0.109,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 4-5",FR,0.0,0.11,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 4-5",SUM,0.0,0.079,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lat digit pair 4-5",DIFF,0.0,0.1,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 4-5",EN,0.0,0.112,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 4-5",SUM,0.0,0.054,1.0,
+C nine sections,"OSM way 353644308  (other), nine nodes, lon digit pair 4-5",DIFF,0.0,0.157,1.0,
+C nine sections,"string laid on LU trails 1-9, 10 m half up",EN,0.0,0.091,1.0,
+C nine sections,"string laid on LU trails 1-9, 10 m half up",FR,0.0,0.089,1.0,
+C nine sections,"string laid on LU trails 1-9, 10 m half up",SUM,0.0,0.049,1.0,
+C nine sections,"string laid on LU trails 1-9, 10 m half up",DIFF,0.0,0.15,1.0,
+C nine sections,"string laid on LU trails 2-10, 10 m half up",EN,0.0,0.088,1.0,
+C nine sections,"string laid on LU trails 2-10, 10 m half up",FR,0.0,0.089,1.0,
+C nine sections,"string laid on LU trails 2-10, 10 m half up",SUM,0.0,0.174,1.0,
+C nine sections,"string laid on LU trails 2-10, 10 m half up",DIFF,0.0,0.12,1.0,
+C nine sections,"string laid on LU trails 1-9, 100 m",EN,0.0,0.733,1.0,
+C nine sections,"string laid on LU trails 1-9, 100 m",FR,0.0,0.728,1.0,
+C nine sections,"string laid on LU trails 1-9, 100 m",SUM,0.0,0.221,1.0,
+C nine sections,"string laid on LU trails 2-10, 100 m",EN,0.0,0.726,1.0,
+C nine sections,"string laid on LU trails 2-10, 100 m",SUM,0.0,0.108,1.0,
+C nine sections,"string laid on LU trails 1-9, first two digits",EN,0.0,0.11,1.0,
+C nine sections,"string laid on LU trails 1-9, first two digits",FR,0.0,0.112,1.0,
+C nine sections,"string laid on LU trails 1-9, first two digits",SUM,0.0,0.045,1.0,
+C nine sections,"string laid on LU trails 2-10, first two digits",EN,0.0,0.11,1.0,
+C nine sections,"string laid on LU trails 2-10, first two digits",FR,0.0,0.11,1.0,
+C nine sections,"string laid on LU trails 2-10, first two digits",SUM,0.0,0.194,1.0,
+C nine sections,"string laid on LU trails 2-10, first two digits",DIFF,0.0,0.156,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 100 m",EN,0.0,0.502,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 100 m",SUM,0.0,0.527,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 100 m",stepEN,0.0,0.227,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 100 m",EN,0.0,0.28,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 100 m",FR,0.0,0.287,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 100 m",SUM,0.0,0.196,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 100 m",DIFF,0.0,0.234,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 100 m",SDIF,0.0,0.161,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 10 m",FR,0.0,0.551,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 10 m",SUM,0.0,0.694,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 10 m",DIFF,0.0,0.42,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, value x 10 m",stepFR,0.0,0.59,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 10 m",EN,0.0,0.343,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 10 m",FR,0.0,0.355,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 10 m",SUM,0.0,0.087,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from start, leg = value x 10 m",DIFF,0.0,0.597,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 100 m",FR,0.0,0.496,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 100 m",stepFR,0.0,0.315,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 100 m",EN,0.0,0.244,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 100 m",FR,0.0,0.249,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 100 m",SUM,0.0,0.155,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 100 m",DIFF,0.0,0.307,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 100 m",SDIF,0.0,0.22,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 10 m",FR,0.0,0.557,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 10 m",SUM,0.0,0.535,1.0,
+D distance along trail,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, value x 10 m",DIFF,0.0,0.721,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 10 m",EN,0.0,0.274,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 10 m",FR,0.0,0.268,1.0,
+E nine successive legs,"OSM way 234800265 Loach's Path (campus, 1096 m) from end, leg = value x 10 m",SUM,0.0,0.051,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 100 m",EN,0.0,0.053,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 100 m",FR,0.0,0.056,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 100 m",SUM,0.0,0.264,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 100 m",DIFF,0.0,0.097,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 100 m",stepEN,0.0,0.092,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 100 m",stepFR,0.0,0.105,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 100 m",EN,0.0,0.085,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 100 m",FR,0.0,0.081,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 100 m",SUM,0.0,0.109,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 100 m",DIFF,0.0,0.045,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 100 m",SDIF,0.0,0.047,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 10 m",SUM,0.0,0.191,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from start, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 10 m",FR,0.0,0.133,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 10 m",SUM,0.0,0.055,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from start, leg = value x 10 m",SDIF,0.0,0.029,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 100 m",EN,0.0,0.053,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 100 m",FR,0.0,0.056,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 100 m",SUM,0.0,0.264,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 100 m",DIFF,0.0,0.097,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 100 m",stepEN,0.0,0.092,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 100 m",stepFR,0.0,0.105,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 100 m",EN,0.0,0.085,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 100 m",FR,0.0,0.081,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 100 m",SUM,0.0,0.109,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 100 m",DIFF,0.0,0.045,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 100 m",SDIF,0.0,0.047,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 10 m",SUM,0.0,0.191,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 293974988 85 (other, 1212 m) from end, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 10 m",FR,0.0,0.133,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 10 m",SUM,0.0,0.055,1.0,
+E nine successive legs,"OSM way 293974988 85 (other, 1212 m) from end, leg = value x 10 m",SDIF,0.0,0.029,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 100 m",FR,0.0,0.443,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 100 m",stepFR,0.0,0.211,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 100 m",EN,0.0,0.15,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 100 m",FR,0.0,0.147,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 100 m",SUM,0.0,0.036,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 100 m",DIFF,0.0,0.25,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 100 m",SDIF,0.0,0.167,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 10 m",EN,0.0,0.275,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 10 m",FR,0.0,0.281,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from start, value x 10 m",DIFF,0.0,0.355,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 10 m",EN,0.0,0.068,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 10 m",FR,0.0,0.063,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from start, leg = value x 10 m",SUM,0.0,0.002,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 100 m",FR,0.0,0.443,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 100 m",stepFR,0.0,0.211,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 100 m",EN,0.0,0.15,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 100 m",FR,0.0,0.147,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 100 m",SUM,0.0,0.036,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 100 m",DIFF,0.0,0.25,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 100 m",SDIF,0.0,0.167,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 10 m",EN,0.0,0.275,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 10 m",FR,0.0,0.281,1.0,
+D distance along trail,"OSM way 353647852 T-Bar Track (other, 400 m) from end, value x 10 m",DIFF,0.0,0.355,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 10 m",EN,0.0,0.068,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 10 m",FR,0.0,0.063,1.0,
+E nine successive legs,"OSM way 353647852 T-Bar Track (other, 400 m) from end, leg = value x 10 m",SUM,0.0,0.002,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 100 m",EN,0.0,0.054,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 100 m",SUM,0.0,0.192,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 100 m",DIFF,0.0,0.1,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 100 m",stepEN,0.0,0.093,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 100 m",stepFR,0.0,0.101,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 100 m",EN,0.0,0.064,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 100 m",FR,0.0,0.06,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 100 m",SUM,0.0,0.102,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 100 m",DIFF,0.0,0.03,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 100 m",SDIF,0.0,0.045,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 10 m",SUM,0.0,0.145,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 10 m",EN,0.0,0.14,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 10 m",FR,0.0,0.129,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 10 m",SUM,0.0,0.064,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from start, leg = value x 10 m",SDIF,0.0,0.016,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 100 m",EN,0.0,0.054,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 100 m",SUM,0.0,0.192,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 100 m",DIFF,0.0,0.1,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 100 m",stepEN,0.0,0.093,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 100 m",stepFR,0.0,0.101,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 100 m",EN,0.0,0.064,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 100 m",FR,0.0,0.06,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 100 m",SUM,0.0,0.102,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 100 m",DIFF,0.0,0.03,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 100 m",SDIF,0.0,0.045,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 10 m",SUM,0.0,0.145,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 10 m",EN,0.0,0.14,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 10 m",FR,0.0,0.129,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 10 m",SUM,0.0,0.064,1.0,
+E nine successive legs,"OSM way 456437991 Gully Loop (piste, 1412 m) from end, leg = value x 10 m",SDIF,0.0,0.016,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m",EN,0.0,0.446,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m",FR,0.0,0.436,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m",DIFF,0.0,0.689,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from start, value x 100 m",stepEN,0.0,0.245,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 100 m",EN,0.0,0.11,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 100 m",FR,0.0,0.11,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 100 m",SUM,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 100 m",DIFF,0.0,0.36,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from start, leg = value x 100 m",SDIF,0.0,0.446,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 100 m",SUM,0.0,0.075,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 100 m",stepEN,0.0,0.212,1.0,
+D distance along trail,"OSM way 456437992 Shed Loop (piste, 357 m) from end, value x 100 m",stepFR,0.0,0.225,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 100 m",EN,0.0,0.133,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 100 m",SUM,0.0,0.024,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 10 m",EN,0.0,0.688,1.0,
+E nine successive legs,"OSM way 456437992 Shed Loop (piste, 357 m) from end, leg = value x 10 m",SUM,0.0,0.268,1.0,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 100 m",SUM,0.0,1.101,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 100 m",FR,0.0,0.583,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 100 m",SUM,0.0,0.465,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 100 m",DIFF,0.0,0.515,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 100 m",SDIF,0.0,0.371,1.0,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 10 m",SUM,0.0,1.548,1.0,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, value x 10 m",stepFR,0.0,1.123,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 10 m",SUM,0.0,0.695,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from start, leg = value x 10 m",SDIF,0.0,0.544,1.0,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 100 m",DIFF,0.0,1.401,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 100 m",EN,0.0,0.713,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 100 m",DIFF,0.0,0.71,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 100 m",SDIF,0.0,0.556,1.0,
+D distance along trail,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, value x 10 m",FR,0.0,1.22,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 10 m",EN,0.0,0.736,1.0,
+E nine successive legs,"OSM way 456437994 Wall Loop (piste, 1586 m) from end, leg = value x 10 m",SUM,0.0,0.557,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 100 m",SUM,0.0,0.038,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 100 m",DIFF,0.0,0.609,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 100 m",stepEN,0.0,0.229,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 100 m",stepFR,0.0,0.249,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 100 m",EN,0.0,0.125,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 100 m",FR,0.0,0.123,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 100 m",SUM,0.0,0.012,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 100 m",DIFF,0.0,0.249,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 100 m",SDIF,0.0,0.2,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 10 m",SUM,0.0,0.311,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, value x 10 m",stepFR,0.0,0.486,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 10 m",EN,0.0,0.091,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 10 m",FR,0.0,0.092,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 10 m",SUM,0.0,0.415,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 10 m",DIFF,0.0,0.149,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from start, leg = value x 10 m",SDIF,0.0,0.212,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 100 m",SUM,0.0,0.038,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 100 m",DIFF,0.0,0.609,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 100 m",stepEN,0.0,0.229,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 100 m",stepFR,0.0,0.249,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 100 m",EN,0.0,0.125,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 100 m",FR,0.0,0.123,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 100 m",SUM,0.0,0.012,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 100 m",DIFF,0.0,0.249,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 100 m",SDIF,0.0,0.2,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 10 m",SUM,0.0,0.311,1.0,
+D distance along trail,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, value x 10 m",stepFR,0.0,0.486,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 10 m",EN,0.0,0.091,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 10 m",FR,0.0,0.092,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 10 m",SUM,0.0,0.415,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 10 m",DIFF,0.0,0.149,1.0,
+E nine successive legs,"OSM way 456437995 Sprint Loop (piste, 181 m) from end, leg = value x 10 m",SDIF,0.0,0.212,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 100 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 100 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 100 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 100 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 100 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 100 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 100 m",EN,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 100 m",FR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 100 m",SUM,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 100 m",DIFF,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 100 m",SDIF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 10 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 10 m",EN,0.0,0.096,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 10 m",FR,0.0,0.1,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 10 m",SUM,0.0,0.074,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 10 m",DIFF,0.0,0.033,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from start, leg = value x 10 m",SDIF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 100 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 100 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 100 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 100 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 100 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 100 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 100 m",EN,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 100 m",FR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 100 m",SUM,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 100 m",DIFF,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 100 m",SDIF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 10 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 10 m",EN,0.0,0.096,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 10 m",FR,0.0,0.1,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 10 m",SUM,0.0,0.074,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 10 m",DIFF,0.0,0.033,1.0,
+E nine successive legs,"OSM way 456437996 Sophie's Loop (piste, 2751 m) from end, leg = value x 10 m",SDIF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 100 m",EN,0.0,0.056,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 100 m",SUM,0.0,0.123,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 100 m",DIFF,0.0,0.093,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 100 m",stepFR,0.0,0.101,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 100 m",EN,0.0,0.038,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 100 m",FR,0.0,0.04,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 100 m",SUM,0.0,0.095,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 100 m",DIFF,0.0,0.028,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 100 m",SDIF,0.0,0.043,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 10 m",SUM,0.0,0.102,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from start, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 10 m",EN,0.0,0.133,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 10 m",FR,0.0,0.131,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 10 m",SUM,0.0,0.059,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 10 m",DIFF,0.0,0.108,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from start, leg = value x 10 m",SDIF,0.0,0.01,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 100 m",EN,0.0,0.056,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 100 m",SUM,0.0,0.123,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 100 m",DIFF,0.0,0.093,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 100 m",stepFR,0.0,0.101,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 100 m",EN,0.0,0.038,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 100 m",FR,0.0,0.04,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 100 m",SUM,0.0,0.095,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 100 m",DIFF,0.0,0.028,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 100 m",SDIF,0.0,0.043,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 10 m",SUM,0.0,0.102,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456438000 The Extension (piste, 1583 m) from end, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 10 m",EN,0.0,0.133,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 10 m",FR,0.0,0.131,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 10 m",SUM,0.0,0.059,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 10 m",DIFF,0.0,0.108,1.0,
+E nine successive legs,"OSM way 456438000 The Extension (piste, 1583 m) from end, leg = value x 10 m",SDIF,0.0,0.01,1.0,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 100 m",FR,0.0,0.443,1.0,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, value x 100 m",stepFR,0.0,0.211,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 100 m",EN,0.0,0.15,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 100 m",FR,0.0,0.147,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 100 m",SUM,0.0,0.036,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 100 m",DIFF,0.0,0.373,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 100 m",SDIF,0.0,0.399,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 10 m",EN,0.0,0.689,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from start, leg = value x 10 m",SUM,0.0,0.093,1.0,
+D distance along trail,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, value x 100 m",FR,0.0,0.88,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 100 m",EN,0.0,0.26,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 100 m",FR,0.0,0.257,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 100 m",SUM,0.0,0.036,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 100 m",DIFF,0.0,0.487,1.0,
+E nine successive legs,"OSM way 456446945 Stadium Loop (piste, 409 m) from end, leg = value x 100 m",SDIF,0.0,0.381,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 100 m",SUM,0.0,0.038,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 100 m",DIFF,0.0,0.609,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 100 m",stepEN,0.0,0.229,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, value x 100 m",stepFR,0.0,0.249,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 100 m",EN,0.0,0.125,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 100 m",FR,0.0,0.123,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 100 m",SUM,0.0,0.012,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 100 m",DIFF,0.0,0.249,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 100 m",SDIF,0.0,0.2,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 10 m",EN,0.0,0.092,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 10 m",FR,0.0,0.095,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from start, leg = value x 10 m",SUM,0.0,0.615,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 100 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 100 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 100 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 100 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 100 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, value x 100 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 100 m",EN,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 100 m",FR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 100 m",SUM,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 100 m",DIFF,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 100 m",SDIF,0.0,0.0,1.0,
+E nine successive legs,"OSM way 456446946 Stadium Loop (piste, 252 m) from end, leg = value x 10 m",SUM,0.0,0.492,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 100 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 100 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 100 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 100 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 100 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 100 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 100 m",EN,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 100 m",FR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 100 m",SUM,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 100 m",DIFF,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 100 m",SDIF,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m",DIFF,0.0,0.418,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m",stepEN,0.0,0.436,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, value x 10 m",stepFR,0.0,0.454,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 10 m",EN,0.0,0.193,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 10 m",FR,0.0,0.187,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 10 m",SUM,0.0,0.223,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 10 m",DIFF,0.0,0.299,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from start, leg = value x 10 m",SDIF,0.0,0.212,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 100 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 100 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 100 m",SUM,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 100 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 100 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 100 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 100 m",EN,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 100 m",FR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 100 m",SUM,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 100 m",DIFF,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 100 m",SDIF,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 10 m",EN,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 10 m",FR,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 10 m",DIFF,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 10 m",stepEN,0.0,0.0,1.0,
+D distance along trail,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, value x 10 m",stepFR,0.0,0.0,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 10 m",EN,0.0,0.287,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 10 m",FR,0.0,0.282,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 10 m",SUM,0.0,0.102,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 10 m",DIFF,0.0,0.297,1.0,
+E nine successive legs,"OSM way 1025002103 Mochi's Path (other, 1339 m) from end, leg = value x 10 m",SDIF,0.0,0.064,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 100 m",EN,0.0,0.442,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 100 m",FR,0.0,0.442,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 100 m",DIFF,0.0,0.101,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 100 m",stepEN,0.0,0.1,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 100 m",EN,0.0,0.212,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 100 m",FR,0.0,0.21,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 100 m",DIFF,0.0,0.092,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 100 m",SDIF,0.0,0.062,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 10 m",EN,0.0,0.283,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 10 m",FR,0.0,0.28,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 10 m",SUM,0.0,0.279,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 10 m",DIFF,0.0,0.119,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 10 m",stepEN,0.0,0.285,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, value x 10 m",stepFR,0.0,0.228,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 10 m",EN,0.0,0.131,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 10 m",SUM,0.0,0.03,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from start, leg = value x 10 m",DIFF,0.0,0.197,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 100 m",EN,0.0,0.442,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 100 m",FR,0.0,0.442,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 100 m",DIFF,0.0,0.101,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 100 m",stepEN,0.0,0.1,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 100 m",EN,0.0,0.212,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 100 m",FR,0.0,0.21,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 100 m",DIFF,0.0,0.092,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 100 m",SDIF,0.0,0.062,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 10 m",EN,0.0,0.283,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 10 m",FR,0.0,0.28,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 10 m",SUM,0.0,0.279,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 10 m",DIFF,0.0,0.119,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 10 m",stepEN,0.0,0.285,1.0,
+D distance along trail,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, value x 10 m",stepFR,0.0,0.228,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 10 m",EN,0.0,0.131,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 10 m",SUM,0.0,0.03,1.0,
+E nine successive legs,"OSM way 1056684254 Ptarmigans Trail (other, 876 m) from end, leg = value x 10 m",DIFF,0.0,0.197,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 100 m",SUM,0.0,0.075,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 100 m",stepEN,0.0,0.212,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 100 m",stepFR,0.0,0.225,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m",EN,0.0,0.133,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 100 m",SUM,0.0,0.024,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 10 m",EN,0.0,0.284,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 10 m",FR,0.0,0.283,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 10 m",DIFF,0.0,0.409,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 10 m",stepEN,0.0,0.425,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, value x 10 m",stepFR,0.0,0.444,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 10 m",EN,0.0,0.06,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 10 m",FR,0.0,0.057,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 10 m",SUM,0.0,0.097,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 10 m",DIFF,0.0,0.176,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from start, leg = value x 10 m",SDIF,0.0,0.187,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 100 m",SUM,0.0,0.075,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 100 m",stepEN,0.0,0.212,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 100 m",stepFR,0.0,0.225,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m",EN,0.0,0.133,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 100 m",SUM,0.0,0.024,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 10 m",EN,0.0,0.284,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 10 m",FR,0.0,0.283,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 10 m",DIFF,0.0,0.409,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 10 m",stepEN,0.0,0.425,1.0,
+D distance along trail,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, value x 10 m",stepFR,0.0,0.444,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 10 m",EN,0.0,0.06,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 10 m",FR,0.0,0.057,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 10 m",SUM,0.0,0.097,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 10 m",DIFF,0.0,0.176,1.0,
+E nine successive legs,"OSM way 1177709941 Jim Gordon Boardwalk (other, 288 m) from end, leg = value x 10 m",SDIF,0.0,0.187,1.0,
+F coordinates,"digit windows 46.x N / 80.x W: lat from EN, lon from EN (reads in box 0)",EN/EN,0,0.236,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from EN, lon from EN (reads in box 0)",EN/EN,0,0.003,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from EN, lon from FR (reads in box 0)",EN/FR,0,0.291,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from EN, lon from FR (reads in box 1)",EN/FR,0,0.006,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from EN, lon from SUM (reads in box 0)",EN/SUM,0,0.39,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from EN, lon from SUM (reads in box 0)",EN/SUM,0,0.003,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from EN, lon from DIFF (reads in box 0)",EN/DIFF,0,0.164,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from EN, lon from DIFF (reads in box 0)",EN/DIFF,0,0.003,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from FR, lon from EN (reads in box 4)",FR/EN,0,0.344,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from FR, lon from EN (reads in box 0)",FR/EN,0,0.003,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from FR, lon from FR (reads in box 0)",FR/FR,0,0.293,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from FR, lon from FR (reads in box 0)",FR/FR,0,0.006,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from FR, lon from SUM (reads in box 14)",FR/SUM,0,0.411,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from FR, lon from SUM (reads in box 0)",FR/SUM,0,0.002,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from FR, lon from DIFF (reads in box 0)",FR/DIFF,0,0.145,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from FR, lon from DIFF (reads in box 0)",FR/DIFF,0,0.006,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from SUM, lon from EN (reads in box 6)",SUM/EN,0,0.27,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from SUM, lon from EN (reads in box 0)",SUM/EN,0,0.0,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from SUM, lon from FR (reads in box 0)",SUM/FR,0,0.273,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from SUM, lon from FR (reads in box 0)",SUM/FR,0,0.002,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from SUM, lon from SUM (reads in box 21)",SUM/SUM,0,0.238,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from SUM, lon from SUM (reads in box 0)",SUM/SUM,0,0.0,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from SUM, lon from DIFF (reads in box 0)",SUM/DIFF,0,0.085,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from SUM, lon from DIFF (reads in box 0)",SUM/DIFF,0,0.0,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from DIFF, lon from EN (reads in box 6)",DIFF/EN,0,0.307,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from DIFF, lon from EN (reads in box 0)",DIFF/EN,0,0.008,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from DIFF, lon from FR (reads in box 0)",DIFF/FR,0,0.326,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from DIFF, lon from FR (reads in box 0)",DIFF/FR,0,0.005,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from DIFF, lon from SUM (reads in box 21)",DIFF/SUM,0,0.334,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from DIFF, lon from SUM (reads in box 0)",DIFF/SUM,0,0.003,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"digit windows 46.x N / 80.x W: lat from DIFF, lon from DIFF (reads in box 0)",DIFF/DIFF,0,0.103,1.0,reads within 30 m of a campus or ski trail
+F coordinates,"groups as deg-min-sec or deg-decimal-min: lat from DIFF, lon from DIFF (reads in box 0)",DIFF/DIFF,0,0.005,1.0,reads within 30 m of a campus or ski trail
+G name reads,"LU ten numbered trails, EN names | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.177,1.0,read neetbtabrugnhp
+G name reads,"LU ten numbered trails, EN names | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.013,1.0,read neetbtabrugnhp
+G name reads,"LU ten numbered trails, EN names | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.174,1.0,read peltlgnoeltch_
+G name reads,"LU ten numbered trails, EN names | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.011,1.0,read peltlgnoeltch_
+G name reads,"LU ten numbered trails, EN names | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read hbbhbbbbthtubb
+G name reads,"LU ten numbered trails, EN names | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read hbbhbbbbthtubb
+G name reads,"LU ten numbered trails, EN names | EN value = nth letter of the list | word of 5+",EN value = nth letter of the list,0,0.103,1.0,read oosuloefh
+G name reads,"LU ten numbered trails, EN names | EN value = nth letter of the list | starts the/le/la",EN value = nth letter of the list,0,0.0,1.0,read oosuloefh
+G name reads,"LU ten numbered trails, EN names | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read hb__b__u_
+G name reads,"LU ten numbered trails, EN names | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read hb__b__u_
+G name reads,"LU ten numbered trails, EN names | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read bbttghbgububtb
+G name reads,"LU ten numbered trails, EN names | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read bbttghbgububtb
+G name reads,"LU ten numbered trails, EN names | FR value = nth letter of the list | word of 5+",FR value = nth letter of the list,0,0.091,1.0,read loabuikol
+G name reads,"LU ten numbered trails, EN names | FR value = nth letter of the list | starts the/le/la",FR value = nth letter of the list,0,0.0,1.0,read loabuikol
+G name reads,"LU ten numbered trails, EN names | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read bb__b___b
+G name reads,"LU ten numbered trails, EN names | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read bb__b___b
+G name reads,"LU ten numbered trails, EN names | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read tugbutbgbbttbbtbb
+G name reads,"LU ten numbered trails, EN names | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read tugbutbgbbttbbtbb
+G name reads,"LU ten numbered trails, EN names | SUM value = nth letter of the list | word of 5+",SUM value = nth letter of the list,0,0.132,1.0,read sfoueioeo
+G name reads,"LU ten numbered trails, EN names | SUM value = nth letter of the list | starts the/le/la",SUM value = nth letter of the list,0,0.017,1.0,read sfoueioeo
+G name reads,"LU ten numbered trails, EN names | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read tu__b____
+G name reads,"LU ten numbered trails, EN names | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read tu__b____
+G name reads,"LU ten numbered trails, EN names | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read bbgtbguggutbggb
+G name reads,"LU ten numbered trails, EN names | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read bbgtbguggutbggb
+G name reads,"LU ten numbered trails, EN names | DIFF value = nth letter of the list | word of 5+",DIFF value = nth letter of the list,0,0.053,1.0,read l_alfttle
+G name reads,"LU ten numbered trails, EN names | DIFF value = nth letter of the list | starts the/le/la",DIFF value = nth letter of the list,0,0.0,1.0,read l_alfttle
+G name reads,"LU ten numbered trails, EN names | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read b___u____
+G name reads,"LU ten numbered trails, EN names | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read b___u____
+G name reads,"LU ten numbered trails, FR names | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.436,1.0,read noidcedpteretn
+G name reads,"LU ten numbered trails, FR names | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.005,1.0,read noidcedpteretn
+G name reads,"LU ten numbered trails, FR names | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.404,1.0,read norenrneidenea
+G name reads,"LU ten numbered trails, FR names | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.006,1.0,read norenrneidenea
+G name reads,"LU ten numbered trails, FR names | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read spsscscpsslsps
+G name reads,"LU ten numbered trails, FR names | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read spsscscpsslsps
+G name reads,"LU ten numbered trails, FR names | EN value = nth letter of the list | word of 5+",EN value = nth letter of the list,0,0.159,1.0,read eeepniito
+G name reads,"LU ten numbered trails, FR names | EN value = nth letter of the list | starts the/le/la",EN value = nth letter of the list,0,0.0,1.0,read eeepniito
+G name reads,"LU ten numbered trails, FR names | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read sp__c__s_
+G name reads,"LU ten numbered trails, FR names | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read sp__c__s_
+G name reads,"LU ten numbered trails, FR names | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read cpssssssspspsc
+G name reads,"LU ten numbered trails, FR names | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read cpssssssspspsc
+G name reads,"LU ten numbered trails, FR names | FR value = nth letter of the list | word of 5+",FR value = nth letter of the list,0,0.145,1.0,read neenraoin
+G name reads,"LU ten numbered trails, FR names | FR value = nth letter of the list | starts the/le/la",FR value = nth letter of the list,0,0.0,1.0,read neenraoin
+G name reads,"LU ten numbered trails, FR names | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read cp__s___c
+G name reads,"LU ten numbered trails, FR names | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read cp__s___c
+G name reads,"LU ten numbered trails, FR names | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read lsscsscsscllcplpc
+G name reads,"LU ten numbered trails, FR names | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read lsscsscsscllcplpc
+G name reads,"LU ten numbered trails, FR names | SUM value = nth letter of the list | word of 5+",SUM value = nth letter of the list,0,0.158,1.0,read uteltadep
+G name reads,"LU ten numbered trails, FR names | SUM value = nth letter of the list | starts the/le/la",SUM value = nth letter of the list,0,0.0,1.0,read uteltadep
+G name reads,"LU ten numbered trails, FR names | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read ls__s____
+G name reads,"LU ten numbered trails, FR names | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read ls__s____
+G name reads,"LU ten numbered trails, FR names | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read cssspsssssspsss
+G name reads,"LU ten numbered trails, FR names | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read cssspsssssspsss
+G name reads,"LU ten numbered trails, FR names | DIFF value = nth letter of the list | word of 5+",DIFF value = nth letter of the list,0,0.133,1.0,read n_eltemld
+G name reads,"LU ten numbered trails, FR names | DIFF value = nth letter of the list | starts the/le/la",DIFF value = nth letter of the list,0,0.0,1.0,read n_eltemld
+G name reads,"LU ten numbered trails, FR names | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read c___s____
+G name reads,"LU ten numbered trails, FR names | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read c___s____
+G name reads,"LU ten trails, EN name + printed length | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.177,1.0,read neetbtabrugnhp
+G name reads,"LU ten trails, EN name + printed length | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.013,1.0,read neetbtabrugnhp
+G name reads,"LU ten trails, EN name + printed length | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.174,1.0,read peltlgnoeltch1
+G name reads,"LU ten trails, EN name + printed length | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.011,1.0,read peltlgnoeltch1
+G name reads,"LU ten trails, EN name + printed length | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read hbbhbbbbthtubb
+G name reads,"LU ten trails, EN name + printed length | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read hbbhbbbbthtubb
+G name reads,"LU ten trails, EN name + printed length | EN value = nth letter of the list | word of 5+",EN value = nth letter of the list,0,0.044,1.0,read oorclolfe
+G name reads,"LU ten trails, EN name + printed length | EN value = nth letter of the list | starts the/le/la",EN value = nth letter of the list,0,0.0,1.0,read oorclolfe
+G name reads,"LU ten trails, EN name + printed length | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read hb__b__u_
+G name reads,"LU ten trails, EN name + printed length | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read hb__b__u_
+G name reads,"LU ten trails, EN name + printed length | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read bbttghbgububtb
+G name reads,"LU ten trails, EN name + printed length | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read bbttghbgububtb
+G name reads,"LU ten trails, EN name + printed length | FR value = nth letter of the list | word of 5+",FR value = nth letter of the list,0,0.04,1.0,read los4uilol
+G name reads,"LU ten trails, EN name + printed length | FR value = nth letter of the list | starts the/le/la",FR value = nth letter of the list,0,0.0,1.0,read los4uilol
+G name reads,"LU ten trails, EN name + printed length | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read bb__b___b
+G name reads,"LU ten trails, EN name + printed length | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read bb__b___b
+G name reads,"LU ten trails, EN name + printed length | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read tugbutbgbbttbbtbb
+G name reads,"LU ten trails, EN name + printed length | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read tugbutbgbbttbbtbb
+G name reads,"LU ten trails, EN name + printed length | SUM value = nth letter of the list | word of 5+",SUM value = nth letter of the list,0,0.082,1.0,read sftiepruh
+G name reads,"LU ten trails, EN name + printed length | SUM value = nth letter of the list | starts the/le/la",SUM value = nth letter of the list,0,0.014,1.0,read sftiepruh
+G name reads,"LU ten trails, EN name + printed length | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read tu__b____
+G name reads,"LU ten trails, EN name + printed length | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read tu__b____
+G name reads,"LU ten trails, EN name + printed length | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read bbgtbguggutbggb
+G name reads,"LU ten trails, EN name + printed length | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read bbgtbguggutbggb
+G name reads,"LU ten trails, EN name + printed length | DIFF value = nth letter of the list | word of 5+",DIFF value = nth letter of the list,0,0.034,1.0,read l_5aft5a1
+G name reads,"LU ten trails, EN name + printed length | DIFF value = nth letter of the list | starts the/le/la",DIFF value = nth letter of the list,0,0.0,1.0,read l_5aft5a1
+G name reads,"LU ten trails, EN name + printed length | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read b___u____
+G name reads,"LU ten trails, EN name + printed length | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read b___u____
+G name reads,"BioSki ski trails, legend order | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.07,1.0,read uwnstpotto_eo_
+G name reads,"BioSki ski trails, legend order | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.001,1.0,read uwnstpotto_eo_
+G name reads,"BioSki ski trails, legend order | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.078,1.0,read pwvnrrvuiirplt
+G name reads,"BioSki ski trails, legend order | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.002,1.0,read pwvnrrvuiirplt
+G name reads,"BioSki ski trails, legend order | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read ftsftsttff_rt_
+G name reads,"BioSki ski trails, legend order | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read ftsftsttff_rt_
+G name reads,"BioSki ski trails, legend order | EN value = nth letter of the list | word of 5+",EN value = nth letter of the list,0,0.11,1.0,read tuirrrsti
+G name reads,"BioSki ski trails, legend order | EN value = nth letter of the list | starts the/le/la",EN value = nth letter of the list,0,0.0,1.0,read tuirrrsti
+G name reads,"BioSki ski trails, legend order | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read ft__t__r_
+G name reads,"BioSki ski trails, legend order | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read ft__t__r_
+G name reads,"BioSki ski trails, legend order | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read ttftkfskrtrtft
+G name reads,"BioSki ski trails, legend order | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read ttftkfskrtrtft
+G name reads,"BioSki ski trails, legend order | FR value = nth letter of the list | word of 5+",FR value = nth letter of the list,0,0.096,1.0,read ruoirphrr
+G name reads,"BioSki ski trails, legend order | FR value = nth letter of the list | starts the/le/la",FR value = nth letter of the list,0,0.0,1.0,read ruoirphrr
+G name reads,"BioSki ski trails, legend order | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read tt__s___t
+G name reads,"BioSki ski trails, legend order | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read tt__s___t
+G name reads,"BioSki ski trails, legend order | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read _rktrftk_t__tt_tt
+G name reads,"BioSki ski trails, legend order | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read _rktrftk_t__tt_tt
+G name reads,"BioSki ski trails, legend order | SUM value = nth letter of the list | word of 5+",SUM value = nth letter of the list,0,0.006,1.0,read it_fld_ot
+G name reads,"BioSki ski trails, legend order | SUM value = nth letter of the list | starts the/le/la",SUM value = nth letter of the list,0,0.01,1.0,read it_fld_ot
+G name reads,"BioSki ski trails, legend order | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read _r_______
+G name reads,"BioSki ski trails, legend order | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read _r_______
+G name reads,"BioSki ski trails, legend order | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read t_kttkrkkrftkks
+G name reads,"BioSki ski trails, legend order | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read t_kttkrkkrftkks
+G name reads,"BioSki ski trails, legend order | DIFF value = nth letter of the list | word of 5+",DIFF value = nth letter of the list,0,0.06,1.0,read r_tvttrvn
+G name reads,"BioSki ski trails, legend order | DIFF value = nth letter of the list | starts the/le/la",DIFF value = nth letter of the list,0,0.0,1.0,read r_tvttrvn
+G name reads,"BioSki ski trails, legend order | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read t___r____
+G name reads,"BioSki ski trails, legend order | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read t___r____
+G name reads,"BioSki snowshoe trails, legend order | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.033,1.0,read re_dp_abce_te_
+G name reads,"BioSki snowshoe trails, legend order | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.004,1.0,read re_dp_abce_te_
+G name reads,"BioSki snowshoe trails, legend order | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.028,1.0,read lea_ui_omrsvet
+G name reads,"BioSki snowshoe trails, legend order | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read pb_pp_pbpp_mb_
+G name reads,"BioSki snowshoe trails, legend order | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read pb_pp_pbpp_mb_
+G name reads,"BioSki snowshoe trails, legend order | EN value = nth letter of the list | word of 5+",EN value = nth letter of the list,0,0.097,1.0,read rokaunlnv
+G name reads,"BioSki snowshoe trails, legend order | EN value = nth letter of the list | starts the/le/la",EN value = nth letter of the list,0,0.0,1.0,read rokaunlnv
+G name reads,"BioSki snowshoe trails, legend order | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read pb__p__m_
+G name reads,"BioSki snowshoe trails, legend order | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read pb__p__m_
+G name reads,"BioSki snowshoe trails, legend order | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read pbp_mp_mmbmbpp
+G name reads,"BioSki snowshoe trails, legend order | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read pbp_mp_mmbmbpp
+G name reads,"BioSki snowshoe trails, legend order | FR value = nth letter of the list | word of 5+",FR value = nth letter of the list,0,0.114,1.0,read uotlaaonu
+G name reads,"BioSki snowshoe trails, legend order | FR value = nth letter of the list | starts the/le/la",FR value = nth letter of the list,0,0.0,1.0,read uotlaaonu
+G name reads,"BioSki snowshoe trails, legend order | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read pb______p
+G name reads,"BioSki snowshoe trails, legend order | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read pb______p
+G name reads,"BioSki snowshoe trails, legend order | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read _mmpmppm_p__pb_bp
+G name reads,"BioSki snowshoe trails, legend order | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read _mmpmppm_p__pb_bp
+G name reads,"BioSki snowshoe trails, legend order | SUM value = nth letter of the list | word of 5+",SUM value = nth letter of the list,0,0.009,1.0,read sn_seerop
+G name reads,"BioSki snowshoe trails, legend order | SUM value = nth letter of the list | starts the/le/la",SUM value = nth letter of the list,0,0.009,1.0,read sn_seerop
+G name reads,"BioSki snowshoe trails, legend order | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read _m_______
+G name reads,"BioSki snowshoe trails, legend order | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read _m_______
+G name reads,"BioSki snowshoe trails, legend order | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read p_m_bmmmmmpbmm_
+G name reads,"BioSki snowshoe trails, legend order | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read p_m_bmmmmmpbmm_
+G name reads,"BioSki snowshoe trails, legend order | DIFF value = nth letter of the list | word of 5+",DIFF value = nth letter of the list,0,0.081,1.0,read u_eenymeb
+G name reads,"BioSki snowshoe trails, legend order | DIFF value = nth letter of the list | starts the/le/la",DIFF value = nth letter of the list,0,0.0,1.0,read u_eenymeb
+G name reads,"BioSki snowshoe trails, legend order | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read p___m____
+G name reads,"BioSki snowshoe trails, legend order | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read p___m____
+G name reads,"LU five ski loops EN | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.003,1.0,read _h__w_osi__hl_
+G name reads,"LU five ski loops EN | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.007,1.0,read _h__w_osi__hl_
+G name reads,"LU five ski loops EN | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.004,1.0,read ohl_l__uxosdo_
+G name reads,"LU five ski loops EN | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.009,1.0,read ohl_l__uxosdo_
+G name reads,"LU five ski loops EN | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read _s__w_wss__ts_
+G name reads,"LU five ski loops EN | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read _s__w_wss__ts_
+G name reads,LU five ski loops EN | EN value = nth letter of the list | word of 5+,EN value = nth letter of the list,0,0.003,1.0,read lu_nlp_ll
+G name reads,LU five ski loops EN | EN value = nth letter of the list | starts the/le/la,EN value = nth letter of the list,0,0.0,1.0,read lu_nlp_ll
+G name reads,"LU five ski loops EN | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read _s__w__t_
+G name reads,"LU five ski loops EN | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read _s__w__t_
+G name reads,"LU five ski loops EN | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read wss_g__gtstssw
+G name reads,"LU five ski loops EN | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read wss_g__gtstssw
+G name reads,LU five ski loops EN | FR value = nth letter of the list | word of 5+,FR value = nth letter of the list,0,0.005,1.0,read lu_oolopl
+G name reads,LU five ski loops EN | FR value = nth letter of the list | starts the/le/la,FR value = nth letter of the list,0,0.0,1.0,read lu_oolopl
+G name reads,"LU five ski loops EN | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read ws______w
+G name reads,"LU five ski loops EN | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read ws______w
+G name reads,"LU five ski loops EN | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read _tgwtswg_w__ws_sw
+G name reads,"LU five ski loops EN | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read _tgwtswg_w__ws_sw
+G name reads,LU five ski loops EN | SUM value = nth letter of the list | word of 5+,SUM value = nth letter of the list,0,0.0,1.0,read pl__so_eo
+G name reads,LU five ski loops EN | SUM value = nth letter of the list | starts the/le/la,SUM value = nth letter of the list,0,0.017,1.0,read pl__so_eo
+G name reads,"LU five ski loops EN | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read _t_______
+G name reads,"LU five ski loops EN | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read _t_______
+G name reads,"LU five ski loops EN | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read w_g_sgtggtssgg_
+G name reads,"LU five ski loops EN | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read w_g_sgtggtssgg_
+G name reads,LU five ski loops EN | DIFF value = nth letter of the list | word of 5+,DIFF value = nth letter of the list,0,0.012,1.0,read l_wllholp
+G name reads,LU five ski loops EN | DIFF value = nth letter of the list | starts the/le/la,DIFF value = nth letter of the list,0,0.0,1.0,read l_wllholp
+G name reads,"LU five ski loops EN | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read w___t____
+G name reads,"LU five ski loops EN | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read w___t____
+G name reads,"LU five ski loops FR | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.004,1.0,read _o__b_dbc__el_
+G name reads,"LU five ski loops FR | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.005,1.0,read _o__b_dbc__el_
+G name reads,"LU five ski loops FR | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.003,1.0,read eod_u__oeeocou
+G name reads,"LU five ski loops FR | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.006,1.0,read eod_u__oeeocou
+G name reads,"LU five ski loops FR | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read _b__b_bbb__lb_
+G name reads,"LU five ski loops FR | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read _b__b_bbb__lb_
+G name reads,LU five ski loops FR | EN value = nth letter of the list | word of 5+,EN value = nth letter of the list,0,0.007,1.0,read eo_ruo_cc
+G name reads,LU five ski loops FR | EN value = nth letter of the list | starts the/le/la,EN value = nth letter of the list,0,0.024,1.0,read eo_ruo_cc
+G name reads,"LU five ski loops FR | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read _b__b__l_
+G name reads,"LU five ski loops FR | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read _b__b__l_
+G name reads,"LU five ski loops FR | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read bbb_b__blblbbb
+G name reads,"LU five ski loops FR | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read bbb_b__blblbbb
+G name reads,LU five ski loops FR | FR value = nth letter of the list | word of 5+,FR value = nth letter of the list,0,0.013,1.0,read uoflgunou
+G name reads,LU five ski loops FR | FR value = nth letter of the list | starts the/le/la,FR value = nth letter of the list,0,0.02,1.0,read uoflgunou
+G name reads,"LU five ski loops FR | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read bb______b
+G name reads,"LU five ski loops FR | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read bb______b
+G name reads,"LU five ski loops FR | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read _lbblbbb_b__bb_bb
+G name reads,"LU five ski loops FR | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read _lbblbbb_b__bb_bb
+G name reads,LU five ski loops FR | SUM value = nth letter of the list | word of 5+,SUM value = nth letter of the list,0,0.0,1.0,read lc_ele_ua
+G name reads,LU five ski loops FR | SUM value = nth letter of the list | starts the/le/la,SUM value = nth letter of the list,0,0.022,1.0,read lc_ele_ua
+G name reads,"LU five ski loops FR | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read _l_______
+G name reads,"LU five ski loops FR | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read _l_______
+G name reads,"LU five ski loops FR | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read b_b_bblbblbbbb_
+G name reads,"LU five ski loops FR | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read b_b_bblbblbbbb_
+G name reads,LU five ski loops FR | DIFF value = nth letter of the list | word of 5+,DIFF value = nth letter of the list,0,0.024,1.0,read u_dacyiae
+G name reads,LU five ski loops FR | DIFF value = nth letter of the list | starts the/le/la,DIFF value = nth letter of the list,0,0.007,1.0,read u_dacyiae
+G name reads,"LU five ski loops FR | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read b___l____
+G name reads,"LU five ski loops FR | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read b___l____
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | D1 EN digit=item, FR digit=letter | word of 5+","D1 EN digit=item, FR digit=letter",0,0.007,1.0,read l_ancro_uuu___
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | D1 EN digit=item, FR digit=letter | starts the/le/la","D1 EN digit=item, FR digit=letter",0,0.0,1.0,read l_ancro_uuu___
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | D2 FR digit=item, EN digit=letter | word of 5+","D2 FR digit=item, EN digit=letter",0,0.007,1.0,read r_tr_ur_____ms
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | D2 FR digit=item, EN digit=letter | starts the/le/la","D2 FR digit=item, EN digit=letter",0,0.0,1.0,read r_tr_ur_____ms
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | EN digit = item, take initial | word of 5+","EN digit = item, take initial",0,0.0,1.0,read g_tgctc_kgk___
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | EN digit = item, take initial | starts the/le/la","EN digit = item, take initial",0,0.0,1.0,read g_tgctc_kgk___
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | EN value = nth letter of the list | word of 5+,EN value = nth letter of the list,0,0.107,1.0,read rranoyisn
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | EN value = nth letter of the list | starts the/le/la,EN value = nth letter of the list,0,0.0,1.0,read rranoyisn
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | EN value = nth item, take initial | word of 5+","EN value = nth item, take initial",0,0.0,1.0,read g___c____
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | EN value = nth item, take initial | starts the/le/la","EN value = nth item, take initial",0,0.0,1.0,read g___c____
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | FR digit = item, take initial | word of 5+","FR digit = item, take initial",0,0.0,1.0,read c_kk_gt_____kc
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | FR digit = item, take initial | starts the/le/la","FR digit = item, take initial",0,0.0,1.0,read c_kk_gt_____kc
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | FR value = nth letter of the list | word of 5+,FR value = nth letter of the list,0,0.095,1.0,read ortcoulyo
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | FR value = nth letter of the list | starts the/le/la,FR value = nth letter of the list,0,0.0,1.0,read ortcoulyo
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | FR value = nth item, take initial | word of 5+","FR value = nth item, take initial",0,0.0,1.0,read c___tp__c
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | FR value = nth item, take initial | starts the/le/la","FR value = nth item, take initial",0,0.0,1.0,read c___tp__c
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | SUM digit = item, take initial | word of 5+","SUM digit = item, take initial",0,0.0,1.0,read k__c_kc__ckkc_k_c
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | SUM digit = item, take initial | starts the/le/la","SUM digit = item, take initial",0,0.0,1.0,read k__c_kc__ckkc_k_c
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | SUM value = nth letter of the list | word of 5+,SUM value = nth letter of the list,0,0.078,1.0,read dsimsrrcl
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | SUM value = nth letter of the list | starts the/le/la,SUM value = nth letter of the list,0,0.0,1.0,read dsimsrrcl
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | SUM value = nth item, take initial | word of 5+","SUM value = nth item, take initial",0,0.0,1.0,read k_______c
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | SUM value = nth item, take initial | starts the/le/la","SUM value = nth item, take initial",0,0.0,1.0,read k_______c
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | DIFF digit = item, take initial | word of 5+","DIFF digit = item, take initial",0,0.0,1.0,read c__k______k___t
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | DIFF digit = item, take initial | starts the/le/la","DIFF digit = item, take initial",0,0.0,1.0,read c__k______k___t
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | DIFF value = nth letter of the list | word of 5+,DIFF value = nth letter of the list,0,0.072,1.0,read o_igskugt
+G name reads,BioSki ski posts 101-123 by last two digits (named posts only) | DIFF value = nth letter of the list | starts the/le/la,DIFF value = nth letter of the list,0,0.0,1.0,read o_igskugt
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | DIFF value = nth item, take initial | word of 5+","DIFF value = nth item, take initial",0,0.0,1.0,read c_a__m__b
+G name reads,"BioSki ski posts 101-123 by last two digits (named posts only) | DIFF value = nth item, take initial | starts the/le/la","DIFF value = nth item, take initial",0,0.0,1.0,read c_a__m__b
