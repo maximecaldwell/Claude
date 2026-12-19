@@ -1,0 +1,3 @@
+real best over the 32 pairings: 2 reads on a trail
+random key sets (n=20000) whose best pairing has at least that many: 0.0367
+random key sets with at least 1 read on a trail in some pairing: 0.2851

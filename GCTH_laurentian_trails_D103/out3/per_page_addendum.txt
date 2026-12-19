@@ -1,0 +1,16 @@
+== page numbers: whole numbers printed on the page; 49 pages ==
+EN      best page score 4 of 9 values (vison-mission-and-history-1); random strings whose best page does as well: 0.271
+FR      best page score 3 of 9 values (vison-mission-and-history-1); random strings whose best page does as well: 0.735
+SUM     best page score 2 of 9 values (vison-mission-and-history-1); random strings whose best page does as well: 0.545
+DIFF    best page score 2 of 9 values (ramsey-lake-skate-path, selkirk-trail, vison-mission-and-history-1); random strings whose best page does as well: 0.992
+stepEN  best page score 1 of 8 values (ramsey-lake-skate-path, vison-mission-and-history-1); random strings whose best page does as well: 0.993
+stepFR  best page score 3 of 8 values (jane-goodall, ticks, vison-mission-and-history-1); random strings whose best page does as well: 0.161
+best over all six strings: 4; random key sets doing as well: 0.689
+== page numbers: whole numbers printed on the page plus printed km x 10; 49 pages ==
+EN      best page score 4 of 9 values (vison-mission-and-history-1); random strings whose best page does as well: 0.298
+FR      best page score 3 of 9 values (vison-mission-and-history-1); random strings whose best page does as well: 0.761
+SUM     best page score 3 of 9 values (vison-mission-and-history-1); random strings whose best page does as well: 0.127
+DIFF    best page score 2 of 9 values (ramsey-lake-skate-path, selkirk-trail, vison-mission-and-history-1); random strings whose best page does as well: 0.997
+stepEN  best page score 2 of 8 values (vison-mission-and-history-1); random strings whose best page does as well: 0.688
+stepFR  best page score 4 of 8 values (jane-goodall); random strings whose best page does as well: 0.028
+best over all six strings: 4; random key sets doing as well: 0.737

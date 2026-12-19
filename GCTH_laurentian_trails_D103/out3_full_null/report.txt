@@ -1,0 +1,360 @@
+2025 Trail Guide: 43 numbered entries (001-043), pages 10-52; EN and FR lengths agree on every page.
+   001 p.10  Sudbury Area           Bell Grove Trail                                           | Sentier Bell Grove                                           | km [1.0] | access numbers [100, 486]
+   002 p.11  Sudbury Area           Bell Park Walkway                                          | Promenade du parc Bell                                       | km [2.0] | access numbers [100]
+   003 p.12  Sudbury Area           Bethel Lake Trail                                          | Sentier du lac Bethel                                        | km [1.5] | access numbers []
+   004 p.13  Sudbury Area           Big Nickel Trail                                           | Sentier du Big Nickel                                        | km [0.35] | access numbers [122]
+   005 p.14  Sudbury Area           Blueberry Hill Trail                                       | Sentier de la côte aux bleuets                               | km [1.5] | access numbers [1298]
+   006 p.15  Sudbury Area           Countryside Trail                                          | Sentier Countryside                                          | km [1.0] | access numbers [235]
+   007 p.16  Sudbury Area           Delki Dozzi Cycling Path                                   | Piste cyclable Delki Dozzi                                   | km [1.0] | access numbers [3]
+   008 p.17  Sudbury Area           Downtown to Claude Charbonneau Park Trail                  | Sentier menant du centre-ville au parc Claude Charbonneau    | km [2.5, 0.5] | access numbers [216, 600]
+   009 p.18  Sudbury Area           Fisher Wavy Trail                                          | Sentier Fisher Wavy                                          | km [1.5] | access numbers []
+   010 p.19  Sudbury Area           Golf Course Trail                                          | Sentier du terrain de golf                                   | km [0.5] | access numbers [935]
+   011 p.20  Sudbury Area           Lake Laurentian Conservation Area to Moonlight Beach Trail | Sentier menant de l’Aire de conservation du lac Laurentien à | km [3.5] | access numbers [2420]
+   012 p.21  Sudbury Area           Lasalle to Maley Drive                                     | Sentier menant du boul. Lasalle à la prom. Maley             | km [2.3] | access numbers []
+   013 p.22  Sudbury Area           Laurentian University Trail                                | Sentier de l’Université Laurentienne                         | km [3.5] | access numbers [2420]
+   014 p.23  Sudbury Area           Lily Creek Boardwalk                                       | Passerelle du ruisseau Lily                                  | km [1.0] | access numbers [90]
+   015 p.24  Sudbury Area           Mallard’s Landing                                          | Sentier Mallard’s Landing                                    | km [1.0] | access numbers []
+   016 p.25  Sudbury Area           Martindale to Tom Davies Square Trail                      | Sentier menant du chemin Martindale à la Place Tom Davies    | km [3.0] | access numbers []
+   017 p.26  Sudbury Area           New Sudbury Historical Trail                               | Sentier historique du Nouveau-Sudbury                        | km [3.7] | access numbers []
+   018 p.27  Sudbury Area           Nolin Creek Trail                                          | Sentier du ruisseau Nolin                                    | km [1.5] | access numbers []
+   019 p.28  Sudbury Area           Minnow Lake/Oak Forest Trail                               | Sentier du lac Minnow et d’Oak Forest                        | km [2.0] | access numbers [1127]
+   020 p.29  Sudbury Area           Ramsey Lake Cycle Tour de Sudbury                          | Tour du lac Ramsey de Sudbury                                | km [22.0] | access numbers []
+   021 p.30  Sudbury Area           Ramsey Lake Path                                           | Sentier du lac Ramsey                                        | km [2.0] | access numbers []
+   022 p.31  Sudbury Area           Ramsey Lake Skate Path                                     | Sentier de patinage du lac Ramsey                            | km [2.0] | access numbers [206]
+   023 p.32  Sudbury Area           Robinson Lake Trail                                        | Sentier du lac Robinson                                      | km [0.8] | access numbers []
+   024 p.33  Sudbury Area           Rotary Park Trail                                          | Sentier du parc Rotary                                       | km [3.0] | access numbers [828]
+   025 p.34  Sudbury Area           Selkirk Trail                                              | Sentier Selkirk                                              | km [1.5] | access numbers [21]
+   026 p.35  Capreol Area           Capreol Trail                                              | Sentier de Capreol                                           | km [1.0] | access numbers []
+   027 p.36  Valley East Area       Howard’s Nature Trail                                      | Sentier de la nature Howard                                  | km [2.8] | access numbers [4040]
+   028 p.37  Valley East Area       Langdon Park Trail                                         | Sentier du parc Langdon                                      | km [1.0] | access numbers []
+   029 p.38  Valley East Area       Sugarbush Trail                                            | Sentier de l’érablière                                       | km [0.5] | access numbers [4333]
+   030 p.39  Chelmsford Area        Rayside-Balfour Path                                       | Sentier de Rayside-Balfour                                   | km [0.7] | access numbers [4764, 15]
+   031 p.40  Chelmsford Area        Gerry Montpellier Trail                                    | Sentier Gerry Montpellier                                    | km [1.0] | access numbers []
+   032 p.41  Onaping Area           A.Y Jackson Trail                                          | Sentier A. Y. Jackson                                        | km [0.15, 2.5] | access numbers [144]
+   033 p.42  Garson Area            Garson Park Trail                                          | Sentier du parc de Garson                                    | km [0.7] | access numbers [214]
+   034 p.43  Coniston/Wahnapitae Ar Jane Goodall Trail                                         | Sentier Jane Goodall                                         | km [1.0] | access numbers [52]
+   035 p.44  Coniston/Wahnapitae Ar Jean Tellier Trail                                         | Sentier Jean Tellier                                         | km [1.0] | access numbers []
+   036 p.45  Coniston/Wahnapitae Ar Wahnapitae Trail                                           | Sentier de Wahnapitae                                        | km [0.5] | access numbers []
+   037 p.46  Copper Cliff Area      Copper Cliff Trail                                         | Sentier de Copper Cliff                                      | km [1.8] | access numbers [55]
+   038 p.47  Walden Area            Hillfield Trail                                            | Sentier Hillfield                                            | km [2.0] | access numbers [1, 345]
+   039 p.48  Walden Area            Kelly Lake Trail Fielding Memorial Park Loop               | Sentier du lac Kelly et Boucle du parc commémoratif Fielding | km [1.5, 4.5] | access numbers [345]
+   040 p.49  Walden Area            Lively Sugarbush Trail                                     | Sentier de l’érablière de Lively                             | km [1.0] | access numbers []
+   041 p.50  Walden Area            Vermilion to Hillfield Trail                               | Sentier menant de la rivière Vermilion au sentier Hillfield  | km [17.0] | access numbers [400, 1]
+   042 p.51  Greater Sudbury Area   Junction Creek Waterway Park                               | Parc riverain du                                             | km [] | access numbers []
+   043 p.52  Greater Sudbury Area   Trans Canada Trail                                         | Sentier Transcanadien                                        | km [] | access numbers []
+Guide areas in order (10): [('Sudbury Area', 25), ('Capreol Area', 1), ('Valley East Area', 3), ('Chelmsford Area', 2), ('Onaping Area', 1), ('Garson Area', 1), ('Coniston/Wahnapitae Area', 3), ('Copper Cliff Area', 1), ('Walden Area', 4), ('Greater Sudbury Area', 2)]
+Numbers printed on the Greater Sudbury Trails map spread (guide pp. 8-9): [69, 80, 84, 85, 144, 532]
+rainbowroutes.com: 40 trail pages with a printed "Length" line.
+   ay-jackson [0.5, 2.5, 0.5]; bell-grove [1.0]; bell-park-walkway [2.0]; bethel-lake-trail [1.5]; big-nickel-trail [0.35]; blueberry-hill [1.5]; capreol [1.0]; copper-cliff [1.8]; countryside-trail [1.0]; delki-dozzi-cycling-path [1.0]; downtown-to-flour-mill [2.5, 0.5]; fisher-wavy-trail [1.5]; garson-park [0.7]; gerry-montpellier-trail [2.0]; golf-course-trail [0.5]; hillfield-trail [2.0]; howards-nature-trail [2.5]; jane-goodall [1.0]; jean-tellier-trail [1.0]; kelly-lake-trail [1.5, 4.5]; lake-laurentian-conservation-area-to-moonlight-beach [3.5]; langdon-park [1.0]; lasalle-to-maley-drive [2.3]; laurentian-university-trail [3.5]; lily-creek-boardwalk [1.0]; lively-sugarbush [1.0]; mallards-landing [1.0]; martindale-road-to-tom-davies-square [3.0]; new-sudbury-historical-trail [3.7]; nolin-creek [1.5]; oak-forest-trail [2.0]; ramsey-lake-path [2.0]; ramsey-lake-skate-path [2.0]; robinson-lake-trail [1.0]; rotary-park-trail [3.0]; selkirk-trail [1.5]; sugarbush-trail [0.5]; trails [0.5, 2.5, 0.5]; vermillion-river-to-hillfield-trail [17.0]; wahnapitae-trail [0.5]
+City routes layer: 293 routes, OBJECTID 158-583; category Trail: 167 routes, 128.2 km
+   named routes drawn in 3+ segments: {'Junction Creek Waterway Park': 10, 'Bell Park Interior Trails': 10, 'Lake Laurentian Loop': 9, 'The Great Trail': 8, 'The Great Trail/Junction Creek Waterway Park': 7, 'Second Avenue': 5, 'Falconbridge Road': 5, 'Gerry Montpellier Trail': 5, 'Percy Park': 4, 'Link to University': 4, 'Municipal Road 80': 4, 'Notre Dame Avenue': 4, 'Garson Park': 3, "Mallard's Landing": 3, 'Bell Park': 3, 'Perch Lake': 3, 'Black Bird Swamp Loop': 3, 'Paris Street': 3, 'Municipal Road 55': 3, 'Municipal Road 24': 3, 'Dominion Drive': 3}
+   drawn in exactly nine segments: ['Lake Laurentian Loop']
+
+NINE-PART OBJECT: the guide sorts its trails into nine areas (then a tenth "Greater Sudbury Area" heading for the two umbrella entries 042, 043).
+   guide nine areas: number of trails in each                 [25, 1, 3, 2, 1, 1, 3, 1, 4]
+   guide nine areas: first guide number in each               [1, 26, 27, 30, 32, 33, 34, 37, 38]
+   guide nine areas: last guide number in each                [25, 26, 29, 31, 32, 33, 36, 37, 41]
+   guide nine areas: first page of each                       [10, 35, 36, 39, 41, 42, 43, 46, 47]
+   guide nine areas: summed first lengths, km x 10            [657, 10, 43, 17, 2, 7, 25, 18, 215]
+   guide nine areas: summed first lengths, whole km           [66, 1, 4, 2, 0, 1, 3, 2, 22]
+   guide nine areas: first decimal of summed km               [7, 0, 3, 7, 1, 7, 5, 8, 5]
+   guide nine areas: length of the first trail, km x 10       [10, 10, 28, 7, 2, 7, 10, 18, 20]
+   guide nine areas: letters in the area name                 [7, 7, 10, 10, 7, 6, 18, 11, 6]
+   nine areas                                                 ['Sudbury Area', 'Capreol Area', 'Valley East Area', 'Chelmsford Area', 'Onaping Area', 'Garson Area', 'Coniston/Wahnapitae Area', 'Copper Cliff Area', 'Walden Area']
+
+F: City Trail-category routes (167), 30 m either side, cover 0.08% of the city-wide box 46.15-46.95 N, 80.35-81.75 W
+   real strings: 28 on-trail reads over all pairings; random keys with at least one on-trail read in some pairing: 95%
+      digits DIFF[9:12] / SUM[0:3] -> 46.45200, -80.94100  15 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:12] / SUM[0:4] -> 46.45200, -80.94130  2 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:12] / SUM[0:5] -> 46.45200, -80.94134  0 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:13] / SUM[0:3] -> 46.45210, -80.94100  24 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:13] / SUM[0:4] -> 46.45210, -80.94130  11 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:13] / SUM[0:5] -> 46.45210, -80.94134  8 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:14] / SUM[0:3] -> 46.45211, -80.94100  25 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:14] / SUM[0:4] -> 46.45211, -80.94130  11 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits DIFF[9:14] / SUM[0:5] -> 46.45211, -80.94134  9 m from City #397 Lake Laurentian Loop (CA Recreational)
+      digits EN[11:14] / FR[7:10] -> 46.42000, -81.14200  20 m from City #178 Vermillion River to Hillfield (TGT)
+      digits EN[11:14] / FR[7:11] -> 46.42000, -81.14240  29 m from City #178 Vermillion River to Hillfield (TGT)
+      digits EN[11:14] / FR[7:12] -> 46.42000, -81.14242  29 m from City #178 Vermillion River to Hillfield (TGT)
+      digits EN[11:14] / DIFF[5:8] -> 46.42000, -81.14100  1 m from City #178 Vermillion River to Hillfield (TGT)
+      digits EN[11:14] / DIFF[5:9] -> 46.42000, -81.14110  1 m from City #178 Vermillion River to Hillfield (TGT)
+      digits EN[11:14] / DIFF[5:10] -> 46.42000, -81.14114  2 m from City #178 Vermillion River to Hillfield (TGT)
+      digits FR[10:13] / SUM[7:10] -> 46.42500, -81.10300  8 m from City #177 Hillfield (TGT)
+      digits FR[10:13] / SUM[7:11] -> 46.42500, -81.10390  11 m from City #177 Hillfield (TGT)
+      digits FR[10:13] / SUM[7:12] -> 46.42500, -81.10399  13 m from City #177 Hillfield (TGT)
+      digits FR[10:14] / SUM[7:10] -> 46.42530, -81.10300  22 m from City #177 Hillfield (TGT)
+      groups FR / SUM (81 W) -> 46.41750, -81.15111  31 m from City #178 Vermillion River to Hillfield (TGT)
+      groups FR / SUM (81 W) -> 46.41717, -81.15067  18 m from City #178 Vermillion River to Hillfield (TGT)
+      digits FR[10:13] / DIFF[7:10] -> 46.42500, -81.11400  27 m from City #177 Hillfield (TGT)
+      digits FR[10:13] / DIFF[12:15] -> 46.42500, -81.11700  27 m from City #177 Hillfield (TGT)
+      digits FR[10:13] / DIFF[7:11] -> 46.42500, -81.11450  8 m from City #177 Hillfield (TGT)
+      digits FR[10:13] / DIFF[7:12] -> 46.42500, -81.11452  7 m from City #177 Hillfield (TGT)
+      digits FR[10:14] / DIFF[12:15] -> 46.42530, -81.11700  2 m from City #177 Hillfield (TGT)
+      digits FR[10:14] / DIFF[7:11] -> 46.42530, -81.11450  32 m from City #177 Hillfield (TGT)
+      digits FR[10:14] / DIFF[7:12] -> 46.42530, -81.11452  31 m from City #177 Hillfield (TGT)
+
+G name reads (real strings; "_" = nothing there to read):
+   guide 001-043, EN names                                  | D1 EN digit=item, FR digit=letter        -> ueisbdlbeohipl     (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | D2 FR digit=item, EN digit=letter        -> lerolyleiallle     (longest word 0; starts the/le/la: yes)
+   guide 001-043, EN names                                  | Z1 EN group=item, FR group=letter        -> ue_ll___m          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | Z2 FR group=item, EN group=letter        -> le__l__k_          (longest word 0; starts the/le/la: yes)
+   guide 001-043, EN names                                  | EN value = nth item, take initial        -> cb_cbs_br          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | EN value = nth letter of the list        -> relallila          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | EN digit = item, take initial            -> cbdcbdbbbcfbbg     (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | FR value = nth item, take initial        -> bb_mdlrsb          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | FR value = nth letter of the list        -> leleolall          (longest word 0; starts the/le/la: yes)
+   guide 001-043, EN names                                  | FR digit = item, take initial            -> bbbdbcdbbbbbbb     (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | SUM value = nth item, take initial       -> fb__gk_sr          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | SUM value = nth letter of the list       -> elbltedyw          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | SUM digit = item, take initial           -> fbbbbbbbgbffbbfbb  (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | DIFF value = nth item, take initial      -> b_nrbl_rn          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | DIFF value = nth letter of the list      -> l_lrlrbrl          (longest word 0; starts the/le/la: no)
+   guide 001-043, EN names                                  | DIFF digit = item, take initial          -> bgbdbbbbbbbbbbd    (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | D1 EN digit=item, FR digit=letter        -> nrecscrpteteen     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | D2 FR digit=item, EN digit=letter        -> errenrseinumel     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | Z1 EN group=item, FR group=letter        -> nr_crk__u          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | Z2 FR group=item, EN group=letter        -> er_as__t_          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | EN value = nth item, take initial        -> sp_sss_st          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | EN value = nth letter of the list        -> eeienektm          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | EN digit = item, take initial            -> sppsspspssssps     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | FR value = nth item, take initial        -> sp_sppsss          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | FR value = nth letter of the list        -> neieroden          (longest word 5; starts the/le/la: no)
+   guide 001-043, FR names                                  | FR digit = item, take initial            -> spsssspsspspss     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | SUM value = nth item, take initial       -> ss__ss_ss          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | SUM value = nth letter of the list       -> etolltuaa          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | SUM digit = item, take initial           -> ssssssssssssspsps  (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | DIFF value = nth item, take initial      -> s_ssss_ss          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | DIFF value = nth letter of the list      -> n_retllep          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names                                  | DIFF digit = item, take initial          -> sssspsssssspssp    (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | D1 EN digit=item, FR digit=letter        -> uaisldhpeohibr     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | D2 FR digit=item, EN digit=letter        -> taxelyleielco_     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | Z1 EN group=item, FR group=letter        -> ua__h___c          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | Z2 FR group=item, EN group=letter        -> ta__l__k_          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | EN value = nth item, take initial        -> cp_cls_bl          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | EN value = nth letter of the list        -> reeolezlc          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | EN digit = item, take initial            -> cpdcldlpccfbpt     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | FR value = nth item, take initial        -> lp_cdrpsl          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | FR value = nth letter of the list        -> leilobhel          (longest word 0; starts the/le/la: yes)
+   guide 001-043, FR names without the leading "Sentier du/ | FR digit = item, take initial            -> lpccbcdbbpbpcl     (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | SUM value = nth item, take initial       -> fb__tl_el          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | SUM value = nth letter of the list       -> elcnpeegt          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | SUM digit = item, take initial           -> fbblbclbtlfflpfpl  (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | DIFF value = nth item, take initial      -> l_rlba_ln          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | DIFF value = nth letter of the list      -> l_lblaebl          (longest word 0; starts the/le/la: no)
+   guide 001-043, FR names without the leading "Sentier du/ | DIFF digit = item, take initial          -> ltbcpbbbbbcpbbd    (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | D1 EN digit=item, FR digit=letter        -> ueerborbnlnegl     (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | D2 FR digit=item, EN digit=letter        -> aekrjrpyerklia     (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | Z1 EN group=item, FR group=letter        -> ue_irv__n          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | Z2 FR group=item, EN group=letter        -> ae__p__r_          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | EN value = nth item, take initial        -> bb_rbl_bj          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | EN value = nth letter of the list        -> kyewjrrar          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | EN digit = item, take initial            -> bbcbbcbbbbcbbd     (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | FR value = nth item, take initial        -> bb_hcgllb          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | FR value = nth letter of the list        -> jylesltrj          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | FR digit = item, take initial            -> bbbcabcabbbbbb     (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | SUM value = nth item, take initial       -> cb__ds_ml          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | SUM value = nth letter of the list       -> naletlpbe          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | SUM digit = item, take initial           -> cbabbbbadbccbbcbb  (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | DIFF value = nth item, take initial      -> b_jkbd_kh          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | DIFF value = nth letter of the list      -> j_loareol          (longest word 0; starts the/le/la: no)
+   guide alphabetical, EN names                             | DIFF digit = item, take initial          -> bdacbabaabbbaac    (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | D1 EN digit=item, FR digit=letter        -> ras_vtecpadhe_     (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | D2 FR digit=item, EN digit=letter        -> yagrd_numorrnt     (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | Z1 EN group=item, FR group=letter        -> ra__e____          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | Z2 FR group=item, EN group=letter        -> ya__n____          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | EN value = nth item, take initial        -> gc__v__c_          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | EN value = nth letter of the list        -> rufadcpby          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | EN digit = item, take initial            -> gccgvcvcogwcc_     (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | FR value = nth item, take initial        -> vc__c___v          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | FR value = nth letter of the list        -> duhayltcd          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | FR digit = item, take initial            -> vcocsgcsccccov     (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | SUM value = nth item, take initial       -> wc_______          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | SUM value = nth letter of the list       -> ab_tpi_ms          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | SUM digit = item, take initial           -> wcsvcovs_vwwvcwcv  (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | DIFF value = nth item, take initial      -> v___c____          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | DIFF value = nth letter of the list      -> d_lebrsel          (longest word 0; starts the/le/la: no)
+   guide nine areas, EN                                     | DIFF digit = item, take initial          -> v_sccscsscocssc    (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | D1 EN digit=item, FR digit=letter        -> ueerborbnlnegl     (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | D2 FR digit=item, EN digit=letter        -> aekrjrpyerklia     (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | Z1 EN group=item, FR group=letter        -> ue__rd__l          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | Z2 FR group=item, EN group=letter        -> ae__p__y_          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | EN value = nth item, take initial        -> bb_sbl_bk          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | EN value = nth letter of the list        -> kychjrrae          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | EN digit = item, take initial            -> bbcbbcbbbbcbbd     (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | FR value = nth item, take initial        -> bb_hcgllb          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | FR value = nth letter of the list        -> jytosgarj          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | FR digit = item, take initial            -> bbbcabcabbbbbb     (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | SUM value = nth item, take initial       -> cb__dv_nl          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | SUM value = nth letter of the list       -> naniblflp          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | SUM digit = item, take initial           -> cbabbbbadbccbbcbb  (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | DIFF value = nth item, take initial      -> b_jlbd_lh          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | DIFF value = nth letter of the list      -> j_elaerlv          (longest word 0; starts the/le/la: no)
+   website trail pages, alphabetical                        | DIFF digit = item, take initial          -> bdacbabaabbbaac    (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | D1 EN digit=item, FR digit=letter        -> teoarrokleiiyl     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | D2 FR digit=item, EN digit=letter        -> seoemlkaclklea     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | Z1 EN group=item, FR group=letter        -> te_to___n          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | Z2 FR group=item, EN group=letter        -> se__kl_n_          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | EN value = nth item, take initial        -> bkcjrcbll          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | EN value = nth letter of the list        -> yarrmsbsr          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | EN digit = item, take initial            -> bkobrorkbbnlks     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | FR value = nth item, take initial        -> rkrcovccr          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | FR value = nth letter of the list        -> maklllnsm          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | FR digit = item, take initial            -> rkbbrborlklkbr     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | SUM value = nth item, take initial       -> nlctsmcjc          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | SUM value = nth letter of the list       -> ksiheeeai          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | SUM digit = item, take initial           -> nlrrlbrrsrnnrknkr  (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | DIFF value = nth item, take initial      -> r_ajlgcjh          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | DIFF value = nth letter of the list      -> m_koskgoa          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, EN name                         | DIFF digit = item, take initial          -> rsrbkrlrrlbkrro    (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | D1 EN digit=item, FR digit=letter        -> caoelrillasuel     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | D2 FR digit=item, EN digit=letter        -> baoechkasllkeo     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | Z1 EN group=item, FR group=letter        -> ca_ui_d_n          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | Z2 FR group=item, EN group=letter        -> ba__kl_c_          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | EN value = nth item, take initial        -> lljpljcrl          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | EN value = nth letter of the list        -> maylcnlrc          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | EN digit = item, take initial            -> llollollblrrls     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | FR value = nth item, take initial        -> llccorjjl          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | FR value = nth letter of the list        -> callseinc          (longest word 5; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | FR digit = item, take initial            -> llbbllolrlrlbl     (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | SUM value = nth item, take initial       -> rrjlsmjpj          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | SUM value = nth letter of the list       -> yrebllnrb          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | SUM digit = item, take initial           -> rrllrbllslrrllrll  (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | DIFF value = nth item, take initial      -> l_brrpcrn          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | DIFF value = nth letter of the list      -> c_lrragry          (longest word 0; starts the/le/la: no)
+   City routes by OBJECTID, FR name                         | DIFF digit = item, take initial          -> lslbllrllrblllo    (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | D1 EN digit=item, FR digit=letter        -> teoarrokleiiyl     (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | D2 FR digit=item, EN digit=letter        -> seoemlkaclklea     (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | Z1 EN group=item, FR group=letter        -> te_to___n          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | Z2 FR group=item, EN group=letter        -> se__kl_n_          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | EN value = nth item, take initial        -> bkcjrcbll          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | EN value = nth letter of the list        -> yarrmsbsr          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | EN digit = item, take initial            -> bkobrorkbbnlks     (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | FR value = nth item, take initial        -> rkrcovccr          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | FR value = nth letter of the list        -> maklllnsm          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | FR digit = item, take initial            -> rkbbrborlklkbr     (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | SUM value = nth item, take initial       -> nlctsmcjc          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | SUM value = nth letter of the list       -> ksiheeeai          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | SUM digit = item, take initial           -> nlrrlbrrsrnnrknkr  (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | DIFF value = nth item, take initial      -> r_ajlgcjh          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | DIFF value = nth letter of the list      -> m_koskgoa          (longest word 0; starts the/le/la: no)
+   City routes in layer row order, EN name                  | DIFF digit = item, take initial          -> rsrbkrlrrlbkrro    (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | D1 EN digit=item, FR digit=letter        -> kobsleerhakenr     (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | D2 FR digit=item, EN digit=letter        -> rolcleuegseie_     (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | Z1 EN group=item, FR group=letter        -> ko_te___n          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | Z2 FR group=item, EN group=letter        -> ro__u__n_          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | EN value = nth item, take initial        -> orcjlctbj          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | EN value = nth letter of the list        -> lenolyilk          (longest word 0; starts the/le/la: yes)
+   City Trail-category routes by OBJECTID, EN name          | EN digit = item, take initial            -> orbolblrbosbrg     (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | FR value = nth item, take initial        -> lrphbsccl          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | FR value = nth letter of the list        -> letoanlyl          (longest word 0; starts the/le/la: yes)
+   City Trail-category routes by OBJECTID, EN name          | FR digit = item, take initial            -> lrbnkobkbrbrbl     (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | SUM value = nth item, take initial       -> sbctgmcjc          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | SUM value = nth letter of the list       -> elhfreoei          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | SUM digit = item, take initial           -> sbklbblkglsslrsrl  (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | DIFF value = nth item, take initial      -> l_bcbccca          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | DIFF value = nth letter of the list      -> l_lelolen          (longest word 0; starts the/le/la: no)
+   City Trail-category routes by OBJECTID, EN name          | DIFF digit = item, take initial          -> lgknrkbkkbbrkkb    (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | D1 EN digit=item, FR digit=letter        -> nletaraaaalurl     (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | D2 FR digit=item, EN digit=letter        -> elsvgfalrnneyn     (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | Z1 EN group=item, FR group=letter        -> nl__ai__p          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | Z2 FR group=item, EN group=letter        -> el__a__n_          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | EN value = nth item, take initial        -> baohacmac          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | EN value = nth letter of the list        -> qlkrguuoa          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | EN digit = item, take initial            -> babbabaaabbaab     (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | FR value = nth item, take initial        -> aalbbbcca          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | FR value = nth letter of the list        -> glutuaoug          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | FR digit = item, take initial            -> aaababbaaaaaaa     (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | SUM value = nth item, take initial       -> ba_lbhrec          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | SUM value = nth letter of the list       -> noeernfor          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | SUM digit = item, take initial           -> baaaaaaababbaabaa  (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | DIFF value = nth item, take initial      -> a_bcabkcb          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | DIFF value = nth letter of the list      -> g_rtooote          (longest word 0; starts the/le/la: no)
+   City distinct trail names, alphabetical                  | DIFF digit = item, take initial          -> ababaaaaaaaaaab    (longest word 5; starts the/le/la: no)
+   best single guide trail name for EN: "pa__h__n_" in wahnapitaetrail
+   best single guide trail name for FR: "ha__ii__h" in wahnapitaetrail
+   best single guide trail name for SUM: "an__e____" in wahnapitaetrail
+   best single guide trail name for DIFF: "n_ritalia" in sentiermenantdelarivierevermilionausentierhillfield
+
+Controls:
+  A/B planted from guide trails 003-011 (km x 10 = [15, 4, 15, 10, 10, 25, 15, 5, 35]): 9 9 (need 9 9)
+  C planted from the nine area first pages, forwards and backwards: 9 9 (need 9 9)
+  E planted from the first nine JCWP segments: 9 stops on segment breaks (need 9)
+  D planted (3.7 3.5 2.3 2.8 1.8 0.8 0.7 0.5 km and a dud): 8 (need 8)
+  F planted: midpoint of Bell Grove on trail: True; a point 220 m north of it (in the lake): False (need True False)
+  G planted: item 37 letters 1-6 reads "copper", longest word 6 (need copper, 6)
+  ALL CONTROLS PASSED
+
+DETAILS
+1. Each string value read as a guide number (001-043):
+   EN    6 Countryside Trail [1.0] | 2 Bell Park Walkway [2.0] | 76 - | 37 Copper Cliff Trail [1.8] | 3 Bethel Lake Trail [1.5] | 25 Selkirk Trail [1.5] | 69 - | 4 Big Nickel Trail [0.35] | 20 Ramsey Lake Cycle Tour de Sudbury [22.0]
+   FR    3 Bethel Lake Trail [1.5] | 2 Bell Park Walkway [2.0] | 58 - | 16 Martindale to Tom Davies Square Trail [3.0] | 7 Delki Dozzi Cycling Path [1.0] | 14 Lily Creek Boardwalk [1.0] | 24 Rotary Park Trail [3.0] | 25 Selkirk Trail [1.5] | 3 Bethel Lake Trail [1.5]
+   SUM   9 Fisher Wavy Trail [1.5] | 4 Big Nickel Trail [0.35] | 134 - | 53 - | 10 Golf Course Trail [0.5] | 39 Kelly Lake Trail Fielding Memorial Park Loop [1.5, 4.5] | 93 - | 29 Sugarbush Trail [0.5] | 23 Robinson Lake Trail [0.8]
+   DIFF  3 Bethel Lake Trail [1.5] | 0 - | 18 Nolin Creek Trail [1.5] | 21 Ramsey Lake Path [2.0] | 4 Big Nickel Trail [0.35] | 11 Lake Laurentian Conservation Area to Moonlight Beach Trail [3.5] | 45 - | 21 Ramsey Lake Path [2.0] | 17 New Sudbury Historical Trail [3.7]
+2. Each string value read as a guide page number:
+   EN    6 - | 2 - | 76 - | 37 Langdon Park Trail | 3 - | 25 Martindale to Tom Davies Square Trail | 69 - | 4 - | 20 Lake Laurentian Conservation Area to Moonlight Beach Trail
+   FR    3 - | 2 - | 58 - | 16 Delki Dozzi Cycling Path | 7 - | 14 Blueberry Hill Trail | 24 Mallard’s Landing | 25 Martindale to Tom Davies Square Trail | 3 -
+   SUM   9 - | 4 - | 134 - | 53 - | 10 Bell Grove Trail | 39 Rayside-Balfour Path | 93 - | 29 Ramsey Lake Cycle Tour de Sudbury | 23 Lily Creek Boardwalk
+   DIFF  3 - | 0 - | 18 Fisher Wavy Trail | 21 Lasalle to Maley Drive | 4 - | 11 Bell Park Walkway | 45 Wahnapitae Trail | 21 Lasalle to Maley Drive | 17 Downtown to Claude Charbonneau Park Trail
+3. Values equal to a printed guide length:
+   EN      km x 10: [2, 37, 25, 4, 20] | km x 100: [] | whole km: [2, 3, 4]
+   FR      km x 10: [2, 7, 25] | km x 100: [] | whole km: [3, 2, 3]
+   SUM     km x 10: [4, 10, 23] | km x 100: [] | whole km: [4]
+   DIFF    km x 10: [18, 4, 45] | km x 100: [] | whole km: [3, 4, 17]
+   stepEN  km x 10: [4] | km x 100: [] | whole km: [4, 22]
+   stepFR  km x 10: [7, 10] | km x 100: [] | whole km: [1, 1, 22]
+4. Values that appear on the guide map spread: EN [69]; FR []; SUM []; DIFF []; stepEN []; stepFR []
+5. Values equal to a trail-access street number: EN [(3, [7])]; FR [(3, [7]), (3, [7])]; SUM []; DIFF [(3, [7]), (21, [25]), (21, [25])]
+6. The nine areas against the strings, position on position:
+   area                       trails first last page  km  |  EN  FR SUM DIFF
+   Sudbury Area                 25     1   25   10  65.7 |   6   3   9   3
+   Capreol Area                  1    26   26   35   1.0 |   2   2   4   0
+   Valley East Area              3    27   29   36   4.3 |  76  58 134  18
+   Chelmsford Area               2    30   31   39   1.7 |  37  16  53  21
+   Onaping Area                  1    32   32   41   0.1 |   3   7  10   4
+   Garson Area                   1    33   33   42   0.7 |  25  14  39  11
+   Coniston/Wahnapitae Area      3    34   36   43   2.5 |  69  24  93  45
+   Copper Cliff Area             1    37   37   46   1.8 |   4  25  29  21
+   Walden Area                   4    38   41   47  21.5 |  20   3  23  17
+7. SUM/DIFF values against City segment lengths (10 m units), which segments:
+   EN    [(6, ['#271 The Great Trail/Junction Creek Waterway Park', '#387 Connector', '#545 Connector']), (2, ['#326 Connector', '#541 Bell Park Interior Trails', '#566 Connector']), (76, ['#165 Robinson Lake']), (37, ['#506 Second Avenue']), (3, ['#348 Connector', '#355 Connector', '#568 Connector']), (25, ['#268 The Great Trail/Junction Creek Waterway Park', '#376 Lake Laurentian Loop', '#377 Self Guided']), (4, ['#195 Connector', '#257 Coniston', '#270 The Great Trail/Junction Creek Waterway Park']), (20, ['#354 Connector'])]
+   FR    [(3, ['#348 Connector', '#355 Connector', '#568 Connector']), (2, ['#326 Connector', '#541 Bell Park Interior Trails', '#566 Connector']), (16, ["#225 Mallard's Landing", '#259 Robinson Lake Extension', '#504 Second Avenue']), (7, ['#190 Connector', '#219 Junction Creek Waterway Park', '#335 Connector']), (14, ['#351 Connector']), (24, ['#581 Garson Park']), (25, ['#268 The Great Trail/Junction Creek Waterway Park', '#376 Lake Laurentian Loop', '#377 Self Guided']), (3, ['#348 Connector', '#355 Connector', '#568 Connector'])]
+   SUM   [(9, ['#189 Connector', '#192 Connector', '#312 Connector']), (4, ['#195 Connector', '#257 Coniston', '#270 The Great Trail/Junction Creek Waterway Park']), (134, ['#212 Junction Creek Waterway Park', '#299 Blue', '#468 The Great Trail']), (53, ['#381 Link to University', '#445 MacIsaac Drive', '#486 Elm Street']), (10, ["#224 Mallard's Landing", '#310 Connector', '#311 Connector']), (39, ['#292 Link to Ida Street', '#510 Longyear Drive']), (93, ['#516 Falconbridge Road']), (29, ['#191 Connector']), (23, ['#561 Connector'])]
+   DIFF  [(3, ['#348 Connector', '#355 Connector', '#568 Connector']), (0, ['#220 Junction Creek Waterway Park', '#379 Link to University', '#382 Link to University']), (18, ['#558 Connector']), (21, ['#560 Connector']), (4, ['#195 Connector', '#257 Coniston', '#270 The Great Trail/Junction Creek Waterway Park']), (11, ['#272 The Great Trail/Junction Creek Waterway Park', '#321 Connector', '#330 Connector']), (45, ['#300 Black Bird Swamp Loop', '#473 Wahnapitae']), (21, ['#560 Connector']), (17, ['#320 Connector', '#388 Connector', '#542 Connector'])]
+
+CELLS: 874 looks.
+  p < 0.050: 21 cells (about 43.7 by chance if independent)
+  p < 0.010: 6 cells (about 8.7 by chance if independent)
+  p < 0.001: 1 cells (about 0.9 by chance if independent)
+  by test: {'A value hits': (126, 0.00425), 'B in-order run': (99, 0.0072), 'C nine sections': (117, 0.04715), 'D whole length': (54, 0.0061), 'E nine successive legs': (58, 0.0626), 'F coordinates': (64, 0.0007), 'G name reads': (356, 0.005333333333333333)}
+
+Top 30 cells by p:
+  p=0.0007  score 2.00 (chance mean 0.01)  [FR/SUM] F coordinates | groups as deg-min-sec or deg-decimal-min, 81 W: lat from FR, lon from SUM | reads within 30 m of a City Trail-category route
+  p=0.0043  score 7.00 (chance mean 3.98)  [SUM] A value hits | City all routes: length in 100 m units | 
+  p=0.0053  score 6.00 (chance mean 0.58)  [DIFF] G name reads | best single guide trail name (86 names): value = letter position in the name, word of 5+ | family-wide over all names
+  p=0.0061  score 8.00 (chance mean 4.84)  [stepEN] D whole length | value x 10 m equals the mapped total of a City named trail (5%) | 
+  p=0.0072  score 3.00 (chance mean 1.65)  [FR] B in-order run | City OBJECTID order: length 100 m units | 
+  p=0.0072  score 3.00 (chance mean 1.65)  [FR] B in-order run | City layer row order: length 100 m units | 
+  p=0.0180  score 6.00 (chance mean 3.80)  [SUM] A value hits | guide numbers 001-043 | 
+  p=0.0184  score 5.00 (chance mean 1.87)  [stepEN] A value hits | City named-trail totals: 10 m units | 
+  p=0.0190  score 1.00 (chance mean 0.02)  [Z2 FR group=item, EN group=letter] G name reads | guide 001-043, EN names | Z2 FR group=item, EN group=letter | starts the/le/la | read le__l__k_
+  p=0.0192  score 1.00 (chance mean 0.02)  [D2 FR digit=item, EN digit=letter] G name reads | guide 001-043, EN names | D2 FR digit=item, EN digit=letter | starts the/le/la | read lerolyleiallle
+  p=0.0202  score 7.00 (chance mean 0.44)  [FR/DIFF] F coordinates | digit windows 46.x N / 81.x W: lat from FR, lon from DIFF | reads within 30 m of a City Trail-category route
+  p=0.0238  score 9.00 (chance mean 0.60)  [DIFF/SUM] F coordinates | digit windows 46.x N / 80.x W: lat from DIFF, lon from SUM | reads within 30 m of a City Trail-category route
+  p=0.0267  score 5.00 (chance mean 0.14)  [FR value = nth letter of the list] G name reads | City routes by OBJECTID, FR name | FR value = nth letter of the list | word of 5+ | read callseinc
+  p=0.0293  score 5.00 (chance mean 0.15)  [FR value = nth letter of the list] G name reads | guide 001-043, FR names | FR value = nth letter of the list | word of 5+ | read neieroden
+  p=0.0357  score 6.00 (chance mean 3.46)  [DIFF] A value hits | guide page numbers of the trail pages (10-52) | 
+  p=0.0368  score 9.00 (chance mean 6.49)  [SUM] A value hits | City all 293 routes: length in 10 m units | 
+  p=0.0391  score 3.00 (chance mean 0.23)  [EN/FR] F coordinates | digit windows 46.x N / 81.x W: lat from EN, lon from FR | reads within 30 m of a City Trail-category route
+  p=0.0435  score 5.00 (chance mean 3.23)  [SUM] A value hits | City Trail-category routes: length in 100 m units | 
+  p=0.0444  score 9.00 (chance mean 6.67)  [DIFF] A value hits | City all routes: length in 100 m units | 
+  p=0.0471  score 4.00 (chance mean 1.83)  [EN] C nine sections | guide nine areas: number of trails in each (any order) | 
+  p=0.0490  score 4.00 (chance mean 1.82)  [FR] C nine sections | guide nine areas: number of trails in each (any order) | 
+  p=0.0517  score 1.00 (chance mean 0.05)  [FR value = nth letter of the list] G name reads | guide 001-043, EN names | FR value = nth letter of the list | starts the/le/la | read leleolall
+  p=0.0517  score 1.00 (chance mean 0.05)  [FR value = nth letter of the list] G name reads | guide 001-043, FR names without the leading "Sentier du/de..." | FR value = nth letter of the list | starts the/le/la | read leilobhel
+  p=0.0522  score 6.00 (chance mean 3.48)  [stepFR] A value hits | City Trail-category routes: length in 100 m units | 
+  p=0.0524  score 1.00 (chance mean 0.05)  [EN] C nine sections | City Lake Laurentian Loop, nine segments: 10 m units (repeat of D103) | 
+  p=0.0535  score 3.00 (chance mean 1.15)  [stepFR] A value hits | guide lengths, whole km | 
+  p=0.0609  score 2.00 (chance mean 0.95)  [stepFR] B in-order run | guide order: first length km x 10 | 
+  p=0.0612  score 4.00 (chance mean 1.99)  [stepFR] D whole length | value x 1000 m equals the mapped total of a City named trail (5%) | 
+  p=0.0626  score 4.00 (chance mean 2.37)  [FR] E nine successive legs | best of any City trail drawn in 3+ segments: legs of value x 10 m stop on segment breaks (25 m) | 
+  p=0.0655  score 2.00 (chance mean 0.96)  [stepFR] B in-order run | guide alphabetical by EN name: first length km x 10 | 

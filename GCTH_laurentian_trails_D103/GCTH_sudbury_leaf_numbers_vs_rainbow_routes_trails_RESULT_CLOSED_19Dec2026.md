@@ -1,5 +1,8 @@
 # RESULT: Sudbury leaf numbers against the Rainbow Routes trails · 19 Dec 2026
 
+> **CORRECTED 19 Dec 2026 — read `GCTH_correction_19Dec2026_second_check_of_D103_D104_D105_D106.md` first.** The coordinate test below used 3,000 random strings, not the planned 20,000. At full size the Vermilion to Hillfield read is p 0.0007, so "none under p 0.001" and "it does not clear the bar" are wrong as written. Family-wide, 3.7% of random key sets do as well. Verdict unchanged: closed at chance, with that spot noted.
+
+
 **Verdict: closed at chance.** 874 looks, none under p 0.001 (about one expected by chance). With the LLCA run
 (D103) and the university and BioSki run (D104) that makes 4,084 looks and one cell at the line, where about
 four are expected. All controls passed. Two reading slips were repaired after the first scoring pass (below);
