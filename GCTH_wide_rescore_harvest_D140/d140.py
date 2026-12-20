@@ -131,7 +131,7 @@ if __name__ == '__main__':
         t = time.time(); small = corpus[:: max(1, len(corpus) // 40)][:40]; C, nr, _ = run_keys(small, derive(EN, FR))
         print('timing: %d reads in %.1fs on one core -> %.2f million reads per second' % (nr, time.time() - t, nr / (time.time() - t) / 1e6)); print('SELFTEST', 'PASSED' if ok else 'FAILED')
     elif cmd == 'run':
-        from multiprocessing import Pool
+        import multiprocessing as mp; Pool = mp.get_context('fork').Pool  # macOS default is spawn, which loses the loaded corpus
         NN, NP = int(sys.argv[5]), int(sys.argv[6]); G['corpus'] = load_corpus(corp); G['out'] = out
         if not os.path.exists(os.path.join(out, 'real_counts.npy')):
             C, nr, hits = run_keys(G['corpus'], derive(EN, FR), True)
