@@ -1,18 +1,18 @@
 # PREREG: Sudbury leaf numbers against the Rainbow Routes trails · 19 Dec 2026
 
-Max's ask (19 Dec): "now run it against the Rainbow Routes trails". Label D105 (provisional). Written before any
+Max's ask (19 Dec): "now run it against the Rainbow Routes trails". Label D136 (provisional). Written before any
 Rainbow Routes trail length, page text or city-wide geometry was read in this session.
 
 ## Already seen (disclosure)
 - The record: D99 and D100 closed the zipped letter reads on the "Trail Tours" booklet (10 tours, 84 items;
   tours 1, 5 and 8 have nine items). The booklet's NUMBERS were not tested there. The Big Nickel Trail signs and
   the Mile 0 file exist in the record; not re-read here.
-- This session: the City layer rows inside the Laurentian box (51 routes, D103), Golf Course Trail "0.5 km"
+- This session: the City layer rows inside the Laurentian box (51 routes, D134), Golf Course Trail "0.5 km"
   from a search summary, and the Rainbow Routes sitemap (page addresses only: about 45 trail pages).
 - Counts only: the City route layer holds 293 routes; none has the RR_Link field filled.
 
 ## Strings and null
-As D103 and D104.
+As D134 and D135.
 
 ## Material (to be frozen in raw3/)
 - RR1 Every trail page on rainbowroutes.com named in the sitemap (not events, not admin pages): its text.
@@ -29,11 +29,11 @@ As D103 and D104.
 - B in-order runs: lengths in site order, in alphabetical order, in City OBJECTID order; segments of one trail
   in OBJECTID order.
 - C nine-part objects: any trail the City draws in exactly nine segments, any page or tour that lists exactly
-  nine numbered things, with lengths and decimals as in D103.
+  nine numbered things, with lengths and decimals as in D134.
 - D whole lengths: a value x 10 m or x 100 m equal to the full length of a trail (5 %), per source.
 - E steps: the nine values as successive legs against the segment sequence of each multi-segment trail
   (cumulative stops within 25 m of a segment boundary).
-- F coordinates: the D103 digit and degree-minute-second reads, with 80.x and 81.x W both read, scored as
+- F coordinates: the D134 digit and degree-minute-second reads, with 80.x and 81.x W both read, scored as
   within 30 m of any City route of category Trail anywhere in Greater Sudbury.
 - G names: the site's trail list and the City's route list as numbered sets. D1 and D2 on the first ten of each
   list; Z1 and Z2 (group = item, group = letter) wherever the list reaches item 76, which the City list does
@@ -46,8 +46,8 @@ As D103 and D104.
 
 ## Controls and bar
 Planted controls for A/B/C, E, F and G as before. Bar: p < 0.001 AND it names something a person can walk to.
-D103, D104 and this run are judged as one fishing pass.
+D134, D135 and this run are judged as one fishing pass.
 
 ## Limits stated now
-Desk only. No city-wide junction network is built (D103 built one for LLCA); steps use the City's own segment
+Desk only. No city-wide junction network is built (D134 built one for LLCA); steps use the City's own segment
 breaks. Signs, markers and posts on the ground are not read.

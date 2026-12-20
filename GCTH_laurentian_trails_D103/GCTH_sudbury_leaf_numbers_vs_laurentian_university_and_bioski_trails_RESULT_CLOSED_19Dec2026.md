@@ -1,10 +1,10 @@
 # RESULT: Sudbury leaf numbers against the Laurentian University campus trails and the BioSki trails · 19 Dec 2026
 
 **Verdict: closed at chance.** 1,316 looks, none under p 0.001 (about one expected by chance). With the LLCA run
-(D103) that makes 3,210 looks and one cell at the line, where about three are expected. All controls passed and
+(D134) that makes 3,210 looks and one cell at the line, where about three are expected. All controls passed and
 no repair was made after scoring. PREREG:
 `GCTH_sudbury_leaf_numbers_vs_laurentian_university_and_bioski_trails_PREREG_19Dec2026.md` (committed first).
-Label D104 is provisional.
+Label D135 is provisional.
 
 ## Material found (frozen in `raw2/`, hashes in `raw2/SHA256SUMS`)
 - **Laurentian University's own trails map**, English and French (laurentian.ca, PDF dated 29 Aug 2023, text
@@ -20,7 +20,7 @@ Label D104 is provisional.
   Lake 1.7, Mt. Ramsey Summit 0.8, Perch Lake Link 1.5, Perch Ridge 2.1) and **14 posts: 019 to 026, 028 to
   031, 059, 068**.
 - BioSki's page: "Each junction is marked by a grey post ... Each post has an unique emergency locator number."
-- **OpenStreetMap** (the D103 download): 105 paths and ski ways not on the 13 LLCA trails, 46 km, 58 junctions,
+- **OpenStreetMap** (the D134 download): 105 paths and ski ways not on the 13 LLCA trails, 46 km, 58 junctions,
   164 legs. The Laurentian Nordic loops are there by name (Gully, Shed, Wall, Sophie's, The Extension, Stadium,
   Sprint, Wax Test Hill).
 - Not reachable: Trailforks (blocks this session) and the Nordic Pulse data feed (refused). No per-loop
@@ -61,7 +61,7 @@ with its scale bar (good to about 30 m): no string runs along them. Best is 4 sm
 metres, p 0.007, for the steps of the FR string.
 
 **5. Coordinates.** None of the digit or degree-minute-second reads lands within 30 m of a campus or ski trail.
-(The D103 read at 46.452, 80.94134 is on the LLCA Loop, not here.)
+(The D134 read at 46.452, 80.94134 is on the LLCA Loop, not here.)
 
 ## Controls
 A, B and C: a string planted from LU trails 1-9 scored 9, 9, 9. E: planted legs stopped on junctions.
@@ -76,4 +76,4 @@ F: a real point on a campus trail was found. G: "bennett" read back.
 - The LU map says it has seven hot spots and gives them no numbers or names.
 
 ## Files
-`d104.py`, `out2/cells.csv` (all 1,316 looks), `out2/report.txt` (every read, the post lists, the tables).
+`d135.py`, `out2/cells.csv` (all 1,316 looks), `out2/report.txt` (every read, the post lists, the tables).

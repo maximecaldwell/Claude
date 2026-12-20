@@ -3,7 +3,7 @@
 Written before any trail value was pulled in this session. Max's ask (19 Dec): run the full Sudbury numbers,
 "including them subtracted together and added together", against the Laurentian trail system "in every single way":
 distances, tags, coordinates, the steps between; where anything has nine sections, look at the decimals too.
-Exploratory fishing pass by request. No clue text names Lake Laurentian (7 Oct file). Label used here: D103
+Exploratory fishing pass by request. No clue text names Lake Laurentian (7 Oct file). Label used here: D134
 (provisional; the ledger is not readable from this session, relabel at filing if taken).
 
 ## What was already seen (disclosure)

@@ -1,4 +1,4 @@
-# GCTH — Val-d'Or numbers on the Dynamic Earth coin wall (three panels × nine sections) · D106 · PREREG · 19 Dec 2026
+# GCTH — Val-d'Or numbers on the Dynamic Earth coin wall (three panels × nine sections) · D137 · PREREG · 19 Dec 2026
 
 **Asked (Max):** whether the Val-d'Or numbers can help with "those nine sections that are separated into three".
 **Status of this idea:** post-hoc. Nothing in the hunt points one chapter's numbers at another chapter's object. Labels provisional. Needs a second-chat check.
@@ -26,6 +26,6 @@ Each of these is run on bodies only, titles + bodies, and years + titles + bodie
 
 ## Null and controls
 - **Null.** The picks are no better than those of random keys of the same shape. 20,000 random keys (three groups, each 100–999; FR group 1 1000–1999), seed 20261219, same readings, same scores. p = share of random keys scoring at least as high, best reading taken on both sides.
-- **Text control.** Same keys on a length-matched cut of unrelated bilingual text (the Rainbow Routes guide, `raw3/guide_EN.txt` and `guide_FR.txt` from D105).
+- **Text control.** Same keys on a length-matched cut of unrelated bilingual text (the Rainbow Routes guide, `raw3/guide_EN.txt` and `guide_FR.txt` from D136).
 - **Planted control.** Put "lamaque" at the three picked positions of reading 1 and check S1 fires.
 - **Bar.** p < 0.001 in EN and FR both, and the picks name something a person could walk to. Anything less is closed at chance.

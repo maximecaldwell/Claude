@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""D105: Sudbury leaf numbers vs the Rainbow Routes trails
+"""D136: Sudbury leaf numbers vs the Rainbow Routes trails
 (2025 Trail Guide EN+FR, rainbowroutes.com trail pages, City of Greater Sudbury routes layer).
-Run from this folder: python3 d105.py  -> out3/cells.csv, out3/report.txt"""
+Run from this folder: python3 d136.py  -> out3/cells.csv, out3/report.txt"""
 import json, math, os, re, csv, unicodedata, collections
 import numpy as np
 from shapely.geometry import LineString, Point
 from shapely.strtree import STRtree
 from pyproj import Transformer
 
-HERE = os.path.dirname(os.path.abspath(__file__)); RAW3 = os.path.join(HERE, 'raw3'); OUT = os.path.join(HERE, 'out3_full_null')
+HERE = os.path.dirname(os.path.abspath(__file__)); RAW3 = os.path.join(HERE, 'raw3'); OUT = os.path.join(HERE, 'out3')
 os.makedirs(OUT, exist_ok=True)
 rng = np.random.default_rng(20261219)
 NNULL = 20000
@@ -194,13 +194,13 @@ def pos_area(X):
     n = np.array([len(v) for a, v in NINE_AREAS]); return np.maximum(((X >= 1) & (X <= n)).sum(1), ((X[:, ::-1] >= 1) & (X[:, ::-1] <= n)).sum(1))
 run_cell('C nine sections', 'group i is a guide number that falls inside area i', in_area, MAIN)
 run_cell('C nine sections', 'group i is a valid position (1..n) inside area i', pos_area, MAIN)
-# the City's one nine-segment trail (already scored in D103) laid again for the record, plus windows of nine on longer lists
+# the City's one nine-segment trail (already scored in D134) laid again for the record, plus windows of nine on longer lists
 ll = [c for c in CITY if c['en'] == 'Lake Laurentian Loop']
 for lb, V in (('City Lake Laurentian Loop, nine segments: 10 m units', [half_up(c['L'] / 10) for c in ll]), ('City Lake Laurentian Loop, nine segments: 100 m units', [half_up(c['L'] / 100) for c in ll]),
               ('City Lake Laurentian Loop, nine segments: first two decimals of km', [d12(c['km']) for c in ll]),
               ('City Lake Laurentian Loop, nine segments: decimals 2-3 of km', [int(('%.3f' % c['km']).split('.')[1][1:3]) for c in ll]),
               ('City Lake Laurentian Loop, nine segments: third decimal of km', [int(('%.3f' % c['km']).split('.')[1][2]) for c in ll])):
-    run_cell('C nine sections', lb + ' (repeat of D103)', C_exact(V), MAIN)
+    run_cell('C nine sections', lb + ' (repeat of D134)', C_exact(V), MAIN)
 for lb, seq in (('guide numbers 001-043, first length km x 10', POOLS_B['guide order: first length km x 10']), ('guide alphabetical, guide number', POOLS_B['guide alphabetical by EN name: guide number'])):
     seq = np.array(seq)
     run_cell('C nine sections', 'best window of nine consecutive entries: ' + lb, lambda X, seq=seq: np.max([np.maximum((X == seq[s:s + 9]).sum(1), (X == seq[s:s + 9][::-1]).sum(1)) for s in range(len(seq) - 8)], axis=0), MAIN)
@@ -263,7 +263,7 @@ def dms_lists(a, b, deg):
     return lat, lon
 def F1_dms(a, b, deg):
     lat, lon = dms_lists(a, b, deg); return int(on_trail(lat, lon).sum()) if lat else 0
-NF = NNULL; anyhit = np.zeros(NF, bool); realhits = 0
+NF = 3000; anyhit = np.zeros(NF, bool); realhits = 0
 for deg in (80, 81):
     for sa in MAIN:
         for sb in MAIN:

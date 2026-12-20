@@ -352,7 +352,7 @@ Top 30 cells by p:
   p=0.0517  score 1.00 (chance mean 0.05)  [FR value = nth letter of the list] G name reads | guide 001-043, EN names | FR value = nth letter of the list | starts the/le/la | read leleolall
   p=0.0517  score 1.00 (chance mean 0.05)  [FR value = nth letter of the list] G name reads | guide 001-043, FR names without the leading "Sentier du/de..." | FR value = nth letter of the list | starts the/le/la | read leilobhel
   p=0.0522  score 6.00 (chance mean 3.48)  [stepFR] A value hits | City Trail-category routes: length in 100 m units | 
-  p=0.0524  score 1.00 (chance mean 0.05)  [EN] C nine sections | City Lake Laurentian Loop, nine segments: 10 m units (repeat of D103) | 
+  p=0.0524  score 1.00 (chance mean 0.05)  [EN] C nine sections | City Lake Laurentian Loop, nine segments: 10 m units (repeat of D134) | 
   p=0.0535  score 3.00 (chance mean 1.15)  [stepFR] A value hits | guide lengths, whole km | 
   p=0.0609  score 2.00 (chance mean 0.95)  [stepFR] B in-order run | guide order: first length km x 10 | 
   p=0.0612  score 4.00 (chance mean 1.99)  [stepFR] D whole length | value x 1000 m equals the mapped total of a City named trail (5%) | 

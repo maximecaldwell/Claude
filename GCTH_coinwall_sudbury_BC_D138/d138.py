@@ -99,7 +99,7 @@ for _ in range(NN):
 null = np.array(null)
 out.append(f"NULL ({NN} random key sets): mean H {null.mean():.2f}, median {np.median(null):.0f}, max {null.max()}, share with H >= observed: {(null >= H).mean():.4f}")
 # text control
-g = {L: open(f"../GCTH_laurentian_trails_D103/raw3/guide_{L}.txt", encoding="utf8").read().split()[400:] for L in ("EN", "FR")}
+g = {L: open(f"../GCTH_laurentian_trails_D134/raw3/guide_{L}.txt", encoding="utf8").read().split()[400:] for L in ("EN", "FR")}
 pos = {"EN": 0, "FR": 0}
 def cut(s, L):
     n = len(s.split()); r = " ".join(g[L][pos[L]:pos[L] + n]); pos[L] += n; return r

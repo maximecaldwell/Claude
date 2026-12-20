@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""D103: Sudbury leaf numbers (EN, FR, SUM, DIFF, signed DIFF, steps) vs the Laurentian trail system.
-Run from this folder: python3 d103.py   -> writes out/cells.csv, out/report.txt, out/network.json"""
+"""D134: Sudbury leaf numbers (EN, FR, SUM, DIFF, signed DIFF, steps) vs the Laurentian trail system.
+Run from this folder: python3 d134.py   -> writes out/cells.csv, out/report.txt, out/network.json"""
 import json, math, os, re, csv, sys, unicodedata, collections, itertools
 import numpy as np
 from shapely.geometry import LineString, Point, shape, MultiLineString

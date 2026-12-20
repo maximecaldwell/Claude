@@ -1,4 +1,4 @@
-# GCTH — Sudbury numbers on coin wall panels B and C, full text · D107 · PREREG · 19 Dec 2026
+# GCTH — Sudbury numbers on coin wall panels B and C, full text · D138 · PREREG · 19 Dec 2026
 
 **Asked (Max):** "Do everything you mentioned above. Yes." (run the Sudbury numbers on panels B and C now the text is held; include the bubbles and metal boxes).
 **Why this is not a re-run.** The 12 Sep closures on B and C used section character counts only. The 13 Oct word-and-letter battery ran on panel A only. Panel A is not re-run here.

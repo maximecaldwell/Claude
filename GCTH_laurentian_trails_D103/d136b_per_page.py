@@ -1,9 +1,9 @@
-"""D105 addendum: the pre-registered per-trail-page look that d105.py left out.
+"""D136 addendum: the pre-registered per-trail-page look that d136.py left out.
 For every rainbowroutes.com trail page: how many of each string's values are among that page's numbers.
 Reported with a family-wide p: the share of random strings whose BEST page scores at least as high."""
 import os, re, json
 import numpy as np
-src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'd105.py')).read().split('\n')
+src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'd136.py')).read().split('\n')
 exec('\n'.join(src[:109]).replace("__file__", "'" + os.path.abspath(__file__) + "'"))
 out = []
 def nums(txt, with_km):

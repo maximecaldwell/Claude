@@ -1,8 +1,8 @@
-# GCTH — Sudbury numbers on coin wall panels B and C, full text · D107 · RESULT · CLOSED at chance · 19 Dec 2026
+# GCTH — Sudbury numbers on coin wall panels B and C, full text · D138 · RESULT · CLOSED at chance · 19 Dec 2026
 
 **Asked (Max):** run the Sudbury numbers on panels B and C now that the full text is held, bubbles and metal boxes included.
 **Answer:** nothing. Not one read out of 675,840 is a word. Labels provisional; not yet second-checked by anyone.
-Plan written first: `GCTH_sudbury_numbers_vs_coinwall_panels_B_C_full_text_D107_PREREG_19Dec2026.md` (commit 8bbe976). Run: `d107.py`. Full output: `out_report.txt`. Text: `wall_text.py`, `wall_extras.py`.
+Plan written first: `GCTH_sudbury_numbers_vs_coinwall_panels_B_C_full_text_D138_PREREG_19Dec2026.md` (commit 8bbe976). Run: `d138.py`. Full output: `out_report.txt`. Text: `wall_text.py`, `wall_extras.py`.
 
 ## Result
 | | Reads | Dictionary words (9 letters; 8 for the subtracted string) |

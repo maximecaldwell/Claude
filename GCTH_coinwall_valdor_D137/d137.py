@@ -87,7 +87,7 @@ for L in ("EN", "FR"):
     lp = ["".join(norm(b) for _, _, b in P) for P in WALL[L]]; al = "".join(lp)
     out.append(f"{L} group->panel: " + " ".join(lp[i][k-1] if k <= len(lp[i]) else "—" for i, k in enumerate(KEYS[L])) + f" | whole wall: " + " ".join(al[k-1] for k in KEYS[L]) + " | running: " + " ".join(al[k-1] for k in (KEYS[L][0], KEYS[L][0]+KEYS[L][1], sum(KEYS[L]))) + f" | from end, panel: " + " ".join(lp[i][-k] if k <= len(lp[i]) else "—" for i, k in enumerate(KEYS[L])))
 # text control
-D = "../GCTH_laurentian_trails_D103/raw3/"
+D = "../GCTH_laurentian_trails_D134/raw3/"
 ctl = {}
 for L in ("EN", "FR"):
     g = open(D + f"guide_{L}.txt", encoding="utf8").read().split()[400:]

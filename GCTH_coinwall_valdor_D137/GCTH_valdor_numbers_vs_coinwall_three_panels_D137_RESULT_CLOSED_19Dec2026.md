@@ -1,8 +1,8 @@
-# GCTH — Val-d'Or numbers on the Dynamic Earth coin wall (three panels × nine sections) · D106 · RESULT · CLOSED at chance · 19 Dec 2026
+# GCTH — Val-d'Or numbers on the Dynamic Earth coin wall (three panels × nine sections) · D137 · RESULT · CLOSED at chance · 19 Dec 2026
 
 **Asked (Max):** can the Val-d'Or numbers help with the nine sections that come in three?
 **Answer:** no. The numbers are too big for the wall, and where they do land they land on nothing. Labels provisional; needs a second-chat check.
-Plan written first: `GCTH_valdor_numbers_vs_coinwall_three_panels_D106_PREREG_19Dec2026.md` (commit d6908d8). Run: `d106.py`. Full output: `out_report.txt`.
+Plan written first: `GCTH_valdor_numbers_vs_coinwall_three_panels_D137_PREREG_19Dec2026.md` (commit d6908d8). Run: `d137.py`. Full output: `out_report.txt`.
 
 ## New in the record: the whole wall as text
 - Panels B and C are now held in full, EN and FR, in `wall_text.py`. Panel A was already held (13 Oct).

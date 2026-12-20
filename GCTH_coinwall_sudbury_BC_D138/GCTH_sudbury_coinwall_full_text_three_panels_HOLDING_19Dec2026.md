@@ -7,7 +7,7 @@
 - **Rebuilt at the cut right edge of panel B section 9:** EN "designs", "the", "rock"; FR "l'honneur", "a créé", "valeurs", "biset", "roux".
 - **Unsure:** panel C section 9 title reads "Mint / La Monnaie" and may be longer in EN.
 - **Still not held:** panel B's tenth strip, "1979–1989 • A Shr… / … rétrécit", and panel B bubble 8 (1965–1978). Both are cut by the photo edge.
-- Labels provisional. Tests on this text: D106 (Val-d'Or numbers) and D107 (Sudbury numbers on B and C).
+- Labels provisional. Tests on this text: D137 (Val-d'Or numbers) and D138 (Sudbury numbers on B and C).
 
 ## Panel A
 

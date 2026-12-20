@@ -3,7 +3,7 @@
 **Verdict: closed at chance.** 1,894 looks. Nothing clicks the strings to the trails. One cell touches the
 p < 0.001 line (about two are expected by chance in a family this size) and it does not name a place.
 All four controls passed. PREREG: `GCTH_sudbury_leaf_numbers_vs_laurentian_trail_system_PREREG_19Dec2026.md`
-(committed before any trail value was pulled). Label D103 is provisional.
+(committed before any trail value was pulled). Label D134 is provisional.
 
 ## Strings
 - EN 6 2 76 37 3 25 69 4 20 · FR 3 2 58 16 7 14 24 25 3
@@ -104,5 +104,5 @@ The first-pass scores were seen before these repairs (top cell then was the same
 - Consistent with the 7 Oct file: no clue text names Lake Laurentian.
 
 ## Files
-`d103.py` (the whole run, seed fixed), `out/cells.csv` (all 1,894 looks), `out/report.txt` (full log with the
+`d134.py` (the whole run, seed fixed), `out/cells.csv` (all 1,894 looks), `out/report.txt` (full log with the
 nine-section tables and every on-trail coordinate read), `out/network.json` (junctions, legs, distances).

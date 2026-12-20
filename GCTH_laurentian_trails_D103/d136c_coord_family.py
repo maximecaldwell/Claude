@@ -1,9 +1,9 @@
-"""D105 addendum: family-wide rate for the coordinate cell found at p 0.0007.
+"""D136 addendum: family-wide rate for the coordinate cell found at p 0.0007.
 Question: how often does a random key set (random EN and FR, with their SUM and DIFF) put 2 or more
 deg-min-sec / deg-decimal-min reads on a trail in AT LEAST ONE of the 32 pairings (16 string pairs x 80/81 W)?"""
 import os
 import numpy as np
-src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'd105.py')).read().split('\n')
+src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'd136.py')).read().split('\n')
 exec('\n'.join(src[:265]).replace("__file__", "'" + os.path.abspath(__file__) + "'"))
 best = np.zeros(NNULL, int)
 for deg in (80, 81):

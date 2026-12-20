@@ -1,13 +1,13 @@
 # RESULT: Sudbury leaf numbers against the Rainbow Routes trails · 19 Dec 2026
 
-> **CORRECTED 19 Dec 2026 — read `GCTH_correction_19Dec2026_second_check_of_D103_D104_D105_D106.md` first.** The coordinate test below used 3,000 random strings, not the planned 20,000. At full size the Vermilion to Hillfield read is p 0.0007, so "none under p 0.001" and "it does not clear the bar" are wrong as written. Family-wide, 3.7% of random key sets do as well. Verdict unchanged: closed at chance, with that spot noted.
+> **CORRECTED 19 Dec 2026 — read `GCTH_correction_19Dec2026_second_check_of_D134_D135_D136_D137.md` first.** The coordinate test below used 3,000 random strings, not the planned 20,000. At full size the Vermilion to Hillfield read is p 0.0007, so "none under p 0.001" and "it does not clear the bar" are wrong as written. Family-wide, 3.7% of random key sets do as well. Verdict unchanged: closed at chance, with that spot noted.
 
 
 **Verdict: closed at chance.** 874 looks, none under p 0.001 (about one expected by chance). With the LLCA run
-(D103) and the university and BioSki run (D104) that makes 4,084 looks and one cell at the line, where about
+(D134) and the university and BioSki run (D135) that makes 4,084 looks and one cell at the line, where about
 four are expected. All controls passed. Two reading slips were repaired after the first scoring pass (below);
 neither changed a top cell. PREREG: `GCTH_sudbury_leaf_numbers_vs_rainbow_routes_trails_PREREG_19Dec2026.md`
-(committed before the data pull). Label D105 is provisional.
+(committed before the data pull). Label D136 is provisional.
 
 ## Material found (frozen in `raw3/`, hashes in `raw3/SHA256SUMS`)
 - **Rainbow Routes 2025 Trail Guide**, English and French PDFs (rainbowroutes.com, 56 pages each, created
@@ -23,7 +23,7 @@ neither changed a top cell. PREREG: `GCTH_sudbury_leaf_numbers_vs_rainbow_routes
   2.0 / 1.0). Both were used.
 - **City of Greater Sudbury routes layer** (the map Rainbow Routes trails are drawn on): 293 routes with
   English and French names and lengths, OBJECTID 158 to 583; 167 are category Trail, 128 km. Only one named
-  trail is drawn in exactly nine segments: the Lake Laurentian Loop (already scored in D103).
+  trail is drawn in exactly nine segments: the Lake Laurentian Loop (already scored in D134).
 - Not in hand: the older "Trail Tours" booklet (10 tours, 84 items; tours 1, 5 and 8 have nine items). The
   site does not serve it. Trailforks still blocks this session.
 
@@ -57,7 +57,7 @@ give 46°25'03" N, 81°09'04" W, which is about 30 m off the Vermilion to Hillfi
 Walden). The same four numbers read as decimal minutes land 18 m off the same trail. p 0.002 for that pairing,
 one of 64 coordinate looks, and 96% of random keys put some read on some trail city-wide. It is a place a
 person could walk to, so it is written down here, but it does not clear the bar and nothing else points at it.
-The D103 read at 46.452 N, 80.94134 W (on the Lake Laurentian Loop) shows up again, unchanged. Other reads
+The D134 read at 46.452 N, 80.94134 W (on the Lake Laurentian Loop) shows up again, unchanged. Other reads
 fall on the Hillfield trail at 46.425 N; all are single cells between p 0.015 and 0.03.
 
 **4. Nine areas against nine groups.** Laid position on position against trail counts, first and last numbers,
@@ -92,4 +92,4 @@ F: the middle of Bell Grove trail found, a point in the lake beside it not found
 - Trails cross private and conservation land: flag only.
 
 ## Files
-`d105.py`, `out3/cells.csv` (all 874 looks), `out3/report.txt` (every read, the guide table, the area table).
+`d136.py`, `out3/cells.csv` (all 874 looks), `out3/report.txt` (every read, the guide table, the area table).
