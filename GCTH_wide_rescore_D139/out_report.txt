@@ -1,0 +1,274 @@
+REAL KEYS: 5276680 reads over 46 texts
+NULL: 1000 random key sets, seed 20261220. 9-long reads are compared with all of them; 8-long reads (the DIFF key, which has one zero group) only with the 358 sets that also have exactly one zero group.
+
+9-LONG READS
+score                        texts                      real  null mean null max        p
+W place_ontario              coin wall                     0       0.04        6   1.0000
+W place_ontario              From the Ground case          0       0.00        1   1.0000
+W place_ontario              article                       0       0.06        2   1.0000
+W place_ontario              trail-name lists              0       0.08       10   1.0000
+W place_ontario              ALL                           0       0.18       10   1.0000
+W place_canada_towns         coin wall                     0       0.06        6   1.0000
+W place_canada_towns         From the Ground case          0       0.01        4   1.0000
+W place_canada_towns         article                       0       0.05        6   1.0000
+W place_canada_towns         trail-name lists              0       0.03       10   1.0000
+W place_canada_towns         ALL                           0       0.15       12   1.0000
+W indigenous_place           coin wall                     0       0.00        0   1.0000
+W indigenous_place           From the Ground case          0       0.00        0   1.0000
+W indigenous_place           article                       0       0.00        0   1.0000
+W indigenous_place           trail-name lists              0       0.00        0   1.0000
+W indigenous_place           ALL                           0       0.00        0   1.0000
+W surname                    coin wall                     0       0.04        6   1.0000
+W surname                    From the Ground case          0       0.00        1   1.0000
+W surname                    article                       0       0.04        4   1.0000
+W surname                    trail-name lists              0       0.02        6   1.0000
+W surname                    ALL                           0       0.09        6   1.0000
+W given                      coin wall                     0       0.01        2   1.0000
+W given                      From the Ground case          0       0.00        0   1.0000
+W given                      article                       0       0.02        2   1.0000
+W given                      trail-name lists              0       0.02        6   1.0000
+W given                      ALL                           0       0.04        6   1.0000
+W project_people             coin wall                     0       0.00        0   1.0000
+W project_people             From the Ground case          0       0.00        0   1.0000
+W project_people             article                       0       0.00        0   1.0000
+W project_people             trail-name lists              0       0.00        0   1.0000
+W project_people             ALL                           0       0.00        0   1.0000
+W indigenous_word            coin wall                     0       0.01       10   1.0000
+W indigenous_word            From the Ground case          0       0.00        2   1.0000
+W indigenous_word            article                       0       0.01        6   1.0000
+W indigenous_word            trail-name lists              0       0.00        2   1.0000
+W indigenous_word            ALL                           0       0.03       16   1.0000
+W mineral                    coin wall                     0       0.00        0   1.0000
+W mineral                    From the Ground case          0       0.00        0   1.0000
+W mineral                    article                       0       0.00        0   1.0000
+W mineral                    trail-name lists              0       0.00        0   1.0000
+W mineral                    ALL                           0       0.00        0   1.0000
+W formula                    coin wall                     0       0.00        0   1.0000
+W formula                    From the Ground case          0       0.00        0   1.0000
+W formula                    article                       0       0.00        0   1.0000
+W formula                    trail-name lists              0       0.00        0   1.0000
+W formula                    ALL                           0       0.00        0   1.0000
+W dict_en                    coin wall                     0       0.18       13   1.0000
+W dict_en                    From the Ground case          0       0.07        4   1.0000
+W dict_en                    article                       0       0.28        8   1.0000
+W dict_en                    trail-name lists              0       0.90      340   1.0000
+W dict_en                    ALL                           0       1.43      343   1.0000
+W dict_fr                    coin wall                     1       0.48       10   0.2170
+W dict_fr                    From the Ground case          0       0.14        5   1.0000
+W dict_fr                    article                       0       0.61        9   1.0000
+W dict_fr                    trail-name lists              0       0.53       56   1.0000
+W dict_fr                    ALL                           1       1.76       60   0.5730
+L place_ontario              coin wall                   981     980.33     2237   0.4990
+L place_ontario              From the Ground case        215     243.63      507   0.6530
+L place_ontario              article                    1099    1164.67     2406   0.5480
+L place_ontario              trail-name lists            771    1015.18     2073   0.7890
+L place_ontario              ALL                        3066    3403.82     6616   0.6260
+L place_canada_towns         coin wall                   297     302.50      612   0.4930
+L place_canada_towns         From the Ground case        107      79.97      139   0.1050
+L place_canada_towns         article                     357     376.15      622   0.5400
+L place_canada_towns         trail-name lists            330     363.95     1094   0.5250
+L place_canada_towns         ALL                        1091    1122.57     1974   0.5240
+L indigenous_place           coin wall                     0       1.84       13   1.0000
+L indigenous_place           From the Ground case          5       0.33        6   0.0020
+L indigenous_place           article                       1       2.02       11   0.7000
+L indigenous_place           trail-name lists              0       1.94       18   1.0000
+L indigenous_place           ALL                           6       6.13       24   0.5070
+L surname                    coin wall                  1350    1269.22     1967   0.4100
+L surname                    From the Ground case        347     340.86      631   0.4590
+L surname                    article                    1447    1552.31     2514   0.5660
+L surname                    trail-name lists           1456    1333.88     2634   0.3260
+L surname                    ALL                        4600    4496.28     7282   0.4590
+L given                      coin wall                   816     960.74     2032   0.7270
+L given                      From the Ground case        228     226.82      435   0.4750
+L given                      article                     989    1074.48     2124   0.5840
+L given                      trail-name lists            790     844.97     1472   0.5660
+L given                      ALL                        2823    3107.01     5798   0.5930
+L project_people             coin wall                     8       4.80       21   0.2150
+L project_people             From the Ground case          0       1.39       12   1.0000
+L project_people             article                      10       6.32       24   0.1890
+L project_people             trail-name lists              6       6.62       57   0.5150
+L project_people             ALL                          24      19.13       76   0.2680
+L indigenous_word            coin wall                    59      81.20     1121   0.7850
+L indigenous_word            From the Ground case          9      15.96      203   0.8390
+L indigenous_word            article                      87     103.69     1317   0.6670
+L indigenous_word            trail-name lists             74      80.73      610   0.5200
+L indigenous_word            ALL                         229     281.58     3251   0.7020
+L mineral                    coin wall                     0       2.01       19   1.0000
+L mineral                    From the Ground case          0       0.41        8   1.0000
+L mineral                    article                       2       2.41       16   0.6330
+L mineral                    trail-name lists              0       2.21       32   1.0000
+L mineral                    ALL                           2       7.04       34   0.9230
+T any two lists              coin wall                  3744    3817.60     7551   0.5070
+T any two lists              From the Ground case        897     963.78     2033   0.5680
+T any two lists              article                    4342    4714.99     9046   0.5870
+T any two lists              trail-name lists           3037    3504.79     6732   0.6890
+T any two lists              ALL                       12020   13001.16    24430   0.5850
+T both special               coin wall                   509     507.83     2039   0.4670
+T both special               From the Ground case        112     127.28      505   0.6380
+T both special               article                     538     607.77     2250   0.6390
+T both special               trail-name lists            505     547.47     1490   0.5740
+T both special               ALL                        1664    1790.35     6265   0.5740
+C formula                    coin wall                   188     207.49      389   0.6240
+C formula                    From the Ground case         38      47.89      107   0.7420
+C formula                    article                     302     304.80      479   0.4950
+C formula                    trail-name lists             89     123.06      262   0.8410
+C formula                    ALL                         617     683.24     1071   0.6200
+C label+number               coin wall                  2178    2181.17     2975   0.4630
+C label+number               From the Ground case        444     482.66      675   0.5870
+C label+number               article                     653     741.37      996   0.6740
+C label+number               trail-name lists             58      52.55       94   0.3360
+C label+number               ALL                        3333    3457.75     4634   0.4780
+
+8-LONG READS
+score                        texts                      real  null mean null max        p
+W place_ontario              coin wall                     0       0.19        6   1.0000
+W place_ontario              From the Ground case          0       0.06        4   1.0000
+W place_ontario              article                       0       0.30        4   1.0000
+W place_ontario              trail-name lists              0       0.25        6   1.0000
+W place_ontario              ALL                           0       0.80        8   1.0000
+W place_canada_towns         coin wall                     0       0.08        6   1.0000
+W place_canada_towns         From the Ground case          0       0.02        2   1.0000
+W place_canada_towns         article                       0       0.16        4   1.0000
+W place_canada_towns         trail-name lists              0       0.06        4   1.0000
+W place_canada_towns         ALL                           0       0.33        6   1.0000
+W indigenous_place           coin wall                     0       0.00        1   1.0000
+W indigenous_place           From the Ground case          0       0.00        0   1.0000
+W indigenous_place           article                       0       0.00        1   1.0000
+W indigenous_place           trail-name lists              0       0.01        2   1.0000
+W indigenous_place           ALL                           0       0.01        2   1.0000
+W surname                    coin wall                     0       0.22        6   1.0000
+W surname                    From the Ground case          1       0.05        4   0.0223
+W surname                    article                       0       0.27        5   1.0000
+W surname                    trail-name lists              0       0.16        6   1.0000
+W surname                    ALL                           1       0.71        7   0.3128
+W given                      coin wall                     0       0.17        6   1.0000
+W given                      From the Ground case          1       0.05        4   0.0223
+W given                      article                       0       0.13        4   1.0000
+W given                      trail-name lists              0       0.13        6   1.0000
+W given                      ALL                           1       0.48        6   0.1927
+W project_people             coin wall                     0       0.00        0   1.0000
+W project_people             From the Ground case          0       0.00        0   1.0000
+W project_people             article                       0       0.00        0   1.0000
+W project_people             trail-name lists              0       0.00        0   1.0000
+W project_people             ALL                           0       0.00        0   1.0000
+W indigenous_word            coin wall                     0       0.04        6   1.0000
+W indigenous_word            From the Ground case          0       0.01        2   1.0000
+W indigenous_word            article                       0       0.05        2   1.0000
+W indigenous_word            trail-name lists              0       0.00        0   1.0000
+W indigenous_word            ALL                           0       0.10        6   1.0000
+W mineral                    coin wall                     0       0.00        1   1.0000
+W mineral                    From the Ground case          0       0.00        0   1.0000
+W mineral                    article                       0       0.00        0   1.0000
+W mineral                    trail-name lists              0       0.01        2   1.0000
+W mineral                    ALL                           0       0.01        2   1.0000
+W formula                    coin wall                     0       0.00        0   1.0000
+W formula                    From the Ground case          0       0.00        0   1.0000
+W formula                    article                       0       0.00        0   1.0000
+W formula                    trail-name lists              0       0.00        0   1.0000
+W formula                    ALL                           0       0.00        0   1.0000
+W dict_en                    coin wall                     3       1.12       10   0.1480
+W dict_en                    From the Ground case          1       0.29        4   0.1732
+W dict_en                    article                       1       1.39       10   0.5419
+W dict_en                    trail-name lists              0       1.61      112   1.0000
+W dict_en                    ALL                           5       4.41      112   0.2877
+W dict_fr                    coin wall                     0       2.37       14   1.0000
+W dict_fr                    From the Ground case          0       0.55        6   1.0000
+W dict_fr                    article                       4       2.61       13   0.3268
+W dict_fr                    trail-name lists              0       2.51      272   1.0000
+W dict_fr                    ALL                           4       8.04      273   0.7793
+L place_ontario              coin wall                   161     223.30      441   0.9413
+L place_ontario              From the Ground case         51      55.27      159   0.5866
+L place_ontario              article                     240     263.22      540   0.7067
+L place_ontario              trail-name lists            138     232.88      809   0.9497
+L place_ontario              ALL                         590     774.66     1546   0.9330
+L place_canada_towns         coin wall                    65      74.26      154   0.6872
+L place_canada_towns         From the Ground case         12      19.08       54   0.8520
+L place_canada_towns         article                      72      89.26      151   0.8240
+L place_canada_towns         trail-name lists             72      86.32      450   0.5475
+L place_canada_towns         ALL                         221     268.92      633   0.8045
+L indigenous_place           coin wall                     0       0.56        9   1.0000
+L indigenous_place           From the Ground case          0       0.07        3   1.0000
+L indigenous_place           article                       0       0.59        4   1.0000
+L indigenous_place           trail-name lists              0       0.43       30   1.0000
+L indigenous_place           ALL                           0       1.65       33   1.0000
+L surname                    coin wall                   168     298.04      549   0.9944
+L surname                    From the Ground case         60      80.09      170   0.8687
+L surname                    article                     273     371.11      670   0.9441
+L surname                    trail-name lists            177     315.27      949   0.9972
+L surname                    ALL                         678    1064.51     2101   0.9916
+L given                      coin wall                   175     220.37      551   0.8771
+L given                      From the Ground case         56      52.90      135   0.3827
+L given                      article                     258     246.00      516   0.3240
+L given                      trail-name lists            152     194.61      584   0.8603
+L given                      ALL                         641     713.89     1522   0.7542
+L project_people             coin wall                     0       1.13       12   1.0000
+L project_people             From the Ground case          0       0.38        5   1.0000
+L project_people             article                       2       1.48        9   0.4665
+L project_people             trail-name lists              0       1.86       30   1.0000
+L project_people             ALL                           2       4.85       36   0.8268
+L indigenous_word            coin wall                    15      17.01       76   0.5838
+L indigenous_word            From the Ground case          5       3.04       23   0.2291
+L indigenous_word            article                      14      21.09       84   0.8547
+L indigenous_word            trail-name lists              2      17.27      250   0.9888
+L indigenous_word            ALL                          36      58.42      315   0.9134
+L mineral                    coin wall                     0       0.47       10   1.0000
+L mineral                    From the Ground case          0       0.16        8   1.0000
+L mineral                    article                       0       0.60        5   1.0000
+L mineral                    trail-name lists              0       0.57       12   1.0000
+L mineral                    ALL                           0       1.81       15   1.0000
+T any two lists              coin wall                  4433    4733.12     9320   0.6899
+T any two lists              From the Ground case       1060    1171.38     2494   0.7514
+T any two lists              article                    5328    5753.42    11228   0.7402
+T any two lists              trail-name lists           3676    4199.23     8042   0.7765
+T any two lists              ALL                       14497   15857.15    30473   0.7654
+T both special               coin wall                   502     479.18     1296   0.3380
+T both special               From the Ground case         80     116.63      310   0.9413
+T both special               article                     524     554.58     1191   0.5978
+T both special               trail-name lists            374     533.01     1425   0.9302
+T both special               ALL                        1480    1683.40     3986   0.7291
+C formula                    coin wall                    50      53.65      116   0.5838
+C formula                    From the Ground case          8      12.44       33   0.7737
+C formula                    article                      81      81.74      119   0.5531
+C formula                    trail-name lists             26      30.32      108   0.5754
+C formula                    ALL                         165     178.15      269   0.6564
+C label+number               coin wall                   541     568.30      704   0.7430
+C label+number               From the Ground case        141     124.53      167   0.1816
+C label+number               article                     199     190.66      239   0.4022
+C label+number               trail-name lists             17      13.81       32   0.2542
+C label+number               ALL                         898     897.30     1071   0.6089
+
+TEXT CONTROL (trail guide cut to the same lengths; wall + case only): 1980392 reads
+score                        real wall+case    control
+W place_ontario                       0          0
+W place_canada_towns                  0          0
+W indigenous_place                    0          0
+W surname                             1          0
+W given                               1          0
+W project_people                      0          0
+W indigenous_word                     0          0
+W mineral                             0          0
+W formula                             0          0
+W dict_en                             4          1
+W dict_fr                             1          4
+L place_ontario                    1408       1270
+L place_canada_towns                481        432
+L indigenous_place                    5          0
+L surname                          1925       1569
+L given                            1275       1265
+L project_people                      8          9
+L indigenous_word                    88         68
+L mineral                             0          6
+T any two lists                   10134       8832
+T both special                     1203        964
+C formula                           284        255
+C label+number                     3304       7281
+
+PLANTED CONTROLS (initials of the picked words in panel B EN bodies spell the target)
+  nipissing  read back as nipissing   W place_ontario        fired: True
+  cronstedt  read back as cronstedt   W project_people       fired: True
+  xmiigwech  read back as xmiigwech   L indigenous_place     fired: True
+  cufes2xyz  read back as cufes2xyz   C formula              fired: True
+  lakekelly  read back as lakekelly   T any two lists        fired: True
+  xalt42xyz  read back as xalt42xyz   C label+number         fired: True
+
+HITS, real keys: every whole-read match, every code match, every special-list name of 7+ characters inside a read (5555 rows)

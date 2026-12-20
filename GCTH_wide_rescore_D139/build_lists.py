@@ -1,4 +1,4 @@
-"""Build the word lists for the wide rescoring (D108). Sources were downloaded 20 Dec 2026 into a scratch folder:
+"""Build the word lists for the wide rescoring (D139). Sources were downloaded 20 Dec 2026 into a scratch folder:
 GeoNames CA dump, US Census 2010 surnames, public first-name and French-surname lists (smashew/NameDatabases,
 dominictarr/random-name), kaikki.org Wiktionary extracts (Ojibwe, Mohawk, Potawatomi), wordfreq. Hand lists are below.
 Output: lists/<category>.txt, one folded entry per line (a-z0-9 only)."""

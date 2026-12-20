@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""D108: wide rescoring of Sudbury-number reads. See the PREREG file. Usage: python3 d108.py [n_null] [n_procs]"""
+"""D139: wide rescoring of Sudbury-number reads. See the PREREG file. Usage: python3 d139.py [n_null] [n_procs]"""
 import os, re, sys, json, random, unicodedata, copy
 import numpy as np
 from multiprocessing import Pool
@@ -201,7 +201,7 @@ if __name__ == '__main__':
                 r = REAL[mi, :, si].sum() if gi < 0 else REAL[mi, gi, si]; nl = (NULL[sel][:, mi, :, si].sum(1) if gi < 0 else NULL[sel][:, mi, gi, si])
                 say('%-28s %-22s %8d %10.2f %8d %8.4f' % (sn, gn, r, nl.mean(), nl.max(), (nl >= r).mean()))
     # text control (wall + case on guide text)
-    g = {L: open(os.path.join(HERE, '..', 'GCTH_laurentian_trails_D103', 'raw3', f'guide_{L}.txt'), encoding='utf8').read().split()[400:] for L in ('EN', 'FR')}
+    g = {L: open(os.path.join(HERE, '..', 'GCTH_laurentian_trails_D134', 'raw3', f'guide_{L}.txt'), encoding='utf8').read().split()[400:] for L in ('EN', 'FR')}
     pos = {'EN': 0, 'FR': 0}
     def cut(s, L):
         n = len(s.split()); r = ' '.join(g[L][pos[L]:pos[L] + n]); pos[L] += n; return r

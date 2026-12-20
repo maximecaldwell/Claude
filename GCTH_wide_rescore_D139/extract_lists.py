@@ -1,6 +1,6 @@
-"""Pull the trail-name lists that the D103/D104/D105 name tests used, by running each script up to the end of its LISTS statement."""
+"""Pull the trail-name lists that the D134/D135/D136 name tests used, by running each script up to the end of its LISTS statement."""
 import os, json, sys, io, contextlib
-HERE = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.join(HERE, '..', 'GCTH_laurentian_trails_D103')
+HERE = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.join(HERE, '..', 'GCTH_laurentian_trails_D134')
 out = {}
 for fn in ('d103.py', 'd104.py', 'd105.py'):
     p = os.path.abspath(os.path.join(SRC, fn)); L = open(p).read().split('\n')

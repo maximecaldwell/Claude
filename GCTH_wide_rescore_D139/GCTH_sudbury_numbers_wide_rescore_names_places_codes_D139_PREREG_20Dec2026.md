@@ -1,4 +1,4 @@
-# GCTH — Sudbury numbers, wide rescoring: places, people, Indigenous names and words, minerals, codes, two-word splits · D108 · PREREG · 20 Dec 2026
+# GCTH — Sudbury numbers, wide rescoring: places, people, Indigenous names and words, minerals, codes, two-word splits · D139 · PREREG · 20 Dec 2026
 
 **Asked (Max):** the earlier reads were only scored against dictionary words. The answer could be a town, a person, an Indigenous name or word, a code such as the chalcopyrite formula or "alt. 42", or something to decode further. Retest everything not tested that way.
 **What this does.** Re-makes the reads on every text held in this repo and scores them against wider lists. Labels provisional. Needs a second check.
@@ -11,7 +11,7 @@ EN 6 2 76 37 3 25 69 4 20 · FR 3 2 58 16 7 14 24 25 3 · SUM · DIFF (zero grou
 2. Panel C bubbles; panels B and C bodies + metal boxes as running text (`wall_extras.py`).
 3. "From the Ground" case: title + 8 cards (9 elements), bodies and full cards, EN and FR (`texts/from_the_ground_case.txt`, from the 13 Oct record).
 4. The Sudbury article, EN and FR subscriber text, as running text (`texts/article_*.txt`, from Drive).
-5. The 22 trail-name lists used by D103, D104, D105 (`name_lists.json`).
+5. The 22 trail-name lists used by D134, D135, D136 (`name_lists.json`).
 Disclosure: I have seen all these texts. I have not scored any read against any list below.
 
 ## Reads
