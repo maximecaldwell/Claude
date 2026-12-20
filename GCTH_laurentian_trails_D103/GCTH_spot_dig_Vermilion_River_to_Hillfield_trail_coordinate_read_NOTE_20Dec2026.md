@@ -28,12 +28,17 @@ Rewritten the same day after reading the record on the Mac (the first draft was 
 
 At full size the single cell scores p 0.0007; across the whole family of coordinate reads, 3.7% of random number sets do as well, so the test itself stays closed at chance (19 Dec correction file).
 
+## Whose ground it is (checked 20 Dec against the record's own public-land map, R-4029, parcel layer `parcels_w.json`)
+
+- The degrees-minutes-seconds point (46.4175, -81.1511) falls inside the parcel labelled **CPR**, 374.57 ha: the Canadian Pacific railway corridor. This is the stretch Rainbow Routes' 2004 guide describes as "alongside a railway line" (R-3453).
+- The decimal-minute point (46.41717, -81.15067) falls inside a small parcel of 0.28 ha (roll 530711000514501), the size of a house lot.
+- Neither point is on the map's open public land. Off-limits as they stand: railway ground (stay 30 m back from live track) and a private lot. The trail itself passes 18 to 31 m away.
+
 ## Not checked
 
-- Who owns the ground at the spot. Meatbird Lake park nearby is Vale-owned and closed to the public (R-0458); whether Vale ground reaches the creek at this point is not measured.
 - What is on the ground. No photo, no visit.
-- Whether the City's trail line is good to better than about 20 m here.
+- Whether the City's trail line is good to better than about 20 m here, and whether the trail's own strip is public where it passes the two points.
 
 ## Next step
 
-Land ownership at the two points (City parcel layer and the Vale boundary), then Street View and air photo of the trail where it meets Old Soo Road.
+Street View and air photo of the trail where it runs beside the track near Old Soo Road, to see what stands on the public strip (signs, posts, a bridge, a bench) within about 50 m of the two points.
