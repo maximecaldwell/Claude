@@ -1,36 +1,39 @@
-# Spot dig: the coordinate read that lands on the Vermilion River to Hillfield trail
+# Spot dig: the coordinate read that lands on the Vermilion to Hillfield trail (Trans Canada Trail, Lively)
 
-Date: 20 Dec 2026. Status: NOTE, provisional. Not a find. Needs a second-chat check before any label is kept.
+Date: 20 Dec 2026. A look, not a test. Label provisional; not yet checked by a second chat. Max: "Dig into the spot."
+Rewritten the same day after reading the record on the Mac (the first draft was written without it).
 
-## Where this comes from
+## What connects
 
-In the Rainbow Routes test (D105), one way of reading the Sudbury numbers as a coordinate (latitude from the French string, longitude from the added string, 81 W) landed on a mapped trail. At full null size that one cell scored p 0.0007, but the whole family of coordinate reads does that well for about 3.7% of random key sets, so the test stayed closed at chance (see the 19 Dec correction file). Max asked to dig into the spot anyway.
+- **The spot is on the trail the record already holds as an open thread.** R-3242 (OPEN): the Trans Canada Trail west of Sudbury strings together Worthington, the Crean mine, Victoria Mines / Mond, and Simpson's gold beside Vermilion Falls and Centennial Park, "the gold country of Max's main thread", and ends at the Fielding pavilion of Grand Prize stanza 9. Rainbow Routes calls this stretch the Vermilion to Hillfield trail. The coordinate read lands on it.
+- **It is 5.8 km from the centre of Sudbury's map ring** (ring centre 46.40, -81.08; R-1244).
+- **It is about 4.3 km west along the same trail from Fielding pavilion 071** (46.42637, -81.09738; R-2605, R-3238).
+- **It sits in the "Old Soo Road and small Lively streets" piece of the trail** (R-4078), just past the east end of the off-road path beside Road 55 (which ends at 46.4084, -81.1668, about 1.6 km to the south-west). Rainbow Routes' 2004 guide lists "Mikkola Rd to Old Soo Rd" and "Old Soo Rd to Oja Park / Simon Lake Park, alongside a railway line" here (R-3453).
+- **The 2010 Rainbow Routes page for this trail** says it passes Salter's Meridian and the Whitefish Lake HBC post site (R-3453, R-2394).
 
 ## The spot
 
 - Read as degrees-minutes-seconds: 46°25'03"N 81°09'04"W = 46.4175 N, 81.1511 W.
-- Read as degrees and decimal minutes: 46.41717 N, 81.15067 W. The two reads are about 70 m apart. They are one pair of numbers read two ways, not two separate hits.
+- Read as degrees and decimal minutes: 46.41717 N, 81.15067 W, about 70 m away. One pair of numbers read two ways.
+- How it is read: latitude from the French string, longitude from the added string, 81 W (Rainbow Routes test, cell F).
 
-## What is there (City of Greater Sudbury open data and OpenStreetMap, checked 20 Dec)
+## What is there (City of Greater Sudbury open data and OpenStreetMap, 20 Dec)
 
-- 31 m and 18 m from City trail route #178, "Vermillion River to Hillfield" (City spelling), 14.66 km, designation TGT. It is part of the Trans Canada Trail between Sudbury and Blind River.
-- On the south edge of Lively / Waters, in the former town of Walden.
-- In mapped woods. About 170 m from Meatbird Creek.
+- 31 m and 18 m from City trail route #178, "Vermillion River to Hillfield" (City spelling), 14.66 km, designation TGT.
+- Mapped woods on the south edge of Lively / Waters (former Town of Walden). About 170 m from Meatbird Creek.
 - About 260 to 310 m from the Old Soo Road bridge and the "Old Soo Rd Trail" path; about 400 m from Old Highway 17 / Municipal Road 55.
-- Nearest tagged building about 507 m away (Waters Mennonite Church). Nearby residential streets: Agnes, Moxam, Eve, Jacob, Ben, Santala.
+- Nearest tagged building about 507 m (Waters Mennonite Church). Streets nearby: Agnes, Moxam, Eve, Jacob, Ben, Santala.
 
-## Does anything in the Sudbury chapter point here?
+## Chance level (one plain line)
 
-- The Sudbury article, read in full in English and French, does not mention Lively, Walden, Waters, Vermilion, Hillfield, Meatbird Creek, Old Soo Road or the Trans Canada Trail.
-- The end card reads "SUDBURY, ONTARIO IS YOURS TO DISCOVER". Nothing in it narrows to this side of the city.
-- The record has earlier Vermilion work (the 21 Nov "Vermilion gold country places to look" map: Hwy 17 bridge pull-off, Vermilion Falls, McCharles Lake point, Camp Wassakwa, Worthington rail mile 26, Blueberry Hill). None of those places is this spot. The nearest idea in common is the river name only.
+At full size the single cell scores p 0.0007; across the whole family of coordinate reads, 3.7% of random number sets do as well, so the test itself stays closed at chance (19 Dec correction file).
 
-## What was not checked
+## Not checked
 
-- Who owns the land at the spot (City, Crown, private, conservation).
-- What is physically on the ground. No photo, no visit.
-- Whether the trail line in the City layer is accurate to better than about 20 m here.
+- Who owns the ground at the spot. Meatbird Lake park nearby is Vale-owned and closed to the public (R-0458); whether Vale ground reaches the creek at this point is not measured.
+- What is on the ground. No photo, no visit.
+- Whether the City's trail line is good to better than about 20 m here.
 
-## Plain reading
+## Next step
 
-The spot is an ordinary stretch of a long trail through bush behind Lively. A 14.66 km trail is a long target, and many random number sets land near some trail. Nothing in the chapter text points to this side of the city. It stays a noted coincidence, not a lead. If Max is ever driving Old Highway 17 through Lively, the trail crossing near Old Soo Road is a five-minute look, and that is the right amount of effort to give it.
+Land ownership at the two points (City parcel layer and the Vale boundary), then Street View and air photo of the trail where it meets Old Soo Road.
