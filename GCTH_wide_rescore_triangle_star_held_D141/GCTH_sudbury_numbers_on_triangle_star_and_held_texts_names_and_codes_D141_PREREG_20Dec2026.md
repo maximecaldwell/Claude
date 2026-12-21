@@ -25,3 +25,7 @@ Keys, read shapes, streams, lists and scores are exactly D140's: EN, FR, added, 
 
 - Star pages beyond the first and last 50 starting points.
 - Any further cipher step with no recognisable form.
+
+## Amendment 1, 21 Dec 2026, 01:05 UTC, before any real read
+
+The Mac is running D140 at about a third of the speed measured in the self-test (six workers share the machine). At that rate 100 random key sets for D141 would take most of a day. Changed to **40 random key sets** (the first 40 of the same seeded list). Effect: a count can show p down to about 0.024 instead of 0.01. The rule for a single read is unchanged. The self-test on the real texts passed before this change (612 Triangle issues, 88 held texts, 78,838 Star page ends; planted `wanapitei` and `alt42` found); no real-key read had been made.
